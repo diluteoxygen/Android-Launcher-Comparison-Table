@@ -39,19 +39,13 @@ We mark launchers on the following properties:
 *▪️ The **Landscape Support** column refers to usability in landscape orientation on a phone. The **Foldable/Tablet Support** column refers to dedicated large-screen or foldable layout support, which is a meaningfully different capability.*
 
 
-## Verified changes — 13 December 2026
-
-- Added [Supernova Launcher](https://github.com/tanujnotes/Supernova) (#15): public AGPL-3.0 source, Android 9+ in the build configuration, widget implementation, and APK releases (v0.3.5 published 11 December).
-- Added [Expressive Launcher](https://github.com/kotlalipopus/expressive-launcher) (#14): public MIT source, Android 8.1+ in the build configuration, documented widgets and wallpaper colors, and portrait-only activities in the manifest. Release v1.4 was published 3 December.
-- Rechecked the existing ADW Launcher 2 and Google Now replacement listings for #12 and #13: both returned HTTP 200 to HEAD and GET requests. This verifies the listing pages, not APK authenticity or installation.
-- Regenerated all four language tables and the interactive table. Unverified cells now carry a literal \*; no device compatibility or privacy audit was performed.
-
-Source snapshots: [Supernova](https://github.com/tanujnotes/Supernova/tree/a358d1c96914eb8f2a99b753e4768e450d34be39), [Expressive](https://github.com/kotlalipopus/expressive-launcher/tree/c9aca136d927e4744061e7c83bd2e113e7e786b5). Prices, ad claims, update ratings, drawer classification and F-Droid availability remain marked until separately verified.
-
-## Earlier changes in December 2026
+## Notable changes in December 2026
 
 | Launcher | What Changed |
 |---|---|
+| **[Supernova Launcher](https://github.com/tanujnotes/Supernova)** | Added this open-source launcher with widget support for Android 9 or later. |
+| **[Expressive Launcher](https://github.com/kotlalipopus/expressive-launcher)** | Added this open-source launcher with widgets and wallpaper-based colors for Android 8.1 or later. Portrait only. |
+| **ADW Launcher 2 / Google Now** | Updated download links for these archived launchers. |
 | **[iappyxOS Launcher](https://github.com/diluteoxygen/Android-Launcher-Comparison-Table/issues/9)** | Added this open-source launcher for ARM64 devices running Android 10 or later. \* |
 | **[Hyperion Launcher](https://github.com/diluteoxygen/Android-Launcher-Comparison-Table/issues/10)** | Moved back to the active list after the December 4 update. \* |
 | **[Microsoft Launcher](https://github.com/diluteoxygen/Android-Launcher-Comparison-Table/issues/11)** | Changed Material You colors from supported to unknown. Icon pack support alone doesn’t confirm wallpaper-based colors. \* |

@@ -6,7 +6,7 @@
 
 검토일: 2026년 12월 13일. 이 날짜는 편집일이며 모든 런처를 다시 테스트한 날짜가 아닙니다. \*는 기존 평가, 알 수 없거나 테스트하지 않은 기능, 없는 개인정보 보고서 등 이번 검토에서 독립적으로 확인하지 못한 정보를 뜻합니다. 소스 코드 검토는 기기 테스트를 대신하지 않습니다.
 
-[2026-12-13: Supernova / Expressive Launcher, #12–#15 — sources and verification](README.md#verified-changes--13-december-2026)
+[2026년 12월 주요 변경 사항](README.md#notable-changes-in-december-2026)
 
 🌐 **[인터랙티브 표 보러가기](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/)**
 

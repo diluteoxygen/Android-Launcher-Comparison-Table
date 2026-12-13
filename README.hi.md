@@ -6,7 +6,7 @@
 
 अंतिम समीक्षा: 13 दिसंबर 2026। यह इस संपादन की तारीख है, सभी लॉन्चर के परीक्षण की नहीं। \* इस समीक्षा में स्वतंत्र रूप से अप्रमाणित जानकारी दर्शाता है; इसमें पुराने आकलन, अज्ञात या अपरीक्षित सुविधाएँ और अनुपलब्ध गोपनीयता रिपोर्ट शामिल हैं। स्रोत कोड की जाँच डिवाइस परीक्षण का विकल्प नहीं है।
 
-[2026-12-13: Supernova / Expressive Launcher, #12–#15 — sources and verification](README.md#verified-changes--13-december-2026)
+[दिसंबर 2026 के प्रमुख बदलाव](README.md#notable-changes-in-december-2026)
 
 🌐 **[इंटरैक्टिव तालिका देखें](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/)**
 
