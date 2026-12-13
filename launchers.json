@@ -241,7 +241,40 @@
     "privacyUrl": "https://reports.exodus-privacy.eu.org/en/reports/764817/",
     "downloadUrl": "https://play.google.com/store/apps/details?id=cz.duoweb.launcher"
   },
-
+  {
+    "name": "Expressive Launcher",
+    "icon": "",
+    "archived": false,
+    "price": "free",
+    "ads": "unknown",
+    "updateFrequency": 3,
+    "updateStatus": null,
+    "customisability": "advanced",
+    "appDrawerStyle": "vertical",
+    "klwp": "not_tested",
+    "widget": "yes",
+    "materialYou": "yes",
+    "landscape": "no",
+    "foldable": "not_tested",
+    "code": "open",
+    "fdroid": "unknown",
+    "quickswitch": "not_tested",
+    "androidVersion": "8.1+",
+    "privacyUrl": "",
+    "downloadUrl": "https://github.com/kotlalipopus/expressive-launcher/releases",
+    "verifiedFields": [
+      "code",
+      "androidVersion",
+      "downloadUrl",
+      "widget",
+      "materialYou",
+      "landscape"
+    ],
+    "sources": [
+      "https://github.com/kotlalipopus/expressive-launcher/tree/c9aca136d927e4744061e7c83bd2e113e7e786b5"
+    ],
+    "verifiedAt": "2026-12-13"
+  },
   {
     "name": "Fossify Launcher",
     "icon": "Fossify Launcher.png",
@@ -972,6 +1005,38 @@
     "downloadUrl": "https://play.google.com/store/apps/details?id=kenneth.app.starlightlauncher"
   },
   {
+    "name": "Supernova Launcher",
+    "icon": "",
+    "archived": false,
+    "price": "free",
+    "ads": "none",
+    "updateFrequency": 3,
+    "updateStatus": null,
+    "customisability": "advanced",
+    "appDrawerStyle": "vertical",
+    "klwp": "not_tested",
+    "widget": "yes",
+    "materialYou": "not_tested",
+    "landscape": "not_tested",
+    "foldable": "not_tested",
+    "code": "open",
+    "fdroid": "yes",
+    "quickswitch": "not_tested",
+    "androidVersion": "9.0+",
+    "privacyUrl": "",
+    "downloadUrl": "https://github.com/tanujnotes/Supernova/releases",
+    "verifiedFields": [
+      "code",
+      "androidVersion",
+      "downloadUrl",
+      "widget"
+    ],
+    "sources": [
+      "https://github.com/tanujnotes/Supernova/tree/a358d1c96914eb8f2a99b753e4768e450d34be39"
+    ],
+    "verifiedAt": "2026-12-13"
+  },
+  {
     "name": "Tiny bit Launcher",
     "icon": "Tiny bit Launcher.png",
     "archived": false,
@@ -1123,7 +1188,11 @@
     "quickswitch": "not_tested",
     "androidVersion": "2.0+",
     "privacyUrl": "https://reports.exodus-privacy.eu.org/en/reports/org.adw.launcher/latest/",
-    "downloadUrl": "https://apkapps.com/app/org-adw-launcher"
+    "downloadUrl": "https://apkapps.com/app/org-adw-launcher",
+    "verifiedFields": [
+      "downloadUrl"
+    ],
+    "verifiedAt": "2026-12-13"
   },
   {
     "name": "Alphabet Launcher",
@@ -1299,7 +1368,11 @@
     "quickswitch": "no",
     "androidVersion": "4.0+",
     "privacyUrl": "https://reports.exodus-privacy.eu.org/en/reports/com.google.android.launcher/latest/",
-    "downloadUrl": "https://androidapks.com/google-now-launcher/com-google-android-launcher/"
+    "downloadUrl": "https://androidapks.com/google-now-launcher/com-google-android-launcher/",
+    "verifiedFields": [
+      "downloadUrl"
+    ],
+    "verifiedAt": "2026-12-13"
   },
   {
     "name": "Holo Launcher",

@@ -209,7 +209,12 @@ function makeReadmeRow(l, priceMap, customMap, drawerMap) {
     privacyCellReadme(l.privacyUrl),
     downloadCellReadme(l),
   ];
-  return '| ' + cols.join(' | ') + ' |';
+  const fields = ['name', 'price', 'ads', 'updateFrequency', 'customisability', 'appDrawerStyle', 'klwp', 'widget', 'materialYou', 'landscape', 'foldable', 'code', 'fdroid', 'quickswitch', 'androidVersion', 'privacyUrl', 'downloadUrl'];
+  return '| ' + cols.map((value, i) => {
+    if (i === 0) return value;
+    const verified = (l.verifiedFields || []).includes(fields[i]);
+    return verified ? value : value + '\\*';
+  }).join(' | ') + ' |';
 }
 
 function makeReadmeTable(launchers, priceMap, customMap, drawerMap, headerRow, separatorRow) {

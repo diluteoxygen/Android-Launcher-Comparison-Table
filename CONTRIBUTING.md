@@ -76,6 +76,16 @@ Every launcher object in `launchers.json` must include **all** of the following 
 
 ## How to Find Correct Values
 
+Record source URLs in optional `sources` and the review date (`YYYY-MM-DD`) in
+`verifiedAt`. List only fields actually checked in `verifiedFields`; the README
+generator adds a literal `*` to every other cell. A source review can verify a
+documented feature or minimum SDK, but cannot establish device compatibility,
+APK safety, or the absence of tracking. Keep unknown and untested values until
+there is evidence. The README edit date does not mean every row was retested.
+
+`updateFrequency` is a numeric rating (1–4, or -1 for archived launchers),
+not a string of stars. `updateStatus` may be `null` or `maintenance`.
+
 | Field | Where to Look |
 |-------|---------------|
 | **price** | Google Play Store or the launcher's website |
