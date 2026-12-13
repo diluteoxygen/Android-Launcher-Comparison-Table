@@ -2,7 +2,7 @@
 
 # [निश्चित एंड्रॉइड लॉन्चर तुलना तालिका](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/)
 
-![अंतिम अपडेट: जून 2026](https://img.shields.io/badge/Last%20Updated-June%202026-brightgreen)
+![अंतिम अपडेट: दिसंबर 2026](https://img.shields.io/badge/Last%20Updated-December%202026-brightgreen)
 
 🌐 **[इंटरैक्टिव तालिका देखें](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/)**
 
@@ -37,7 +37,16 @@
 *▪️ **लैंडस्केप सहायता** कॉलम फ़ोन पर लैंडस्केप ओरिएंटेशन में उपयोगिता को संदर्भित करता है। **फोल्डेबल/टैबलेट सहायता** कॉलम समर्पित बड़ी-स्क्रीन या फोल्डेबल लेआउट सहायता को संदर्भित करता है, जो एक सार्थक रूप से भिन्न क्षमता है।*
 
 
-## ⚠️ फ़रवरी 2026 से उल्लेखनीय परिवर्तन
+## दिसंबर 2026 के प्रमुख बदलाव
+
+| लॉन्चर | क्या बदला |
+|---|---|
+| **[iappyxOS Launcher](https://github.com/diluteoxygen/Android-Launcher-Comparison-Table/issues/9)** | Android 10 या उसके बाद के संस्करण वाले ARM64 डिवाइसों के लिए यह ओपन सोर्स लॉन्चर जोड़ा गया। |
+| **[Hyperion Launcher](https://github.com/diluteoxygen/Android-Launcher-Comparison-Table/issues/10)** | 4 दिसंबर के अपडेट के बाद इसे फिर से सक्रिय लॉन्चरों की सूची में शामिल किया गया। |
+| **[Microsoft Launcher](https://github.com/diluteoxygen/Android-Launcher-Comparison-Table/issues/11)** | Material You रंगों के लिए ‘समर्थित’ की जगह ‘अज्ञात’ लिखा गया है। आइकन पैक के समर्थन से यह तय नहीं होता कि रंग वॉलपेपर के अनुसार बदलते हैं। |
+
+<details>
+<summary>पिछले बदलाव</summary>
 
 | लॉन्चर | क्या बदला |
 |---|---|
@@ -46,6 +55,8 @@
 | **Stario** | डेवलपर ने सक्रिय विकास से पीछे हटने का इरादा घोषित किया |
 | **Apex Launcher** | व्यावहारिक रूप से परित्यक्त; अपडेट आवृत्ति डाउनग्रेड |
 | **नए अतिरिक्त** | Octopi Launcher, DNA Launcher, Bliss Launcher, Lynx Launcher, Bridge Launcher, Before Launcher, minimalist phone® |
+
+</details>
 
 ## तुलना
 

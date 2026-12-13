@@ -2,7 +2,7 @@
 
 # [La Tabla Definitiva de Comparación de Launchers para Android](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/)
 
-![Última actualización: junio de 2026](https://img.shields.io/badge/Last%20Updated-June%202026-brightgreen)
+![Última actualización: diciembre de 2026](https://img.shields.io/badge/Last%20Updated-December%202026-brightgreen)
 
 🌐 **[Ver Tabla Interactiva](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/)**
 
@@ -37,7 +37,16 @@ Evaluamos los launchers según los siguientes aspectos:
 *▪️ La columna **Soporte Horizontal** se refiere a qué tan usable es el launcher en orientación horizontal en un teléfono. La columna **Plegables/Tablets** se refiere al soporte dedicado para pantallas grandes o plegables, que es una capacidad bastante distinta.*
 
 
-## ⚠️ Cambios Importantes Desde Febrero de 2026
+## Cambios destacados de diciembre de 2026
+
+| Launcher | Qué cambió |
+|---|---|
+| **[iappyxOS Launcher](https://github.com/diluteoxygen/Android-Launcher-Comparison-Table/issues/9)** | Añadimos este launcher de código abierto para dispositivos ARM64 con Android 10 o posterior. |
+| **[Hyperion Launcher](https://github.com/diluteoxygen/Android-Launcher-Comparison-Table/issues/10)** | Volvió a la lista de launchers activos tras la actualización del 4 de diciembre. |
+| **[Microsoft Launcher](https://github.com/diluteoxygen/Android-Launcher-Comparison-Table/issues/11)** | El soporte de colores de Material You pasó de confirmado a desconocido. La compatibilidad con packs de iconos no garantiza que los colores se adapten al fondo de pantalla. |
+
+<details>
+<summary>Cambios anteriores</summary>
 
 | Launcher | Qué cambió |
 |---|---|
@@ -46,6 +55,8 @@ Evaluamos los launchers según los siguientes aspectos:
 | **Stario** | El desarrollador anunció su intención de dar un paso atrás en el desarrollo activo |
 | **Apex Launcher** | Prácticamente abandonado; se redujo la frecuencia de actualización |
 | **Nuevas incorporaciones** | Octopi Launcher, DNA Launcher, Bliss Launcher, Lynx Launcher, Bridge Launcher, Before Launcher, minimalist phone® |
+
+</details>
 
 ## Comparación
 

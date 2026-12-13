@@ -2,7 +2,7 @@
 
 # [The Definitive Android Launcher Comparison Table](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/)
 
-![Last Updated: June 2026](https://img.shields.io/badge/Last%20Updated-June%202026-brightgreen)
+![Last Updated: December 2026](https://img.shields.io/badge/Last%20Updated-December%202026-brightgreen)
 
 🌐 **[View Interactive Table](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/)**
 
@@ -37,7 +37,16 @@ We mark launchers on the following properties:
 *▪️ The **Landscape Support** column refers to usability in landscape orientation on a phone. The **Foldable/Tablet Support** column refers to dedicated large-screen or foldable layout support, which is a meaningfully different capability.*
 
 
-## ⚠️ Notable Changes Since February 2026
+## Notable changes in December 2026
+
+| Launcher | What Changed |
+|---|---|
+| **[iappyxOS Launcher](https://github.com/diluteoxygen/Android-Launcher-Comparison-Table/issues/9)** | Added this open-source launcher for ARM64 devices running Android 10 or later. |
+| **[Hyperion Launcher](https://github.com/diluteoxygen/Android-Launcher-Comparison-Table/issues/10)** | Moved back to the active list after the December 4 update. |
+| **[Microsoft Launcher](https://github.com/diluteoxygen/Android-Launcher-Comparison-Table/issues/11)** | Changed Material You colors from supported to unknown. Icon pack support alone doesn’t confirm wallpaper-based colors. |
+
+<details>
+<summary>Earlier changes</summary>
 
 | Launcher | What Changed |
 |---|---|
@@ -46,6 +55,8 @@ We mark launchers on the following properties:
 | **Stario** | Developer announced intent to step back from active development |
 | **Apex Launcher** | Effectively abandoned; update frequency downgraded |
 | **New additions** | Octopi Launcher, DNA Launcher, Bliss Launcher, Lynx Launcher, Bridge Launcher, Before Launcher, minimalist phone® |
+
+</details>
 
 ## Comparison
 

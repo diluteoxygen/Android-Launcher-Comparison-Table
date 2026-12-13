@@ -2,7 +2,7 @@
 
 # [안드로이드 런처 비교표 (The Definitive Android Launcher Comparison Table)](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/)
 
-![Last Updated: June 2026](https://img.shields.io/badge/Last%20Updated-June%202026-brightgreen)
+![마지막 업데이트: 2026년 12월](https://img.shields.io/badge/Last%20Updated-December%202026-brightgreen)
 
 🌐 **[인터랙티브 표 보러가기](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/)**
 
@@ -37,7 +37,16 @@
 *▪️ **가로모드 지원** 항목은 휴대폰을 가로로 눕혔을 때의 사용성을 의미합니다. **폴더블/태블릿 지원** 항목은 큰 화면이나 폴더블 기기 전용 레이아웃 지원 여부를 뜻하며, 이는 완전히 다른 기능입니다.*
 
 
-## ⚠️ 2026년 2월 이후 주요 변경사항
+## 2026년 12월 주요 변경 사항
+
+| 런처 | 변경 내용 |
+|---|---|
+| **[iappyxOS Launcher](https://github.com/diluteoxygen/Android-Launcher-Comparison-Table/issues/9)** | Android 10 이상을 실행하는 ARM64 기기용 오픈 소스 런처를 추가했습니다. |
+| **[Hyperion Launcher](https://github.com/diluteoxygen/Android-Launcher-Comparison-Table/issues/10)** | 12월 4일 업데이트를 확인하고 활성 런처 목록으로 옮겼습니다. |
+| **[Microsoft Launcher](https://github.com/diluteoxygen/Android-Launcher-Comparison-Table/issues/11)** | Material You 색상 지원 여부를 ‘지원’에서 ‘미확인’으로 변경했습니다. 아이콘 팩 지원만으로는 배경화면에 따라 색상이 바뀌는지 알 수 없습니다. |
+
+<details>
+<summary>이전 변경 사항</summary>
 
 | 런처 | 변경 내용 |
 |---|---|
@@ -46,6 +55,8 @@
 | **Stario** | 개발자가 활발한 개발에서 손을 떼겠다고 발표 |
 | **Apex Launcher** | 사실상 방치 상태; 업데이트 빈도 하향 조정 |
 | **신규 추가** | Octopi Launcher, DNA Launcher, Bliss Launcher, Lynx Launcher, Bridge Launcher, Before Launcher, minimalist phone® |
+
+</details>
 
 ## 비교표
 
