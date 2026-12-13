@@ -77,8 +77,7 @@ Every launcher object in `launchers.json` must include **all** of the following 
 ## How to Find Correct Values
 
 Record source URLs in optional `sources` and the review date (`YYYY-MM-DD`) in
-`verifiedAt`. List only fields actually checked in `verifiedFields`; the README
-generator adds a literal `*` to every other cell. A source review can verify a
+`verifiedAt`. List only fields actually checked in `verifiedFields`. A source review can verify a
 documented feature or minimum SDK, but cannot establish device compatibility,
 APK safety, or the absence of tracking. Keep unknown and untested values until
 there is evidence. The README edit date does not mean every row was retested.
