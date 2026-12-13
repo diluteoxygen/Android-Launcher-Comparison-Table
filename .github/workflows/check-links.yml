@@ -16,7 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Check URLs from launchers.json
         id: check
@@ -68,4 +68,11 @@ jobs:
           > This issue was created automatically by the **Check Broken Links** workflow.
           > Please verify the URLs and update \`launchers.json\` accordingly."
 
-          gh issue create --title "$TITLE" --body "$BODY" --label "broken-link"
+          label_args=()
+          if gh api "repos/$GITHUB_REPOSITORY/labels/broken-link" --silent 2>/dev/null ||
+             gh label create broken-link --color D93F0B --description "Launcher URLs that need verification"; then
+            label_args=(--label broken-link)
+          else
+            echo "::warning::Could not ensure the broken-link label exists. Filing the report without it."
+          fi
+          gh issue create --title "$TITLE" --body "$BODY" "${label_args[@]}"
