@@ -107,7 +107,7 @@
 | Square Home | Freemium | 🧹 | ⭐⭐⭐⭐ | 중급 | 기타 | ✖️ | ✅ | ✅ | ✅ | ✅ | 🔒 | ✖️ | 🧪 | 5.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/reports/com.ss.squarehome2/latest) | [Link](https://play.google.com/store/apps/details?id=com.ss.squarehome2) |
 | Stario | 무료 | 🧹 | ⭐⭐⭐ 🪦 | 중급 | ⬆️⬇️ | ✖️ | ✅ | ✅ | ❔ | ❔ | 📖 | ✅ | 🧪 | 8.0+ | N/A | [Link](https://github.com/albu-razvan/Stario/releases) |
 | Starlight Launcher | 무료 | 🧹 | ⭐⭐⭐ | 기본 | 기타 | ✖️ | ✅ | ✖️ | ❔ | ❔ | 📖 | ✅ | 🧪 | ❔ | N/A | [Link](https://play.google.com/store/apps/details?id=kenneth.app.starlightlauncher) |
-| Tiny bit Launcher | 무료 | 🧹 | ⭐⭐ | 기본 | 기타 | 🌓 | ✖️ | ✖️ | ❔ | ❔ | 📖 | ✅ | 🧪 | ❔ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/org.n277.lynxlauncher/latest/) | [Link](https://play.google.com/store/apps/details?id=rocks.tbog.tblauncher&hl=en_US) |
+| Tiny bit Launcher | 무료 | 🧹 | ⭐⭐ | 기본 | 기타 | 🌓 | ✖️ | ✖️ | ❔ | ❔ | 📖 | ✅ | 🧪 | ❔ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/org.n277.lynxlauncher/latest/) | [Link](https://github.com/TBog/TBLauncher/releases) |
 | Total Launcher | Freemium | 🧹 | ⭐⭐⭐ | 갓모드 | 🔀 | ✅ | ✅ | ✖️ | ✅ | ✅ | 🔒 | ✖️ | ✖️ | 5.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/com.ss.launcher2/latest/) | [Link](https://play.google.com/store/apps/details?id=com.ss.launcher2) |
 | Wide Launcher | Freemium | ❔ | ⭐⭐ | 고급 | ⬆️⬇️ | ✖️ | ✅ | ✖️ | ❔ | ❔ | 🔒 | ✖️ | 🧪 | 6.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/com.shouter.widelauncher/latest/) | — |
 | XOS Launcher | Freemium | 📢 | ⭐⭐⭐ | 중급 | ⬆️⬇️ | 🌓 | ✅ | ✖️ | 🌓 | 🌓 | 🔒 | ✖️ | 🧪 | 7.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/com.transsion.XOSLauncher/latest/) | [Link](https://play.google.com/store/apps/details?id=com.transsion.XOSLauncher) |
@@ -125,7 +125,7 @@
 <!-- ARCHIVED_TABLE:START -->
 | **이름** | **가격** | **광고/블로트** | **업데이트 빈도** | **커스터마이징** | **앱 서랍 스타일** | **KLWP 지원** | **위젯 지원** | **Material You** | **가로모드 지원** | **폴더블/태블릿** | **코드 공개** | **F-Droid** | **QuickSwitch** | **안드로이드 버전** | **개인정보** | **다운로드** |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| ADW Launcher 2 | Freemium | ❔ | ☠️ | 중급 | ⬆️⬇️ | ✅ | ✅ | ✖️ | ✅ | ✅ | 🔒 | ✖️ | 🧪 | 2.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/org.adw.launcher/latest/) | [Link](https://play.google.com/store/apps/details?id=org.adw.launcher) |
+| ADW Launcher 2 | Freemium | ❔ | ☠️ | 중급 | ⬆️⬇️ | ✅ | ✅ | ✖️ | ✅ | ✅ | 🔒 | ✖️ | 🧪 | 2.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/org.adw.launcher/latest/) | [Link](https://apkpure.net/adw-launcher-2/org.adw.launcher/download) |
 | Alphabet Launcher | 무료 | ❔ | ☠️ | 기본 이하 | ⬆️⬇️ | ✖️ | ✖️ | ✖️ | ❔ | ❔ | 🔒 | ✖️ | 🧪 | ❔ | N/A | — |
 | ASAP Launcher | Freemium | ❔ | ☠️ | 중급 | ⬆️⬇️ | 🌓 | ✖️ | ✖️ | ❔ | ❔ | 🔒 | ✖️ | 🧪 | 5.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/reports/com.citc.asap/latest) | — |
 | Blank Launcher | 무료 | 🧹 | ☠️ | 기본 이하 | ⬆️⬇️ | 🌓 | ✖️ | ✖️ | ✅ | ✅ | 🔒 | ✖️ | 🧪 | 4.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/tyastono.taufiq.blanklauncher/latest/) | — |
@@ -133,7 +133,7 @@
 | Emerald Launcher | 무료 | ❔ | ☠️ | 기본 | ⬆️⬇️ | ✖️ | ✖️ | ✖️ | ✅ | ✅ | 📖 | ✅ | 🧪 | 2.0+ | N/A | — |
 | Evie Launcher | Freemium | ❔ | ☠️ | 중급 | ⬆️⬇️ | 🌓 | ✅ | ✖️ | ❔ | ❔ | 🔒 | ✖️ | 🧪 | ❔ | N/A | — |
 | Flick Launcher | Freemium | ❔ | ☠️ | 중급 | ⬆️⬇️ | ✅ | ✅ | ✖️ | ❔ | ❔ | 🔒 | ✖️ | 🧪 | 5.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/com.universallauncher.universallauncher/latest/) | — |
-| Google Now | 무료 | 🧹 | ☠️ | 기본 | ⬆️⬇️ | ❔ | ✅ | ✖️ | ❔ | ❔ | ❔ | ✖️ | ✖️ | 4.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/com.google.android.launcher/latest/) | [Link](https://www.apkmirror.com/apk/google-inc/google-now-launcher/google-now-launcher-1-4-large-release/) |
+| Google Now | 무료 | 🧹 | ☠️ | 기본 | ⬆️⬇️ | ❔ | ✅ | ✖️ | ❔ | ❔ | ❔ | ✖️ | ✖️ | 4.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/com.google.android.launcher/latest/) | [Link](https://apkpure.net/google-now-launcher/com.google.android.launcher/download) |
 | Holo Launcher | Freemium | 🧹 | ☠️ | 기본 | ⬆️⬇️ | 🌓 | ✅ | ✖️ | ❔ | ❔ | 🔒 | ✖️ | 🧪 | 4.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/com.mobint.hololauncher/latest/) | — |
 | Lawnchair 2 (Legacy Play Store) | 무료 | 🧹 | ☠️ | 고급 | ⬆️⬇️ | 🌓 | ✅ | ✖️ | ✅ | ✅ | 📖 | ✅ | ✅ | 8.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/ch.deletescape.lawnchair.plah/latest/) | [Link](https://play.google.com/store/apps/details?id=ch.deletescape.lawnchair.plah) |
 | Lean Launcher | 무료 | 🧹 | ☠️ | 기본 | ⬆️⬇️ | 🌓 | ✅ | ✖️ | ✅ | ✅ | 📖 | ✅ | ✅ | 5.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/com.hdeva.launcher/latest/) | [Link](https://play.google.com/store/apps/details?id=com.hdeva.launcher) |

@@ -991,7 +991,7 @@
     "quickswitch": "not_tested",
     "androidVersion": "❔",
     "privacyUrl": "https://reports.exodus-privacy.eu.org/en/reports/org.n277.lynxlauncher/latest/",
-    "downloadUrl": "https://play.google.com/store/apps/details?id=rocks.tbog.tblauncher&hl=en_US"
+    "downloadUrl": "https://github.com/TBog/TBLauncher/releases"
   },
   {
     "name": "Total Launcher",
@@ -1123,7 +1123,7 @@
     "quickswitch": "not_tested",
     "androidVersion": "2.0+",
     "privacyUrl": "https://reports.exodus-privacy.eu.org/en/reports/org.adw.launcher/latest/",
-    "downloadUrl": "https://play.google.com/store/apps/details?id=org.adw.launcher"
+    "downloadUrl": "https://apkpure.net/adw-launcher-2/org.adw.launcher/download"
   },
   {
     "name": "Alphabet Launcher",
@@ -1299,7 +1299,7 @@
     "quickswitch": "no",
     "androidVersion": "4.0+",
     "privacyUrl": "https://reports.exodus-privacy.eu.org/en/reports/com.google.android.launcher/latest/",
-    "downloadUrl": "https://www.apkmirror.com/apk/google-inc/google-now-launcher/google-now-launcher-1-4-large-release/"
+    "downloadUrl": "https://apkpure.net/google-now-launcher/com.google.android.launcher/download"
   },
   {
     "name": "Holo Launcher",
