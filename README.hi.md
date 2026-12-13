@@ -30,7 +30,7 @@
 
 **नोट:**
 
-*▪️ आइकन पैक सहायता को एक कॉलम के रूप में सूचीबद्ध नहीं किया गया है क्योंकि इस तालिका में प्रत्येक लॉन्चर आइकन पैक का समर्थन करता है - उन्हें छोड़कर जिन्हें "बुनियादी से कम" अनुकूलनशीलता के साथ चिह्नित किया गया है।*
+*▪️ Material You का मतलब है कि लॉन्चर के रंग वॉलपेपर के अनुसार बदलते हैं। अलग-अलग आइकन पैक का समर्थन अलग हो सकता है।*
 
 *▪️ गोपनीयता रिपोर्ट Exodus Privacy के माध्यम से प्रदान की जाती हैं। सटीकता और ताज़गी भिन्न होती है; इन्हें एक शुरुआती बिंदु के रूप में मानें, निश्चित निर्णय नहीं।*
 
@@ -66,6 +66,8 @@
 | Fossify Launcher | मुफ़्त | 🧹 | ⭐⭐⭐ | बुनियादी | 🔀 | ✖️ | ✅ | ✅ | ✖️ | ❔ | 📖 | ✅ | 🧪 | 6.0+ | N/A | [Link](https://github.com/FossifyOrg/Launcher/releases) |
 | Go Launcher | फ़्रीमियम | 🚨 | ⭐⭐⭐ | उन्नत | 🔀 | 🌓 | ✅ | ✖️ | 🌓 | 🌓 | 🔒 | ✖️ | 🧪 | 5.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/com.gau.go.launcherex/latest/) | [Link](https://play.google.com/store/apps/details?id=com.gau.go.launcherex) |
 | HiOS Launcher 8 | मुफ़्त | 🚨 | ⭐⭐⭐ | उन्नत | ⬆️⬇️ | 🌓 | ✅ | ✖️ | 🌓 | 🌓 | 🔒 | ✖️ | 🧪 | 7.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/com.transsion.hilauncher/latest/) | [Link](https://play.google.com/store/apps/details?id=com.transsion.hilauncher) |
+| Hyperion Launcher | फ़्रीमियम | 🧹 | ⭐⭐ | उन्नत | ⬆️⬇️ | 🌓 | ✅ | ✖️ | ✅ | ✅ | 🧩 | ✖️ | 🧪 | 5.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/projekt.launcher/latest/) | [Link](https://play.google.com/store/apps/details?id=projekt.launcher) |
+| iappyxOS Launcher | मुफ़्त | ❔ | ⭐ | उन्नत | 🔀 | 🧪 | ✅ | 🧪 | 🧪 | 🧪 | 📖 | ❔ | 🧪 | 10+ (ARM64) | N/A | [Link](https://github.com/iappyx/iappyxOS-Launcher#quick-start) |
 | Indistractable Launcher | फ़्रीमियम | ❔ | ⭐⭐ | बुनियादी | ⬆️⬇️ | ✖️ | ✖️ | ✖️ | ✖️ | ✖️ | 🔒 | ✖️ | 🧪 | 4.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/com.indistractablelauncher.android/latest/) | [Link](https://play.google.com/store/apps/details?id=com.indistractablelauncher.android) |
 | KISS Launcher | मुफ़्त | 🧹 | ⭐⭐⭐⭐ | मध्यवर्ती | ⬆️⬇️ | ❔ | ✅ | ✅ | ✅ | ✅ | 📖 | ✅ | 🧪 | 4.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/fr.neamar.kiss/latest/) | [Link](https://play.google.com/store/apps/details?id=fr.neamar.kiss&hl=en&gl=US) |
 | Kvæsitso | मुफ़्त | 🧹 | ⭐⭐⭐⭐ | मध्यवर्ती | ⬆️⬇️ | ✖️ | ✅ | ✅ | ✅ | ✅ | 📖 | ✅ | 🧪 | 8.0+ | N/A | [Link](https://github.com/MM2-0/Kvaesitso/releases) |
@@ -75,7 +77,7 @@
 | Lens Launcher | मुफ़्त | 🧹 | ⭐⭐⭐ | बुनियादी | अन्य | ✖️ | ✖️ | ✖️ | ❔ | ❔ | 📖 | ✅ | 🧪 | ❔ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/nickrout.lenslauncher/latest/) | [Link](https://play.google.com/store/apps/details?id=nickrout.lenslauncher&hl=en&gl=US) |
 | Lunar Launcher | मुफ़्त | 🧹 | ⭐⭐ | मध्यवर्ती | ⬆️⬇️ | ✖️ | ✖️ | ✖️ | ✖️ | ✖️ | 📖 | ✅ | 🧪 | 8.0+ | N/A | [Link](https://github.com/iamrasel/lunar-launcher/releases) |
 | Lynx Launcher | फ़्रीमियम | 🧹 | ⭐⭐ | उन्नत | 🔀 | ✅ | ✅ | ✅ | ❔ | ✖️ | 🔒 | ✖️ | 🧪 | 12.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/org.n277.lynxlauncher/latest/) | [Link](https://play.google.com/store/apps/details?id=org.n277.lynxlauncher) |
-| Microsoft Launcher | मुफ़्त | 📢 | ⭐⭐⭐⭐ | उन्नत | 🔀 | ✅ | ✅ | ✅ | ✅ | ✅ | 🔒 | ✖️ | 🧪 | 7.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/com.microsoft.launcher/latest/) | [Link](https://play.google.com/store/apps/details?id=com.microsoft.launcher) |
+| Microsoft Launcher | मुफ़्त | 📢 | ⭐⭐⭐⭐ | उन्नत | 🔀 | ✅ | ✅ | ❔ | ✅ | ✅ | 🔒 | ✖️ | 🧪 | 7.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/com.microsoft.launcher/latest/) | [Link](https://play.google.com/store/apps/details?id=com.microsoft.launcher) |
 | Minimal Launcher | मुफ़्त | 🧹 | ⭐⭐ | बुनियादी से कम | ⬆️⬇️ | ✖️ | ✖️ | ✖️ | ✖️ | ✖️ | 📖 | ✅ | 🧪 | 4.0+ | N/A | — |
 | minimalist phone® | फ़्रीमियम | 🧹 | ⭐⭐⭐ | बुनियादी | ⬆️⬇️ | ✖️ | ✖️ | ❔ | ❔ | ❔ | 🔒 | ✖️ | 🧪 | ❔ | N/A | [Link](https://play.google.com/store/apps/details?id=com.qqlabs.minimalistlauncher) |
 | Mint Launcher | मुफ़्त | 📢 | ⭐⭐ | मध्यवर्ती | ⬆️⬇️ | 🌓 | ✅ | ✖️ | ✖️ | ✖️ | 🔒 | ✖️ | 🧪 | 5.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/com.mi.android.go.globallauncher/latest/) | [Link](https://play.google.com/store/apps/details?id=com.mi.android.go.globallauncher) |
@@ -122,7 +124,6 @@
 | Flick Launcher | फ़्रीमियम | ❔ | ☠️ | मध्यवर्ती | ⬆️⬇️ | ✅ | ✅ | ✖️ | ❔ | ❔ | 🔒 | ✖️ | 🧪 | 5.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/com.universallauncher.universallauncher/latest/) | — |
 | Google Now | मुफ़्त | 🧹 | ☠️ | बुनियादी | ⬆️⬇️ | ❔ | ✅ | ✖️ | ❔ | ❔ | ❔ | ✖️ | ✖️ | 4.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/com.google.android.launcher/latest/) | [Link](https://www.apkmirror.com/apk/google-inc/google-now-launcher/google-now-launcher-1-4-large-release/) |
 | Holo Launcher | फ़्रीमियम | 🧹 | ☠️ | बुनियादी | ⬆️⬇️ | 🌓 | ✅ | ✖️ | ❔ | ❔ | 🔒 | ✖️ | 🧪 | 4.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/com.mobint.hololauncher/latest/) | — |
-| Hyperion Launcher | फ़्रीमियम | 🧹 | ☠️ | उन्नत | ⬆️⬇️ | 🌓 | ✅ | ✖️ | ✅ | ✅ | 🧩 | ✖️ | 🧪 | 5.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/projekt.launcher/latest/) | [Link](https://play.google.com/store/apps/details?id=projekt.launcher) |
 | Lawnchair 2 (Legacy Play Store) | मुफ़्त | 🧹 | ☠️ | उन्नत | ⬆️⬇️ | 🌓 | ✅ | ✖️ | ✅ | ✅ | 📖 | ✅ | ✅ | 8.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/ch.deletescape.lawnchair.plah/latest/) | [Link](https://play.google.com/store/apps/details?id=ch.deletescape.lawnchair.plah) |
 | Lean Launcher | मुफ़्त | 🧹 | ☠️ | बुनियादी | ⬆️⬇️ | 🌓 | ✅ | ✖️ | ✅ | ✅ | 📖 | ✅ | ✅ | 5.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/com.hdeva.launcher/latest/) | [Link](https://play.google.com/store/apps/details?id=com.hdeva.launcher) |
 | Lightning Launcher | सशुल्क | 🧹 | ☠️ | गॉड मोड | 🔀 | ✅ | ✅ | ✖️ | ❔ | ❔ | 🔒 | ✖️ | 🧪 | ❔ | N/A | — |

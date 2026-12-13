@@ -30,7 +30,7 @@ Evaluamos los launchers según los siguientes aspectos:
 
 **Notas:**
 
-*▪️ El soporte para packs de iconos no aparece como columna aparte porque prácticamente todos los launchers de esta tabla lo permiten, salvo los marcados con personalización "Menos que básica".*
+*▪️ Material You indica si los colores del launcher se adaptan al fondo de pantalla. La compatibilidad varía según el pack de iconos.*
 
 *▪️ Los informes de privacidad provienen de Exodus Privacy. Su precisión y vigencia varían, así que tómalos como punto de partida y no como veredicto definitivo.*
 
@@ -66,6 +66,8 @@ Evaluamos los launchers según los siguientes aspectos:
 | Fossify Launcher | Gratis | 🧹 | ⭐⭐⭐ | Básica | 🔀 | ✖️ | ✅ | ✅ | ✖️ | ❔ | 📖 | ✅ | 🧪 | 6.0+ | N/A | [Link](https://github.com/FossifyOrg/Launcher/releases) |
 | Go Launcher | Freemium | 🚨 | ⭐⭐⭐ | Avanzada | 🔀 | 🌓 | ✅ | ✖️ | 🌓 | 🌓 | 🔒 | ✖️ | 🧪 | 5.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/com.gau.go.launcherex/latest/) | [Link](https://play.google.com/store/apps/details?id=com.gau.go.launcherex) |
 | HiOS Launcher 8 | Gratis | 🚨 | ⭐⭐⭐ | Avanzada | ⬆️⬇️ | 🌓 | ✅ | ✖️ | 🌓 | 🌓 | 🔒 | ✖️ | 🧪 | 7.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/com.transsion.hilauncher/latest/) | [Link](https://play.google.com/store/apps/details?id=com.transsion.hilauncher) |
+| Hyperion Launcher | Freemium | 🧹 | ⭐⭐ | Avanzada | ⬆️⬇️ | 🌓 | ✅ | ✖️ | ✅ | ✅ | 🧩 | ✖️ | 🧪 | 5.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/projekt.launcher/latest/) | [Link](https://play.google.com/store/apps/details?id=projekt.launcher) |
+| iappyxOS Launcher | Gratis | ❔ | ⭐ | Avanzada | 🔀 | 🧪 | ✅ | 🧪 | 🧪 | 🧪 | 📖 | ❔ | 🧪 | 10+ (ARM64) | N/A | [Link](https://github.com/iappyx/iappyxOS-Launcher#quick-start) |
 | Indistractable Launcher | Freemium | ❔ | ⭐⭐ | Básica | ⬆️⬇️ | ✖️ | ✖️ | ✖️ | ✖️ | ✖️ | 🔒 | ✖️ | 🧪 | 4.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/com.indistractablelauncher.android/latest/) | [Link](https://play.google.com/store/apps/details?id=com.indistractablelauncher.android) |
 | KISS Launcher | Gratis | 🧹 | ⭐⭐⭐⭐ | Intermedia | ⬆️⬇️ | ❔ | ✅ | ✅ | ✅ | ✅ | 📖 | ✅ | 🧪 | 4.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/fr.neamar.kiss/latest/) | [Link](https://play.google.com/store/apps/details?id=fr.neamar.kiss&hl=en&gl=US) |
 | Kvæsitso | Gratis | 🧹 | ⭐⭐⭐⭐ | Intermedia | ⬆️⬇️ | ✖️ | ✅ | ✅ | ✅ | ✅ | 📖 | ✅ | 🧪 | 8.0+ | N/A | [Link](https://github.com/MM2-0/Kvaesitso/releases) |
@@ -75,7 +77,7 @@ Evaluamos los launchers según los siguientes aspectos:
 | Lens Launcher | Gratis | 🧹 | ⭐⭐⭐ | Básica | Otro | ✖️ | ✖️ | ✖️ | ❔ | ❔ | 📖 | ✅ | 🧪 | ❔ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/nickrout.lenslauncher/latest/) | [Link](https://play.google.com/store/apps/details?id=nickrout.lenslauncher&hl=en&gl=US) |
 | Lunar Launcher | Gratis | 🧹 | ⭐⭐ | Intermedia | ⬆️⬇️ | ✖️ | ✖️ | ✖️ | ✖️ | ✖️ | 📖 | ✅ | 🧪 | 8.0+ | N/A | [Link](https://github.com/iamrasel/lunar-launcher/releases) |
 | Lynx Launcher | Freemium | 🧹 | ⭐⭐ | Avanzada | 🔀 | ✅ | ✅ | ✅ | ❔ | ✖️ | 🔒 | ✖️ | 🧪 | 12.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/org.n277.lynxlauncher/latest/) | [Link](https://play.google.com/store/apps/details?id=org.n277.lynxlauncher) |
-| Microsoft Launcher | Gratis | 📢 | ⭐⭐⭐⭐ | Avanzada | 🔀 | ✅ | ✅ | ✅ | ✅ | ✅ | 🔒 | ✖️ | 🧪 | 7.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/com.microsoft.launcher/latest/) | [Link](https://play.google.com/store/apps/details?id=com.microsoft.launcher) |
+| Microsoft Launcher | Gratis | 📢 | ⭐⭐⭐⭐ | Avanzada | 🔀 | ✅ | ✅ | ❔ | ✅ | ✅ | 🔒 | ✖️ | 🧪 | 7.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/com.microsoft.launcher/latest/) | [Link](https://play.google.com/store/apps/details?id=com.microsoft.launcher) |
 | Minimal Launcher | Gratis | 🧹 | ⭐⭐ | Menos que básica | ⬆️⬇️ | ✖️ | ✖️ | ✖️ | ✖️ | ✖️ | 📖 | ✅ | 🧪 | 4.0+ | N/A | — |
 | minimalist phone® | Freemium | 🧹 | ⭐⭐⭐ | Básica | ⬆️⬇️ | ✖️ | ✖️ | ❔ | ❔ | ❔ | 🔒 | ✖️ | 🧪 | ❔ | N/A | [Link](https://play.google.com/store/apps/details?id=com.qqlabs.minimalistlauncher) |
 | Mint Launcher | Gratis | 📢 | ⭐⭐ | Intermedia | ⬆️⬇️ | 🌓 | ✅ | ✖️ | ✖️ | ✖️ | 🔒 | ✖️ | 🧪 | 5.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/com.mi.android.go.globallauncher/latest/) | [Link](https://play.google.com/store/apps/details?id=com.mi.android.go.globallauncher) |
@@ -122,7 +124,6 @@ Estos launchers están muertos, descontinuados o abandonados, y ya no reciben ma
 | Flick Launcher | Freemium | ❔ | ☠️ | Intermedia | ⬆️⬇️ | ✅ | ✅ | ✖️ | ❔ | ❔ | 🔒 | ✖️ | 🧪 | 5.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/com.universallauncher.universallauncher/latest/) | — |
 | Google Now | Gratis | 🧹 | ☠️ | Básica | ⬆️⬇️ | ❔ | ✅ | ✖️ | ❔ | ❔ | ❔ | ✖️ | ✖️ | 4.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/com.google.android.launcher/latest/) | [Link](https://www.apkmirror.com/apk/google-inc/google-now-launcher/google-now-launcher-1-4-large-release/) |
 | Holo Launcher | Freemium | 🧹 | ☠️ | Básica | ⬆️⬇️ | 🌓 | ✅ | ✖️ | ❔ | ❔ | 🔒 | ✖️ | 🧪 | 4.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/com.mobint.hololauncher/latest/) | — |
-| Hyperion Launcher | Freemium | 🧹 | ☠️ | Avanzada | ⬆️⬇️ | 🌓 | ✅ | ✖️ | ✅ | ✅ | 🧩 | ✖️ | 🧪 | 5.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/projekt.launcher/latest/) | [Link](https://play.google.com/store/apps/details?id=projekt.launcher) |
 | Lawnchair 2 (Legacy Play Store) | Gratis | 🧹 | ☠️ | Avanzada | ⬆️⬇️ | 🌓 | ✅ | ✖️ | ✅ | ✅ | 📖 | ✅ | ✅ | 8.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/ch.deletescape.lawnchair.plah/latest/) | [Link](https://play.google.com/store/apps/details?id=ch.deletescape.lawnchair.plah) |
 | Lean Launcher | Gratis | 🧹 | ☠️ | Básica | ⬆️⬇️ | 🌓 | ✅ | ✖️ | ✅ | ✅ | 📖 | ✅ | ✅ | 5.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/com.hdeva.launcher/latest/) | [Link](https://play.google.com/store/apps/details?id=com.hdeva.launcher) |
 | Lightning Launcher | De pago | 🧹 | ☠️ | Modo dios | 🔀 | ✅ | ✅ | ✖️ | ❔ | ❔ | 🔒 | ✖️ | 🧪 | ❔ | N/A | — |
