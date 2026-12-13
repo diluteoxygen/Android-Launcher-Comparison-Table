@@ -4,8 +4,6 @@
 
 ![마지막 업데이트: 2026년 12월 13일](https://img.shields.io/badge/Last%20Updated-13%20December%202026-brightgreen)
 
-검토일: 2026년 12월 13일.
-
 [2026년 12월 주요 변경 사항](README.md#notable-changes-in-december-2026)
 
 🌐 **[인터랙티브 표 보러가기](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/)**

@@ -4,8 +4,6 @@
 
 ![Última actualización: 13 de diciembre de 2026](https://img.shields.io/badge/Last%20Updated-13%20December%202026-brightgreen)
 
-Última revisión: 13 de diciembre de 2026.
-
 [Novedades de diciembre de 2026](README.md#notable-changes-in-december-2026)
 
 🌐 **[Ver Tabla Interactiva](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/)**

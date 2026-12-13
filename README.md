@@ -4,8 +4,6 @@
 
 ![Last Updated: 13 December 2026](https://img.shields.io/badge/Last%20Updated-13%20December%202026-brightgreen)
 
-Last reviewed: 13 December 2026.
-
 🌐 **[View Interactive Table](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/)**
 
 This table is made to help find a launcher that checks all boxes in terms of need. If you're new to Android theming or Android in general, create a filter below with customizability set to Basic to get started! Credits to [Grabstertv](https://www.reddit.com/user/Grabstertv/) for doing most of the heavy lifting.
