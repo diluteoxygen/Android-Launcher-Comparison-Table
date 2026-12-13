@@ -125,7 +125,7 @@ Estos launchers están muertos, descontinuados o abandonados, y ya no reciben ma
 <!-- ARCHIVED_TABLE:START -->
 | **Nombre** | **Precio** | **Anuncios/Bloat** | **Frec. de Actualización** | **Personalización** | **Estilo del Cajón** | **Soporte KLWP** | **Soporte de Widgets** | **Material You** | **Soporte Horizontal** | **Plegables/Tablets** | **Disp. del Código** | **F-Droid** | **QuickSwitch** | **Versión de Android** | **Privacidad** | **Descarga** |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| ADW Launcher 2 | Freemium | ❔ | ☠️ | Intermedia | ⬆️⬇️ | ✅ | ✅ | ✖️ | ✅ | ✅ | 🔒 | ✖️ | 🧪 | 2.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/org.adw.launcher/latest/) | [Link](https://apkpure.net/adw-launcher-2/org.adw.launcher/download) |
+| ADW Launcher 2 | Freemium | ❔ | ☠️ | Intermedia | ⬆️⬇️ | ✅ | ✅ | ✖️ | ✅ | ✅ | 🔒 | ✖️ | 🧪 | 2.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/org.adw.launcher/latest/) | [Link](https://www.apkturbo.com/apps/adw-launcher-2/org.adw.launcher/) |
 | Alphabet Launcher | Gratis | ❔ | ☠️ | Menos que básica | ⬆️⬇️ | ✖️ | ✖️ | ✖️ | ❔ | ❔ | 🔒 | ✖️ | 🧪 | ❔ | N/A | — |
 | ASAP Launcher | Freemium | ❔ | ☠️ | Intermedia | ⬆️⬇️ | 🌓 | ✖️ | ✖️ | ❔ | ❔ | 🔒 | ✖️ | 🧪 | 5.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/reports/com.citc.asap/latest) | — |
 | Blank Launcher | Gratis | 🧹 | ☠️ | Menos que básica | ⬆️⬇️ | 🌓 | ✖️ | ✖️ | ✅ | ✅ | 🔒 | ✖️ | 🧪 | 4.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/tyastono.taufiq.blanklauncher/latest/) | — |
@@ -133,7 +133,7 @@ Estos launchers están muertos, descontinuados o abandonados, y ya no reciben ma
 | Emerald Launcher | Gratis | ❔ | ☠️ | Básica | ⬆️⬇️ | ✖️ | ✖️ | ✖️ | ✅ | ✅ | 📖 | ✅ | 🧪 | 2.0+ | N/A | — |
 | Evie Launcher | Freemium | ❔ | ☠️ | Intermedia | ⬆️⬇️ | 🌓 | ✅ | ✖️ | ❔ | ❔ | 🔒 | ✖️ | 🧪 | ❔ | N/A | — |
 | Flick Launcher | Freemium | ❔ | ☠️ | Intermedia | ⬆️⬇️ | ✅ | ✅ | ✖️ | ❔ | ❔ | 🔒 | ✖️ | 🧪 | 5.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/com.universallauncher.universallauncher/latest/) | — |
-| Google Now | Gratis | 🧹 | ☠️ | Básica | ⬆️⬇️ | ❔ | ✅ | ✖️ | ❔ | ❔ | ❔ | ✖️ | ✖️ | 4.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/com.google.android.launcher/latest/) | [Link](https://apkpure.net/google-now-launcher/com.google.android.launcher/download) |
+| Google Now | Gratis | 🧹 | ☠️ | Básica | ⬆️⬇️ | ❔ | ✅ | ✖️ | ❔ | ❔ | ❔ | ✖️ | ✖️ | 4.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/com.google.android.launcher/latest/) | [Link](https://androidapks.com/google-now-launcher/com-google-android-launcher/) |
 | Holo Launcher | Freemium | 🧹 | ☠️ | Básica | ⬆️⬇️ | 🌓 | ✅ | ✖️ | ❔ | ❔ | 🔒 | ✖️ | 🧪 | 4.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/com.mobint.hololauncher/latest/) | — |
 | Lawnchair 2 (Legacy Play Store) | Gratis | 🧹 | ☠️ | Avanzada | ⬆️⬇️ | 🌓 | ✅ | ✖️ | ✅ | ✅ | 📖 | ✅ | ✅ | 8.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/ch.deletescape.lawnchair.plah/latest/) | [Link](https://play.google.com/store/apps/details?id=ch.deletescape.lawnchair.plah) |
 | Lean Launcher | Gratis | 🧹 | ☠️ | Básica | ⬆️⬇️ | 🌓 | ✅ | ✖️ | ✅ | ✅ | 📖 | ✅ | ✅ | 5.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/com.hdeva.launcher/latest/) | [Link](https://play.google.com/store/apps/details?id=com.hdeva.launcher) |
