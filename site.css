@@ -65,3 +65,10 @@ td,th{padding:9px}.scroll .identity{white-space:normal;width:125px;font-size:14p
 @media(prefers-reduced-motion:reduce){*::before,*{transition:none!important;animation:none!important}}
 .dusk{padding-left:31px}.phone i{background:url("dock.svg") center/contain no-repeat}
 @media(max-width:740px){.tools select{padding:0 4px}.tools{gap:6px}.switch button{width:53px}}
+.page h1{font-size:clamp(34px,5vw,58px);overflow-wrap:anywhere}.page{padding-top:48px}.page article>a:not(.identity),.file,summary{display:block;padding:11px 0;min-height:44px}
+.page dl{max-width:680px;margin:26px 0}.page dl>*{padding:8px 0;border-bottom:1px solid var(--line)}summary{cursor:pointer;font-weight:650;color:var(--green)}pre{white-space:pre-wrap;overflow-wrap:anywhere}
+#content form .actions{border-top:1px solid var(--line)}#content form select{max-width:56%}
+#content form{padding-bottom:2px}
+@media(max-width:740px){nav{gap:12px}nav>a[href="#about"]{display:none}.brand{margin-right:auto}.end{margin:0}.line button{padding:0 6px}.hero .actions{gap:4px}}
+@media(max-width:370px){nav .end{display:none}.actions button{padding-inline:7px}}
+.fallback{display:grid;place-items:center;background:#dfede8;color:#125544;min-width:40px;height:40px;border-radius:11px;font-size:20px;font-weight:650}

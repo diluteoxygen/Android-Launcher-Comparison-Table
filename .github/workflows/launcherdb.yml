@@ -1,0 +1,31 @@
+name: Check LauncherDB catalog
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '15 4 1 * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/site.js
+      - run: node scripts/check-site.js
+      - uses: actions/upload-artifact@v4
+        with:
+          name: launcherdb-data
+          path: api/v1/
+      - name: Check generated files are committed
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git status --short
+            echo 'Run node scripts/site.js and commit the generated files.'
+            exit 1
+          fi

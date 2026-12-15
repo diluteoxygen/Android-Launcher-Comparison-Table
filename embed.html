@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>LauncherDB comparison</title><link rel="stylesheet" href="site.css"><base target="_blank"></head><body>
+<a class="brand" href="./"><img width="32" src="icon.svg" alt="">LauncherDB</a><div class="scroll"></div>
+<script src="catalog.js"></script><script>
+fetch('launchers.json').then(r=>r.json()).then(data=>{
+ const ids=new Set((new URLSearchParams(location.search).get('compare')||'').split(','))
+ const list=[...ids].map(id=>data.find(l=>slug(l)===id)).filter(Boolean).slice(0,4)
+ document.querySelector('.scroll').innerHTML=list.length<2?'Choose two to four launchers on LauncherDB.':'<table><thead><tr><th>Feature</th>'+list.map(l=>'<th><a href="launchers/'+slug(l)+'/">'+esc(l.name)+'</a></th>').join('')+'</tr></thead><tbody>'+Object.keys(fields).map(k=>'<tr><th>'+fields[k]+'</th>'+list.map(l=>'<td>'+esc(value(l,k))+'</td>').join('')+'</tr>').join('')+'</tbody></table>'
+})
+</script></body></html>

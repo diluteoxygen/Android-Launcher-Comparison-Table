@@ -42,11 +42,11 @@ function render(){
  const search=(params.get('search')||'').trim().toLowerCase()
  const keys=Object.keys(filters).filter(k=>params.get(k))
  const sort=$('sort').value
- shown=data.filter(l=>(active(l)||params.has('archived'))&&(!params.has('saved')||saved.includes(slug(l)))&&l.name.toLowerCase().includes(search)&&keys.every(k=>l[key(k)]===params.get(k)))
+ shown=data.filter(l=>(active(l)||params.has('archived'))&&(!params.has('saved')||saved.includes(slug(l)))&&(!params.has('list')||params.get('list').split(',').includes(slug(l)))&&l.name.toLowerCase().includes(search)&&keys.every(k=>l[key(k)]===params.get(k)))
  shown.sort((a,b)=>(reverse?-1:1)*((sort==='updateFrequency'?b[sort]-a[sort]:String(a[sort]).localeCompare(String(b[sort])))||a.name.localeCompare(b.name)))
  $('total').textContent=shown.length+' launcher'+(shown.length===1?'':'s')
  $('filter').textContent='Filters'+(keys.length+Number(params.has('archived'))?' ('+(keys.length+Number(params.has('archived')))+')':'')
- $('chips').innerHTML=keys.concat(params.has('archived')?['archived']:[]).map(k=>'<button data-remove="'+k+'">'+(k==='archived'?'Include archived':filters[k]+' · '+esc(label(params.get(k))))+' ×</button>').join('')
+ $('chips').innerHTML=keys.concat(params.has('archived')?['archived']:[],params.has('list')?['list']:[]).map(k=>'<button data-remove="'+k+'">'+(k==='list'?'Shared shortlist':k==='archived'?'Include archived':filters[k]+' · '+esc(label(params.get(k))))+' ×</button>').join('')
  $('saved').setAttribute('aria-pressed',params.has('saved'))
  $('cards').setAttribute('aria-pressed',cards)
  $('table').setAttribute('aria-pressed',!cards)
@@ -89,11 +89,13 @@ $('filter').onclick=()=>{
  form.onsubmit=e=>{e.preventDefault();for(const k of [...Object.keys(filters),'archived'])setParam(k,new FormData(form).get(k));render();closeSheet()}
 }
 async function copy(text,button){try{await navigator.clipboard.writeText(text);const old=button.textContent;button.textContent='Copied';setTimeout(()=>button.textContent=old,1600)}catch{prompt('Copy this text',text)}}
-$('share').onclick=()=>copy(location.href,$('share'))
+$('share').onclick=()=>shareResults()
 $('compare').onclick=()=>{
  const list=selected.map(find)
- modal('Compare launchers','<div class="scroll"><table><thead><tr><th>Feature</th>'+list.map(l=>'<th>'+identity(l)+'</th>').join('')+'</tr></thead><tbody>'+Object.keys(fields).map(k=>'<tr '+(new Set(list.map(l=>value(l,k))).size===1?'class="same"':'')+'><th>'+fields[k]+'</th>'+list.map(l=>'<td>'+esc(value(l,k))+'</td>').join('')+'</tr>').join('')+'</tbody></table></div><label><input type="checkbox" id="diff">Only differences</label><div class="actions"><button id="copy">Copy comparison link</button></div>',false)
+ modal('Compare launchers','<div class="scroll"><table><thead><tr><th>Feature</th>'+list.map(l=>'<th>'+identity(l)+'</th>').join('')+'</tr></thead><tbody>'+Object.keys(fields).map(k=>'<tr '+(new Set(list.map(l=>value(l,k))).size===1?'class="same"':'')+'><th>'+fields[k]+'</th>'+list.map(l=>'<td>'+esc(value(l,k))+'</td>').join('')+'</tr>').join('')+'</tbody></table></div><label><input type="checkbox" id="diff">Only differences</label><div class="actions"><button id="copy">Copy comparison link</button><button id="image">Save image</button><button id="embed">Copy embed</button></div>',false)
  $('diff').onchange=e=>dialog.querySelectorAll('.same').forEach(tr=>tr.hidden=e.target.checked)
+ $('image').onclick=()=>saveImage(list)
+ $('embed').onclick=()=>copy('<iframe title="LauncherDB comparison" loading="lazy" width="100%" height="540" src="'+location.origin+location.pathname+'embed.html?compare='+selected.join(',')+'"></iframe>',$('embed'))
  $('copy').onclick=()=>copy(location.href,$('copy'))
 }
 $('search').oninput=e=>{setParam('search',e.target.value);render()}
@@ -105,9 +107,56 @@ fetch('launchers.json').then(r=>r.json()).then(rows=>{
  data=rows
  try{saved=JSON.parse(localStorage.getItem('launcherdb-saved')||'[]').filter(find)}catch{}
  for(const k of ['price','custom'])if(params.has(k))params.set(k,params.get(k).toLowerCase().replaceAll(' ','_'))
+
  $('search').value=params.get('search')||''
  for(const [k,v] of Object.entries(fields))if(!['price','updateFrequency'].includes(k))$('sort').add(new Option(v,k))
  selected=[...new Set((params.get('compare')||'').split(',').filter(find))].slice(0,4)
  render();refreshTray()
  if(selected.length>1)$('compare').click()
 }).catch(()=>{$('results').textContent='Could not load the catalog. Reload to retry.'})
+function shareResults(){
+ const url=new URL(location.href)
+ if(params.has('saved')){
+  url.searchParams.delete('saved')
+  url.searchParams.set('list',shown.map(slug).join(','))
+ }
+ copy(url.href,$('share'))
+}
+$('finder').onclick=e=>{
+ e.preventDefault()
+ const choices={code:['Open source','open'],ads:['No ads','none'],widget:['Home screen widgets','yes'],materialYou:['Material You colors','yes'],foldable:['Foldable or tablet support','yes'],fdroid:['Available on F-Droid','yes'],quickswitch:['QuickSwitch','yes']}
+ modal('What do you need?', '<p>Pick your must-haves. Only active launchers with confirmed matches are included.</p><form>'+Object.entries(choices).map(([k,[text,v]])=>'<label><input type="checkbox" name="'+k+'" value="'+v+'">'+text+'</label>').join('')+'<div class="actions"><button class="primary" id="matches"></button></div></form>')
+ const form=dialog.querySelector('form')
+ function update(){
+ const count=data.filter(l=>active(l)&&[...new FormData(form)].every(([k,v])=>l[k]===v)).length
+ $('matches').textContent=count?'Show '+count+' matching launcher'+(count===1?'':'s'):'No matches · try fewer features'
+ $('matches').disabled=!count
+ }
+ update();form.onchange=update
+ form.onsubmit=event=>{
+ event.preventDefault()
+ for(const k of [...params.keys()])if(k!=='compare')params.delete(k)
+ for(const [k,v] of new FormData(form))params.set(k,v)
+ $('search').value='';render();dialog.close();$('catalog').scrollIntoView()
+ }
+}
+function saveImage(list){
+ const canvas=document.createElement('canvas')
+ canvas.width=1440;canvas.height=1020
+ const c=canvas.getContext('2d')
+ c.fillStyle='#f8faf8';c.fillRect(0,0,1440,1020)
+ function text(t,x,y,size,width,color='#153c36'){
+ c.font='600 '+size+'px system-ui';c.fillStyle=color;c.fillText(t,x,y,width)
+ }
+ text('LauncherDB',44,72,48,540)
+ const width=1100/list.length
+ list.forEach((l,i)=>text(l.name,300+i*width,150,29,width-12))
+ Object.keys(fields).forEach((k,i)=>{
+ const y=205+i*53
+ c.fillStyle='#dae5df';c.fillRect(44,y-35,1352,1)
+ text(fields[k],44,y,24,240,'#48685f')
+ list.forEach((l,j)=>text(value(l,k),300+j*width,y,24,width-12))
+ })
+ text(location.origin+location.pathname,44,985,24,1350,'#006b57')
+ const a=document.createElement('a');a.download='LauncherDB.png';a.href=canvas.toDataURL();a.click()
+}

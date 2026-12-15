@@ -1,13 +1,18 @@
 🌐 **Language / भाषा / 언어 / Idioma:** [English](README.md) | [हिन्दी](README.hi.md) | [한국어](README.ko.md) | [Español](README.es.md)
 
-# [The Definitive Android Launcher Comparison Table](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/)
+# [LauncherDB · Android launcher comparison](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/)
 
 ![Last Updated: 13 December 2026](https://img.shields.io/badge/Last%20Updated-13%20December%202026-brightgreen)
 
 🌐 **[View Interactive Table](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/)**
 
-This table is made to help find a launcher that checks all boxes in terms of need. If you're new to Android theming or Android in general, create a filter below with customizability set to Basic to get started! Credits to [Grabstertv](https://www.reddit.com/user/Grabstertv/) for doing most of the heavy lifting.
+Compare Android launchers by price, ads, customization, widgets and device support. Save a shortlist on your device or share a comparison. Based on the original work of [Grabstertv](https://www.reddit.com/user/Grabstertv/).
 
+[Browse comparisons](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/explore/) · [State of Android launchers](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/data/) · [JSON](api/v1/launchers.json) · [CSV](api/v1/launchers.csv) · [Changes](api/v1/changelog.json)
+
+[![LauncherDB home screen](preview.png)](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/)
+
+Edit `launchers.json`, run `node scripts/generate.js` and `node scripts/check-site.js`, then commit the generated pages and data together. Preview with `python3 -m http.server 8000`. Snapshot dates record when a change was captured. SHA-256 values cover compact JSON from `JSON.stringify`. Public profiles include optional README badges and a link to submit supporting evidence for review.
 
 ## Comparison Basis
 
