@@ -1,6 +1,6 @@
 🌐 **Language / भाषा / 언어 / Idioma:** [English](README.md) | [हिन्दी](README.hi.md) | [한국어](README.ko.md) | [Español](README.es.md)
 
-# [La Tabla Definitiva de Comparación de Launchers para Android](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/)
+# [LauncherDB · Comparativa de launchers para Android](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/)
 
 ![Última actualización: 13 de diciembre de 2026](https://img.shields.io/badge/Last%20Updated-13%20December%202026-brightgreen)
 

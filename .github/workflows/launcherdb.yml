@@ -18,6 +18,11 @@ jobs:
           node-version: 22
       - run: node scripts/site.js
       - run: node scripts/check-site.js
+      - run: node scripts/package-data.js "$RUNNER_TEMP/launcherdb-data"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: launcherdb-portable
+          path: ${{ runner.temp }}/launcherdb-data/
       - uses: actions/upload-artifact@v4
         with:
           name: launcherdb-data

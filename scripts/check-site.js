@@ -26,3 +26,14 @@ for(const url of urls){
  }
 }
 console.log(urls.length+' unique pages checked')
+const digest=require('node:crypto')
+for(const entry of api('changelog')){
+ const rows=JSON.parse(read('api/v1/'+entry.snapshot))
+ assert.equal(digest.createHash('sha256').update(JSON.stringify(rows)).digest('hex'),entry.sha256)
+ assert.equal(rows.length,entry.stats.total)
+ const live=rows.filter(l=>!l.archived)
+ assert.equal(live.length,entry.stats.active)
+ assert.equal(live.filter(l=>l.code==='open').length,entry.stats['open-source'])
+ assert.equal(live.filter(l=>l.ads==='none').length,entry.stats['ad-free'])
+ assert.ok(read('feed.xml').includes(entry.snapshot))
+}

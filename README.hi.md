@@ -1,6 +1,6 @@
 🌐 **Language / भाषा / 언어 / Idioma:** [English](README.md) | [हिन्दी](README.hi.md) | [한국어](README.ko.md) | [Español](README.es.md)
 
-# [निश्चित एंड्रॉइड लॉन्चर तुलना तालिका](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/)
+# [LauncherDB · एंड्रॉइड लॉन्चर की तुलना](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/)
 
 ![अंतिम अपडेट: 13 दिसंबर 2026](https://img.shields.io/badge/Last%20Updated-13%20December%202026-brightgreen)
 

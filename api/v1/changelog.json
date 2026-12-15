@@ -1,6 +1,7 @@
 [
   {
-    "recorded": "2026-12-15",
+    "recorded": "2026-12-13",
+    "commit": "c2812f9e463aa55975d9387384d505d35b3c10ef",
     "sha256": "61d3234f8be9a30396d7679ba1d8ff8eddeda30e7c9aa466aa0f0a4f08646212",
     "snapshot": "snapshots/61d3234f8be9a303.json",
     "stats": {
@@ -15,6 +16,58 @@
       "material-you": 18
     },
     "added": [
+      "Expressive Launcher",
+      "iappyxOS Launcher",
+      "Supernova Launcher"
+    ],
+    "removed": [],
+    "changed": [
+      "Microsoft Launcher",
+      "Tiny bit Launcher",
+      "ADW Launcher 2",
+      "Google Now",
+      "Hyperion Launcher"
+    ]
+  },
+  {
+    "recorded": "2026-08-05",
+    "commit": "9d671fbec1efbf703255002515d4695441cba89f",
+    "sha256": "51b83d402aac9bcd17794380a6786f438c6bcd602b4decfaf9f95df71ccd43c1",
+    "snapshot": "snapshots/51b83d402aac9bcd.json",
+    "stats": {
+      "total": 66,
+      "active": 48,
+      "archived": 18,
+      "open-source": 18,
+      "ad-free": 37,
+      "foldables": 19,
+      "quickswitch": 2,
+      "fdroid": 17,
+      "material-you": 18
+    },
+    "added": [
+      "DUOWEB Simple Launcher"
+    ],
+    "removed": [],
+    "changed": []
+  },
+  {
+    "recorded": "2026-07-10",
+    "commit": "f88f20b94186caa61b3a9c361c18f517ba6802ae",
+    "sha256": "bf43d9f3da6f2993e633e4d27c506daa4104f81fe73604b1b57d4338f720c206",
+    "snapshot": "snapshots/bf43d9f3da6f2993.json",
+    "stats": {
+      "total": 65,
+      "active": 47,
+      "archived": 18,
+      "open-source": 18,
+      "ad-free": 36,
+      "foldables": 19,
+      "quickswitch": 2,
+      "fdroid": 17,
+      "material-you": 18
+    },
+    "added": [
       "Action Launcher",
       "AIO Launcher",
       "Ap15 Launcher",
@@ -25,13 +78,9 @@
       "Bridge Launcher",
       "Discreet Launcher",
       "DNA Launcher",
-      "DUOWEB Simple Launcher",
-      "Expressive Launcher",
       "Fossify Launcher",
       "Go Launcher",
       "HiOS Launcher 8",
-      "Hyperion Launcher",
-      "iappyxOS Launcher",
       "Indistractable Launcher",
       "KISS Launcher",
       "Kvæsitso",
@@ -60,7 +109,6 @@
       "Square Home",
       "Stario",
       "Starlight Launcher",
-      "Supernova Launcher",
       "Tiny bit Launcher",
       "Total Launcher",
       "Wide Launcher",
@@ -77,6 +125,7 @@
       "Flick Launcher",
       "Google Now",
       "Holo Launcher",
+      "Hyperion Launcher",
       "Lawnchair 2 (Legacy Play Store)",
       "Lean Launcher",
       "Lightning Launcher",

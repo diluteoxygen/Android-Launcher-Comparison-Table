@@ -117,3 +117,9 @@ Be respectful and constructive. This is a community-maintained resource — trea
 ## License
 
 This project is licensed under the **GPL-3.0** license. By contributing, you agree that your contributions will be licensed under the same terms. See the [LICENSE](LICENSE) file for details.
+
+## Reviewing developer evidence
+
+Use the [evidence form](https://github.com/diluteoxygen/Android-Launcher-Comparison-Table/issues/new?template=feature-evidence.yml) for corrections. A maintainer must independently confirm the submitter controls the project using its official repository or publisher page and verify the proposed field against a specific release. Record the review in the pull request. A badge or a self-declared role cannot establish identity.
+
+For each confirmed field add one object to `evidence.json`. Include the launcher slug in `launcher`, the catalog key in `field`, the exact typed catalog `value`, release `version`, public `publisher`, HTTPS URLs for publisher `identity` and feature `evidence`, the maintainer’s public `reviewer` handle and ISO review `date`. Recheck or remove the entry if its value changes. Unconfirmed user corrections can be accepted without a developer label. Run `node scripts/site.js` then `node scripts/check-site.js` before committing.

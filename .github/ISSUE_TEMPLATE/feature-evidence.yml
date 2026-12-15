@@ -1,0 +1,42 @@
+name: Review a launcher feature
+description: Submit a version-specific feature correction with public evidence.
+title: "[Evidence] "
+body:
+  - type: input
+    id: launcher
+    attributes:
+      label: Launcher name and package ID
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Tested launcher version and Android version
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Which field should change?
+      description: Include the current value, proposed value, steps to reproduce and any device restrictions.
+    validations:
+      required: true
+  - type: input
+    id: evidence
+    attributes:
+      label: Public evidence URL
+      description: Link to a release, source commit or published documentation.
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: Relationship to this launcher
+      options:
+        - User or independent contributor
+        - Developer or maintainer
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: Maintainers review each field before publishing. A submission or badge does not confer verified status.
