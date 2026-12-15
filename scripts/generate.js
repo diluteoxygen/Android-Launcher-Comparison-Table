@@ -314,26 +314,8 @@ function generateReadme(filename, priceMap, customMap, drawerMap, activeHeader, 
 // ────────────────────────────────────────────────────────────────────
 
 function generateHtml() {
-  const filepath = path.join(ROOT, 'index.html');
-  let content = fs.readFileSync(filepath, 'utf8');
-
-  const lines = DATA.map(l => makeHtmlLauncherLine(l));
-  const dataBlock = '        const launchers = [\n' + lines.join('\n') + '\n        ];';
-
-  content = patchBetweenMarkers(
-    content,
-    '// DATA:START',
-    '// DATA:END',
-    dataBlock
-  );
-
-  fs.writeFileSync(filepath, content, 'utf8');
-  console.log('✅ Generated: index.html');
+  require('./site.js');
 }
-
-// ────────────────────────────────────────────────────────────────────
-// Main
-// ────────────────────────────────────────────────────────────────────
 
 try {
   const SEP = '|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|';
