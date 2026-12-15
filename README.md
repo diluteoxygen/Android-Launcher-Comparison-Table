@@ -1,4 +1,4 @@
-# [LauncherDB · Android launcher comparison](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/)
+# [LauncherDB · The Definitive Android Launcher Comparison Table](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/)
 
 ![Last Updated: 13 December 2026](https://img.shields.io/badge/Last%20Updated-13%20December%202026-brightgreen)
 
@@ -11,8 +11,6 @@ Compare Android launchers by price, ads, customization, widgets and device suppo
 [![LauncherDB home screen](preview.png)](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/)
 
 [Browse comparisons](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/explore/) · [Catalog history](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/data/#history) · [JSON](api/v1/launchers.json) · [CSV](api/v1/launchers.csv) · [Changelog](api/v1/changelog.json) · [RSS](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/feed.xml)
-
-Based on the original work of [Grabstertv](https://www.reddit.com/user/Grabstertv/).
 
 ## Comparison Basis
 
@@ -205,4 +203,4 @@ These launchers are dead, discontinued, or abandoned, and are no longer actively
 
 ## Acknowledgements
 
-- [Grabster Studios](https://x.com/grabsterstudios)
+- [Grabstertv (Grabster Studios)](https://x.com/grabsterstudios) created the original comparison table.
