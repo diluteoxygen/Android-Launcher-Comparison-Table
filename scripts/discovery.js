@@ -1,4 +1,5 @@
 const {fields,slug,esc,icon,links,value,repo}=require('../catalog.js')
+const {rankAlternatives,cards,method}=require('./alternatives.js')
 module.exports=function discover({data,page,write,base}){
  const live=data.filter(l=>!l.archived)
  const byId=id=>live.find(l=>slug(l)===id)
@@ -38,10 +39,16 @@ module.exports=function discover({data,page,write,base}){
  for(const l of targets){
   const url='alternatives/'+slug(l)+'/'
   alternatives+='<a href="'+url+'">'+esc(l.name)+' alternatives</a>'
-  const keys=['customisability','appDrawerStyle','widget','ads','price','code','materialYou','foldable'].filter(k=>!['unknown','not_tested'].includes(l[k]))
-  const matches=live.filter(x=>x!==l).map(x=>({x,same:keys.filter(k=>x[k]===l[k])})).sort((a,b)=>b.same.length-a.same.length||a.x.name.localeCompare(b.x.name)).slice(0,6)
-  page(url,l.name+' alternatives','Closest active options by number of matching fields. Each known field counts once. Ties are alphabetical.',
-  '<p>Compared on '+keys.map(k=>fields[k]).join(', ')+'.</p><div class="grid">'+matches.map(({x,same})=>card(x,`<strong>${same.length} of ${keys.length} match</strong><p>Differences or missing data: ${keys.filter(k=>!same.includes(k)).map(k=>fields[k]).join(', ')||'None'}</p><a href="./?compare=${slug(l)},${slug(x)}#catalog">Compare both →</a>`)).join('')+'</div>')
+  const matches=rankAlternatives(l,live).slice(0,6)
+  page(url,l.name+' alternatives',
+   'Compare active launchers that offer similar features or improvements, with the trade-offs shown for each.',
+   `<div class="alternative-list standalone-alternatives">${cards(l,matches)}</div>
+    <details><summary>How we rank alternatives</summary><p>${method}</p></details>`,
+   {className:'alternatives-page',headerSide:`<div class="launcher-heading-side alternatives-heading-side">
+    <div><span>Replacing</span>${profile(l)}</div>
+    <p>${esc([value(l,'price'),value(l,'ads'),value(l,'customisability')+' customization'].join(' · '))}</p>
+   </div>`})
+
  }
  page('explore/','Explore LauncherDB','Browse by feature, compare two launchers or find a replacement.',`<div class="grid"><article><h2>By feature</h2>${directory}</article><article><h2>Head to head</h2>${comparisons}</article><article><h2>Alternatives</h2>${alternatives}</article></div>`)
  require('./snapshot.js')({data,stats,write})
