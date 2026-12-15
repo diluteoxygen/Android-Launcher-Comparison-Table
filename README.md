@@ -1,4 +1,6 @@
-# LauncherDB
+# [LauncherDB · Android launcher comparison](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/)
+
+![Last Updated: 13 December 2026](https://img.shields.io/badge/Last%20Updated-13%20December%202026-brightgreen)
 
 Compare Android launchers by price, ads, customization, widgets and device support. Save a shortlist or share a side-by-side comparison.
 
