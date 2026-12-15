@@ -46,12 +46,15 @@ function row(l,card){
  return '<tr><td><div class="row"><label>'+box+'</label>'+identity(l)+save+'</div></td>'+Object.keys(fields).map(k=>'<td>'+esc(value(l,k))+'</td>').join('')+'<td>'+links(l)+'</td></tr>'
 }
 function setParam(k,v){if(v)params.set(k,v);else params.delete(k)}
+function searchableName(name){
+ return name.toLowerCase().replaceAll('æ','ae')
+}
 function render(){
  const cards=view?view==='cards':mobile.matches
- const search=(params.get('search')||'').trim().toLowerCase()
+ const search=searchableName((params.get('search')||'').trim())
  const keys=Object.keys(filters).filter(k=>params.get(k))
  const sort=$('sort').value
- shown=data.filter(l=>(active(l)||params.has('archived'))&&(!params.has('saved')||saved.includes(slug(l)))&&(!params.has('list')||params.get('list').split(',').includes(slug(l)))&&l.name.toLowerCase().includes(search)&&keys.every(k=>l[key(k)]===params.get(k)))
+ shown=data.filter(l=>(active(l)||params.has('archived'))&&(!params.has('saved')||saved.includes(slug(l)))&&(!params.has('list')||params.get('list').split(',').includes(slug(l)))&&searchableName(l.name).includes(search)&&keys.every(k=>l[key(k)]===params.get(k)))
  shown.sort((a,b)=>(reverse?-1:1)*((sort==='updateFrequency'?b[sort]-a[sort]:String(a[sort]).localeCompare(String(b[sort])))||a.name.localeCompare(b.name)))
  $('total').textContent=shown.length+' launcher'+(shown.length===1?'':'s')
  $('filter').textContent='Filters'+(keys.length+Number(params.has('archived'))?' ('+(keys.length+Number(params.has('archived')))+')':'')

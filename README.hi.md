@@ -84,7 +84,7 @@
 | iappyxOS Launcher | मुफ़्त | ❔ | ⭐ | उन्नत | 🔀 | 🧪 | ✅ | 🧪 | 🧪 | 🧪 | 📖 | ❔ | 🧪 | 10+ (ARM64) | N/A | [Link](https://github.com/iappyx/iappyxOS-Launcher#quick-start) |
 | Indistractable Launcher | फ़्रीमियम | ❔ | ⭐⭐ | बुनियादी | ⬆️⬇️ | ✖️ | ✖️ | ✖️ | ✖️ | ✖️ | 🔒 | ✖️ | 🧪 | 4.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/com.indistractablelauncher.android/latest/) | [Link](https://play.google.com/store/apps/details?id=com.indistractablelauncher.android) |
 | KISS Launcher | मुफ़्त | 🧹 | ⭐⭐⭐⭐ | मध्यवर्ती | ⬆️⬇️ | ❔ | ✅ | ✅ | ✅ | ✅ | 📖 | ✅ | 🧪 | 4.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/fr.neamar.kiss/latest/) | [Link](https://play.google.com/store/apps/details?id=fr.neamar.kiss&hl=en&gl=US) |
-| Kvæsitso | मुफ़्त | 🧹 | ⭐⭐⭐⭐ | मध्यवर्ती | ⬆️⬇️ | ✖️ | ✅ | ✅ | ✅ | ✅ | 📖 | ✅ | 🧪 | 8.0+ | N/A | [Link](https://github.com/MM2-0/Kvaesitso/releases) |
+| Kvæsitso | मुफ़्त | 🧹 | ⭐⭐⭐⭐ | मध्यवर्ती | ⬆️⬇️ | ✖️ | ✅ | ✅ | ✅ | ✅ | 📖 | ✅ | 🧪 | 8.0+ | N/A | [Link](https://f-droid.org/en/packages/de.mm20.launcher2.release/) |
 | Launcher iOS 18 | फ़्रीमियम | 🧹 | ⭐⭐⭐ | उन्नत | ⬅️➡️ | ✖️ | ✅ | ✖️ | ✖️ | ✖️ | 🔒 | ✖️ | 🧪 | 4.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/com.luutinhit.ioslauncher/latest/) | — |
 | Launcher<3 | मुफ़्त | 🧹 | ⭐⭐ | बुनियादी | ⬆️⬇️ | 🌓 | ✅ | ✖️ | ✅ | ✅ | 📖 | ✅ | ✅ | 4.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/com.jasonkung.launcher3/latest/) | — |
 | Lawnchair 15 (Beta) | मुफ़्त | 🧹 | ⭐⭐⭐⭐ | उन्नत | ⬆️⬇️ | 🌓 | ✅ | ✅ | ✅ | ✅ | 📖 | ✅ | ✅ | 8.0+ | N/A | [GitHub](https://github.com/LawnchairLauncher/lawnchair/releases) / [Play Store](https://play.google.com/store/apps/details?id=app.lawnchair.play) |

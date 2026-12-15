@@ -1,5 +1,26 @@
 [
   {
+    "recorded": "2026-12-15",
+    "sha256": "2b5f314e978db76c996cee1d4ed25678b9dfc4d1fabc962f17158b7149c2e80e",
+    "snapshot": "snapshots/2b5f314e978db76c.json",
+    "stats": {
+      "total": 69,
+      "active": 52,
+      "archived": 17,
+      "open-source": 21,
+      "ad-free": 39,
+      "foldables": 20,
+      "quickswitch": 2,
+      "fdroid": 18,
+      "material-you": 18
+    },
+    "added": [],
+    "removed": [],
+    "changed": [
+      "Kvæsitso"
+    ]
+  },
+  {
     "recorded": "2026-12-13",
     "commit": "c2812f9e463aa55975d9387384d505d35b3c10ef",
     "sha256": "61d3234f8be9a30396d7679ba1d8ff8eddeda30e7c9aa466aa0f0a4f08646212",

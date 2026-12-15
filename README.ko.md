@@ -84,7 +84,7 @@
 | iappyxOS Launcher | 무료 | ❔ | ⭐ | 고급 | 🔀 | 🧪 | ✅ | 🧪 | 🧪 | 🧪 | 📖 | ❔ | 🧪 | 10+ (ARM64) | N/A | [Link](https://github.com/iappyx/iappyxOS-Launcher#quick-start) |
 | Indistractable Launcher | Freemium | ❔ | ⭐⭐ | 기본 | ⬆️⬇️ | ✖️ | ✖️ | ✖️ | ✖️ | ✖️ | 🔒 | ✖️ | 🧪 | 4.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/com.indistractablelauncher.android/latest/) | [Link](https://play.google.com/store/apps/details?id=com.indistractablelauncher.android) |
 | KISS Launcher | 무료 | 🧹 | ⭐⭐⭐⭐ | 중급 | ⬆️⬇️ | ❔ | ✅ | ✅ | ✅ | ✅ | 📖 | ✅ | 🧪 | 4.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/fr.neamar.kiss/latest/) | [Link](https://play.google.com/store/apps/details?id=fr.neamar.kiss&hl=en&gl=US) |
-| Kvæsitso | 무료 | 🧹 | ⭐⭐⭐⭐ | 중급 | ⬆️⬇️ | ✖️ | ✅ | ✅ | ✅ | ✅ | 📖 | ✅ | 🧪 | 8.0+ | N/A | [Link](https://github.com/MM2-0/Kvaesitso/releases) |
+| Kvæsitso | 무료 | 🧹 | ⭐⭐⭐⭐ | 중급 | ⬆️⬇️ | ✖️ | ✅ | ✅ | ✅ | ✅ | 📖 | ✅ | 🧪 | 8.0+ | N/A | [Link](https://f-droid.org/en/packages/de.mm20.launcher2.release/) |
 | Launcher iOS 18 | Freemium | 🧹 | ⭐⭐⭐ | 고급 | ⬅️➡️ | ✖️ | ✅ | ✖️ | ✖️ | ✖️ | 🔒 | ✖️ | 🧪 | 4.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/com.luutinhit.ioslauncher/latest/) | — |
 | Launcher<3 | 무료 | 🧹 | ⭐⭐ | 기본 | ⬆️⬇️ | 🌓 | ✅ | ✖️ | ✅ | ✅ | 📖 | ✅ | ✅ | 4.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/com.jasonkung.launcher3/latest/) | — |
 | Lawnchair 15 (Beta) | 무료 | 🧹 | ⭐⭐⭐⭐ | 고급 | ⬆️⬇️ | 🌓 | ✅ | ✅ | ✅ | ✅ | 📖 | ✅ | ✅ | 8.0+ | N/A | [GitHub](https://github.com/LawnchairLauncher/lawnchair/releases) / [Play Store](https://play.google.com/store/apps/details?id=app.lawnchair.play) |

@@ -185,7 +185,25 @@
     "quickswitch": "not_tested",
     "androidVersion": "8.0+",
     "privacyUrl": "",
-    "downloadUrl": "https://github.com/MM2-0/Kvaesitso/releases"
+    "downloadUrl": "https://f-droid.org/en/packages/de.mm20.launcher2.release/",
+    "sources": [
+      "https://github.com/MM2-0/Kvaesitso",
+      "https://kvaesitso.mm20.de/docs/user-guide/",
+      "https://kvaesitso.mm20.de/docs/user-guide/customization/color-schemes.html",
+      "https://f-droid.org/en/packages/de.mm20.launcher2.release/",
+      "https://github.com/MM2-0/Kvaesitso/releases"
+    ],
+    "verifiedFields": [
+      "price",
+      "widget",
+      "materialYou",
+      "code",
+      "fdroid",
+      "androidVersion",
+      "downloadUrl"
+    ],
+    "verifiedAt": "2026-12-16",
+    "downloadNote": "The official F-Droid build omits some integrations that depend on proprietary services. See the project’s installation guide for other builds."
   },
   {
     "name": "Launcher<3",
