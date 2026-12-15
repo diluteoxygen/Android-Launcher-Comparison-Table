@@ -10,6 +10,7 @@ const find=id=>data.find(l=>slug(l)===id)
 function notify(message){clearTimeout(timer);$('notice').textContent=message;timer=setTimeout(()=>$('notice').textContent='',2600)}
 function sync(){history.replaceState(null,'',location.pathname+(params.size?'?'+params:'')+location.hash)}
 function modal(title,html,narrow=true){
+ dialog.style.translate=''
  $('title').textContent=title
  $('content').innerHTML=html
  dialog.classList.toggle('narrow',narrow)
@@ -21,9 +22,17 @@ function exit(el,ms,done){
  if(reduce.matches)return done()
  el.getAnimations().forEach(a=>a.cancel())
  const a=el.animate([{opacity:1,translate:'0 0'},{opacity:0,translate:'0 9px'}],{duration:ms,easing:'ease-in'})
- a.onfinish=done
+ a.id='dismiss';a.onfinish=done
 }
-function closeSheet(){exit(dialog,150,()=>dialog.close())}
+function closeSheet(){
+ if(!dialog.open)return
+ const style=getComputedStyle(dialog)
+ const from={opacity:style.opacity,translate:style.translate}
+ dialog.getAnimations().forEach(a=>a.cancel())
+ if(reduce.matches)return dialog.close()
+ const animation=dialog.animate([from,{opacity:0,translate:'0 '+(Math.max(0,offset)+12)+'px'}],{duration:150,easing:'ease-in'})
+ animation.onfinish=()=>dialog.close()
+}
 $('close').onclick=closeSheet
 dialog.oncancel=e=>{e.preventDefault();closeSheet()}
 dialog.onclick=e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientY<r.top||e.clientY>r.bottom||e.clientX<r.left||e.clientX>r.right)closeSheet()}}
@@ -55,7 +64,7 @@ function render(){
  sync()
 }
 function refreshTray(){
- tray.getAnimations().forEach(a=>{if(a.constructor.name==='Animation')a.cancel()})
+ tray.getAnimations().forEach(a=>{if(a.id==='dismiss')a.cancel()})
  if(selected.length)tray.hidden=false
  else if(!tray.hidden)exit(tray,140,()=>tray.hidden=true)
  $('count').textContent=selected.length+' selected'
@@ -109,6 +118,7 @@ fetch('launchers.json').then(r=>r.json()).then(rows=>{
  for(const k of ['price','custom'])if(params.has(k))params.set(k,params.get(k).toLowerCase().replaceAll(' ','_'))
 
  $('search').value=params.get('search')||''
+ if((params.get('compare')||'').split(',').some(id=>find(id)?.archived))params.set('archived','on')
  for(const [k,v] of Object.entries(fields))if(!['price','updateFrequency'].includes(k))$('sort').add(new Option(v,k))
  selected=[...new Set((params.get('compare')||'').split(',').filter(find))].slice(0,4)
  render();refreshTray()
@@ -160,3 +170,48 @@ function saveImage(list){
  text(location.origin+location.pathname,44,985,24,1350,'#006b57')
  const a=document.createElement('a');a.download='LauncherDB.png';a.href=canvas.toDataURL();a.click()
 }
+
+// The sheet header owns the drag. Form content keeps native scrolling.
+const handle=dialog.querySelector('.line')
+let drag,frame,velocity=0,offset=0
+function position(y){
+ offset=y
+ dialog.style.translate='0 '+y+'px'
+}
+function settle(){
+ let last=performance.now()
+ function step(now){
+  const dt=Math.min(0.025,(now-last)/1000)
+  last=now
+  velocity+=(-460*offset-39*velocity)*dt
+  position(offset+velocity*dt)
+  if(Math.abs(offset)<0.4&&Math.abs(velocity)<6){position(0);velocity=0;return}
+  frame=requestAnimationFrame(step)
+ }
+ frame=requestAnimationFrame(step)
+}
+handle.onpointerdown=e=>{
+ if(!mobile.matches||reduce.matches||!dialog.classList.contains('narrow')||e.target.closest('button')||!e.isPrimary)return
+ cancelAnimationFrame(frame)
+ const current=parseFloat(getComputedStyle(dialog).translate.split(' ')[1])||0
+ dialog.getAnimations().forEach(a=>a.cancel())
+ position(current)
+ handle.setPointerCapture(e.pointerId)
+ drag={id:e.pointerId,y:e.clientY,time:e.timeStamp}
+}
+handle.onpointermove=e=>{
+ if(drag?.id!==e.pointerId)return
+ const dy=e.clientY-drag.y
+ const next=offset+dy
+ const y=next<0?Math.max(-12,offset+dy*.18):next
+ velocity=(y-offset)*1000/Math.max(8,e.timeStamp-drag.time)
+ position(y);drag.y=e.clientY;drag.time=e.timeStamp
+}
+handle.onpointerup=handle.onpointercancel=e=>{
+ if(drag?.id!==e.pointerId)return
+ if(e.timeStamp-drag.time>80)velocity=0
+ drag=null
+ if(e.type==='pointerup'&&offset+velocity*.12>dialog.clientHeight*.26)closeSheet()
+ else settle()
+}
+dialog.onclose=()=>{cancelAnimationFrame(frame);drag=null;offset=velocity=0;dialog.style.translate=''}

@@ -72,3 +72,11 @@ td,th{padding:9px}.scroll .identity{white-space:normal;width:125px;font-size:14p
 @media(max-width:740px){nav{gap:12px}nav>a[href="#about"]{display:none}.brand{margin-right:auto}.end{margin:0}.line button{padding:0 6px}.hero .actions{gap:4px}}
 @media(max-width:370px){nav .end{display:none}.actions button{padding-inline:7px}}
 .fallback{display:grid;place-items:center;background:#dfede8;color:#125544;min-width:40px;height:40px;border-radius:11px;font-size:20px;font-weight:650}
+dialog.narrow[open]{animation-duration:240ms}
+@media(max-width:740px){
+ dialog.narrow .line{position:sticky;top:-22px;background:white;z-index:3;padding-top:14px;touch-action:none}
+ dialog.narrow .line:before{content:'';position:absolute;top:6px;left:calc(50% - 20px);width:40px;height:4px;background:#c6d3ce;border-radius:5px}
+ dialog.narrow .line h2{font-size:20px}
+ dialog.narrow #close{min-width:44px}
+ dialog.narrow label select{font-size:16px}
+}
