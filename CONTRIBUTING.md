@@ -1,4 +1,4 @@
-# Contributing to Android Launcher Comparison Table
+# Contributing to LauncherDB
 
 Thank you for helping keep this comparison table accurate and comprehensive! This guide explains how to contribute.
 
@@ -8,9 +8,10 @@ Thank you for helping keep this comparison table accurate and comprehensive! Thi
 
 1. **Fork** this repository and clone your fork locally.
 2. **Edit `launchers.json`** — add a new object to the array with all required fields (see below).
-3. **Run the generator** to rebuild the HTML table:
+3. **Regenerate and check** the comparison tables, website pages and data exports.
    ```bash
    node scripts/generate.js
+   node scripts/check-site.js
    ```
 4. **Commit** both `launchers.json` and any generated files.
 5. **Open a Pull Request** against the `main` branch.
@@ -19,6 +20,14 @@ Thank you for helping keep this comparison table accurate and comprehensive! Thi
 > You can also use the **Submit a Launcher** issue template if you'd rather not edit JSON directly.
 
 ---
+
+## Previewing the site and packaging the dataset
+
+From the repository root, run `python3 -m http.server 8000` to preview the site locally. Run `node scripts/package-data.js` to build a portable dataset.
+
+Snapshot dates through December 2026 use the last catalog commit on each recorded revision day. Later dates record when the snapshot was captured. SHA-256 checksums use the compact JSON produced by `JSON.stringify`.
+
+Launcher profiles include an optional README badge and a link to submit supporting evidence.
 
 ## Required Fields
 

@@ -1,18 +1,16 @@
-🌐 **Language / भाषा / 언어 / Idioma:** [English](README.md) | [हिन्दी](README.hi.md) | [한국어](README.ko.md) | [Español](README.es.md)
+# LauncherDB
 
-# [LauncherDB · Android launcher comparison](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/)
+Compare Android launchers by price, ads, customization, widgets and device support. Save a shortlist or share a side-by-side comparison.
 
-![Last Updated: 13 December 2026](https://img.shields.io/badge/Last%20Updated-13%20December%202026-brightgreen)
+**[Open the live site](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/)** · **[Download the dataset](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/data/)** · **[Contribute](CONTRIBUTING.md)** · **[Jump to the comparison table](#comparison)**
 
-🌐 **[View Interactive Table](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/)**
-
-Compare Android launchers by price, ads, customization, widgets and device support. Save a shortlist on your device or share a comparison. Based on the original work of [Grabstertv](https://www.reddit.com/user/Grabstertv/).
-
-[Browse comparisons](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/explore/) · [State of Android launchers](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/data/) · [JSON](api/v1/launchers.json) · [CSV](api/v1/launchers.csv) · [Changes](api/v1/changelog.json) · [RSS](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/feed.xml) · [Review a feature](https://github.com/diluteoxygen/Android-Launcher-Comparison-Table/issues/new?template=feature-evidence.yml)
+[English](README.md) · [हिन्दी](README.hi.md) · [한국어](README.ko.md) · [Español](README.es.md)
 
 [![LauncherDB home screen](preview.png)](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/)
 
-Edit `launchers.json`, run `node scripts/generate.js` and `node scripts/check-site.js`, then commit the generated pages and data together. Preview with `python3 -m http.server 8000`. Historical dates use the last catalog commit on each revision day through December 2026. Later dates reflect capture time. Run `node scripts/package-data.js` to build a portable dataset. SHA-256 values cover compact JSON from `JSON.stringify`. Public profiles include optional README badges and a link to submit supporting evidence for review.
+[Browse comparisons](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/explore/) · [Catalog history](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/data/#history) · [JSON](api/v1/launchers.json) · [CSV](api/v1/launchers.csv) · [Changelog](api/v1/changelog.json) · [RSS](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/feed.xml)
+
+Based on the original work of [Grabstertv](https://www.reddit.com/user/Grabstertv/).
 
 ## Comparison Basis
 
