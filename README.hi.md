@@ -43,6 +43,7 @@
 
 | लॉन्चर | क्या बदला |
 |---|---|
+| **[LauncherDB](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/data/#history)** | Google Play, F-Droid और IzzyOnDroid पर प्रकाशित जानकारी के आधार पर 124 लॉन्चर जोड़े गए। अज्ञात फ़ील्ड के लिए अभी प्रमाण या डिवाइस पर परीक्षण की ज़रूरत है। |
 | **[iappyxOS Launcher](https://github.com/diluteoxygen/Android-Launcher-Comparison-Table/issues/9)** | Android 10 या उसके बाद के संस्करण वाले ARM64 डिवाइसों के लिए यह ओपन सोर्स लॉन्चर जोड़ा गया।  |
 | **[Hyperion Launcher](https://github.com/diluteoxygen/Android-Launcher-Comparison-Table/issues/10)** | 4 दिसंबर के अपडेट के बाद इसे फिर से सक्रिय लॉन्चरों की सूची में शामिल किया गया।  |
 | **[Microsoft Launcher](https://github.com/diluteoxygen/Android-Launcher-Comparison-Table/issues/11)** | Material You रंगों के लिए ‘समर्थित’ की जगह ‘अज्ञात’ लिखा गया है। आइकन पैक के समर्थन से यह तय नहीं होता कि रंग वॉलपेपर के अनुसार बदलते हैं।  |
@@ -285,7 +286,7 @@
 
 **Lawnchair 15 (Beta)** - बीटा 3 18 अप्रैल 2026 को जारी किया गया था। लॉन्चर अब GitHub और Play Store (`app.lawnchair.play`) दोनों पर उपलब्ध है। **QuickSwitch केवल Android 10–15 पर समर्थित है**; Android 16 सहायता अभी उपलब्ध नहीं है। Lawnchair 16 (Android 16 के Launcher3 को लक्षित करते हुए) GitHub पर प्रारंभिक विकास में है। \*
 
-**Stario** - डेवलपर ने जून 2026 में सार्वजनिक रूप से सक्रिय विकास से पीछे हटने का इरादा घोषित किया, एंड्रॉइड प्लेटफ़ॉर्म की दिशा का हवाला देते हुए। परियोजना ओपन सोर्स और उपलब्ध बनी हुई है। 🪦 प्रतीक केवल-रखरखाव / समापन स्थिति को इंगित करता है; ऐप अभी भी प्रयोग करने योग्य है लेकिन नई सुविधाएँ प्राप्त करने की अपेक्षा नहीं की जानी चाहिए। \*
+**[Stario](https://github.com/albu-razvan/Stario)** — डेवलपर ने 10 मई 2026 को रिपॉज़िटरी आर्काइव कर दी। पुराने संस्करण अभी भी उपलब्ध हैं।
 
 **Niagara Launcher** - डेवलपर ने अप्रैल 2026 में **Mellowdrop Studio** के रूप में रीब्रांड किया, "Studio Update" (संस्करण 1.16.x) के साथ जिसमें एक थीमिंग हब, विस्तारित आइकन शैलियाँ, और घड़ी अनुकूलन जोड़ा गया। लैंडस्केप और फोल्डेबल सहायता आंशिक बनी हुई है — 2026 में बुनियादी सहायता जोड़ी गई थी लेकिन बड़ी-स्क्रीन लेआउट अभी भी सीमित हैं। \*
 

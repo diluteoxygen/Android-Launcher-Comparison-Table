@@ -43,6 +43,7 @@ Evaluamos los launchers según los siguientes aspectos:
 
 | Launcher | Qué cambió |
 |---|---|
+| **[LauncherDB](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/data/#history)** | Añadimos 124 launchers de Google Play, F-Droid e IzzyOnDroid según la información publicada. Los campos desconocidos requieren fuentes o pruebas en un dispositivo. |
 | **[iappyxOS Launcher](https://github.com/diluteoxygen/Android-Launcher-Comparison-Table/issues/9)** | Añadimos este launcher de código abierto para dispositivos ARM64 con Android 10 o posterior.  |
 | **[Hyperion Launcher](https://github.com/diluteoxygen/Android-Launcher-Comparison-Table/issues/10)** | Volvió a la lista de launchers activos tras la actualización del 4 de diciembre.  |
 | **[Microsoft Launcher](https://github.com/diluteoxygen/Android-Launcher-Comparison-Table/issues/11)** | El soporte de colores de Material You pasó de confirmado a desconocido. La compatibilidad con packs de iconos no garantiza que los colores se adapten al fondo de pantalla.  |
@@ -285,7 +286,7 @@ Estos launchers están muertos, descontinuados o abandonados, y ya no reciben ma
 
 **Lawnchair 15 (Beta)** - La Beta 3 se lanzó el 18 de abril de 2026. El launcher ya está disponible tanto en GitHub como en la Play Store (`app.lawnchair.play`). **QuickSwitch solo es compatible con Android 10-15**; todavía no hay soporte para Android 16. Lawnchair 16 (pensado para el Launcher3 de Android 16) está en desarrollo temprano en GitHub. \*
 
-**Stario** - El desarrollador anunció públicamente en junio de 2026 su intención de dar un paso atrás en el desarrollo activo, citando la dirección que está tomando la plataforma Android. El proyecto sigue siendo de código abierto y está disponible. El símbolo 🪦 indica un estado de solo mantenimiento / cierre gradual; la app sigue siendo utilizable, pero no debe esperarse que reciba funciones nuevas. \*
+**[Stario](https://github.com/albu-razvan/Stario)** — El responsable archivó el repositorio el 10 de mayo de 2026. Las versiones anteriores siguen disponibles.
 
 **Niagara Launcher** - El desarrollador se renombró como **Mellowdrop Studio** en abril de 2026, junto con la "Actualización Studio" (versión 1.16.x), que añadió un centro de temas, más estilos de iconos y personalización del reloj. El soporte horizontal y para plegables sigue siendo parcial: se añadió soporte básico en 2026, pero los diseños para pantallas grandes todavía son limitados. \*
 

@@ -43,6 +43,7 @@
 
 | 런처 | 변경 내용 |
 |---|---|
+| **[LauncherDB](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/data/#history)** | Google Play, F-Droid, IzzyOnDroid에 공개된 정보를 바탕으로 런처 124개를 추가했습니다. 미확인 항목은 추가 자료나 기기 테스트가 필요합니다. |
 | **[iappyxOS Launcher](https://github.com/diluteoxygen/Android-Launcher-Comparison-Table/issues/9)** | Android 10 이상을 실행하는 ARM64 기기용 오픈 소스 런처를 추가했습니다.  |
 | **[Hyperion Launcher](https://github.com/diluteoxygen/Android-Launcher-Comparison-Table/issues/10)** | 12월 4일 업데이트를 확인하고 활성 런처 목록으로 옮겼습니다.  |
 | **[Microsoft Launcher](https://github.com/diluteoxygen/Android-Launcher-Comparison-Table/issues/11)** | Material You 색상 지원 여부를 ‘지원’에서 ‘미확인’으로 변경했습니다. 아이콘 팩 지원만으로는 배경화면에 따라 색상이 바뀌는지 알 수 없습니다.  |
@@ -285,7 +286,7 @@
 
 **Lawnchair 15 (Beta)** - 베타 3이 2026년 4월 18일 출시되었습니다. 이제 GitHub와 플레이스토어(`app.lawnchair.play`) 양쪽에서 모두 받을 수 있습니다. **QuickSwitch는 Android 10~15에서만 지원되며**, Android 16 지원은 아직 제공되지 않습니다. Android 16의 Launcher3를 겨냥한 Lawnchair 16은 GitHub에서 초기 개발 중입니다. \*
 
-**Stario** - 개발자가 2026년 6월, 안드로이드 플랫폼의 방향성을 이유로 활발한 개발에서 손을 떼겠다고 공식 발표했습니다. 프로젝트 자체는 여전히 오픈소스로 남아 있고 이용도 가능합니다. 🪦 기호는 유지보수만 이루어지는 정리 단계임을 나타내며, 앱은 계속 사용할 수 있지만 새로운 기능 추가는 기대하기 어렵습니다. \*
+**[Stario](https://github.com/albu-razvan/Stario)** — 개발자가 2026년 5월 10일에 저장소를 보관 처리했습니다. 이전 버전은 계속 다운로드할 수 있습니다.
 
 **Niagara Launcher** - 개발사가 2026년 4월 **Mellowdrop Studio**로 리브랜딩하면서, 테마 허브 추가, 아이콘 스타일 확장, 시계 커스터마이징 등을 담은 "스튜디오 업데이트"(버전 1.16.x)를 함께 선보였습니다. 가로모드와 폴더블 지원은 여전히 부분적인 수준입니다. 2026년에 기본적인 지원이 추가되긴 했지만, 큰 화면용 레이아웃은 아직 제한적입니다. \*
 

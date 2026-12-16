@@ -44,6 +44,7 @@ We mark launchers on the following properties:
 
 | Launcher | What Changed |
 |---|---|
+| **[LauncherDB](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/data/#history)** | Added 124 launchers from Google Play, F-Droid and IzzyOnDroid. New entries use published information. Unknown fields still need evidence or device testing. |
 | **[mouv launcher](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/launchers/mouv-launcher/)** | Added this freemium launcher for Android 10+ with widgets and foldable layouts. The profile summarizes the publisher’s privacy disclosures. |
 | **[Supernova Launcher](https://github.com/tanujnotes/Supernova)** | Added this open-source launcher with widget support for Android 9 or later. |
 | **[Expressive Launcher](https://github.com/kotlalipopus/expressive-launcher)** | Added this open-source launcher with widgets and wallpaper-based colors for Android 8.1 or later. Portrait only. |
@@ -290,7 +291,7 @@ These launchers are dead, discontinued, or abandoned, and are no longer actively
 
 **Lawnchair 15 (Beta)** - Beta 3 was released on April 18, 2026. The launcher is now available both on GitHub and the Play Store (`app.lawnchair.play`). **QuickSwitch is supported on Android 10–15 only**; Android 16 support is not yet available. Lawnchair 16 (targeting Android 16's Launcher3) is in early development on GitHub. \*
 
-**Stario** - The developer publicly announced in June 2026 their intent to step back from active development, citing Android platform direction. The project remains open source and available. The 🪦 symbol indicates maintenance-only / winding-down status; the app is still usable but should not be expected to receive new features. \*
+**[Stario](https://github.com/albu-razvan/Stario)** — The maintainer archived the repository on May 10, 2026. Earlier releases remain available.
 
 **Niagara Launcher** - The developer rebranded as **Mellowdrop Studio** in April 2026, alongside the "Studio Update" (version 1.16.x) which added a theming hub, expanded icon styles, and clock customization. Landscape and foldable support remain partial — basic support was added in 2026 but large-screen layouts are still limited. \*
 
