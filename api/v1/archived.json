@@ -19,11 +19,12 @@
     "quickswitch": "not_tested",
     "androidVersion": "2.0+",
     "privacyUrl": "https://reports.exodus-privacy.eu.org/en/reports/org.adw.launcher/latest/",
-    "downloadUrl": "https://apkapps.com/app/org-adw-launcher",
+    "downloadUrl": "",
     "verifiedFields": [
       "downloadUrl"
     ],
-    "verifiedAt": "2026-12-13"
+    "verifiedAt": "2026-12-13",
+    "downloadNote": "No current official download confirmed."
   },
   {
     "name": "Alphabet Launcher",
@@ -45,7 +46,8 @@
     "quickswitch": "not_tested",
     "androidVersion": "❔",
     "privacyUrl": "",
-    "downloadUrl": ""
+    "downloadUrl": "",
+    "downloadNote": "No current official download confirmed."
   },
   {
     "name": "ASAP Launcher",
@@ -67,7 +69,8 @@
     "quickswitch": "not_tested",
     "androidVersion": "5.0+",
     "privacyUrl": "https://reports.exodus-privacy.eu.org/reports/com.citc.asap/latest",
-    "downloadUrl": ""
+    "downloadUrl": "",
+    "downloadNote": "No current official download confirmed."
   },
   {
     "name": "Blank Launcher",
@@ -89,7 +92,8 @@
     "quickswitch": "not_tested",
     "androidVersion": "4.0+",
     "privacyUrl": "https://reports.exodus-privacy.eu.org/en/reports/tyastono.taufiq.blanklauncher/latest/",
-    "downloadUrl": ""
+    "downloadUrl": "",
+    "downloadNote": "No current official download confirmed."
   },
   {
     "name": "Computer Launcher",
@@ -111,7 +115,64 @@
     "quickswitch": "not_tested",
     "androidVersion": "5.0+",
     "privacyUrl": "https://reports.exodus-privacy.eu.org/en/reports/com.protheme.launcher.winx.launcher/latest/",
-    "downloadUrl": ""
+    "downloadUrl": "",
+    "downloadNote": "No current official download confirmed."
+  },
+  {
+    "name": "Discreet Launcher",
+    "icon": "Discreet Launcher.png",
+    "archived": true,
+    "price": "free",
+    "ads": "none",
+    "updateFrequency": -1,
+    "updateStatus": null,
+    "customisability": "basic",
+    "appDrawerStyle": "multi_layout",
+    "klwp": "no",
+    "widget": "no",
+    "materialYou": "no",
+    "landscape": "no",
+    "foldable": "unknown",
+    "code": "open",
+    "fdroid": "yes",
+    "quickswitch": "not_tested",
+    "androidVersion": "5.0+",
+    "privacyUrl": "",
+    "downloadUrl": "https://github.com/falzonv/discreet-launcher/releases",
+    "sourceUrl": "https://github.com/falzonv/discreet-launcher",
+    "downloadUrl2": "https://f-droid.org/en/packages/com.vincent_falzon.discreetlauncher/",
+    "downloadLabel": "GitHub",
+    "downloadLabel2": "F-Droid",
+    "linksCheckedAt": "2026-12-16"
+  },
+  {
+    "name": "Easy Launcher (Internet Edition)",
+    "icon": "app.easy.launcher.webp",
+    "archived": true,
+    "price": "free",
+    "ads": "unknown",
+    "updateFrequency": -1,
+    "updateStatus": null,
+    "customisability": "unknown",
+    "appDrawerStyle": "unknown",
+    "klwp": "unknown",
+    "widget": "unknown",
+    "materialYou": "unknown",
+    "landscape": "unknown",
+    "foldable": "unknown",
+    "code": "open",
+    "fdroid": "unknown",
+    "quickswitch": "not_tested",
+    "androidVersion": "7.0+",
+    "privacyUrl": "",
+    "downloadUrl": "https://apt.izzysoft.de/fdroid/index/apk/app.easy.launcher",
+    "packageId": "app.easy.launcher",
+    "publisher": "CodeWorks Creative Hub",
+    "category": "Focus",
+    "store": "IzzyOnDroid",
+    "linksCheckedAt": "2026-12-16",
+    "sourceUrl": "https://github.com/CodeWorksCreativeHub/EasyLauncher",
+    "catalogNote": "IzzyOnDroid flags: SourceArchived."
   },
   {
     "name": "Emerald Launcher",
@@ -129,11 +190,13 @@
     "landscape": "yes",
     "foldable": "yes",
     "code": "open",
-    "fdroid": "yes",
+    "fdroid": "unknown",
     "quickswitch": "not_tested",
     "androidVersion": "2.0+",
     "privacyUrl": "",
-    "downloadUrl": ""
+    "downloadUrl": "https://github.com/HenriDellal/emerald/releases",
+    "sourceUrl": "https://github.com/HenriDellal/emerald",
+    "linksCheckedAt": "2026-12-16"
   },
   {
     "name": "Evie Launcher",
@@ -155,7 +218,8 @@
     "quickswitch": "not_tested",
     "androidVersion": "❔",
     "privacyUrl": "",
-    "downloadUrl": ""
+    "downloadUrl": "",
+    "downloadNote": "No current official download confirmed."
   },
   {
     "name": "Flick Launcher",
@@ -177,7 +241,8 @@
     "quickswitch": "not_tested",
     "androidVersion": "5.0+",
     "privacyUrl": "https://reports.exodus-privacy.eu.org/en/reports/com.universallauncher.universallauncher/latest/",
-    "downloadUrl": ""
+    "downloadUrl": "",
+    "downloadNote": "No current official download confirmed."
   },
   {
     "name": "Google Now",
@@ -199,11 +264,12 @@
     "quickswitch": "no",
     "androidVersion": "4.0+",
     "privacyUrl": "https://reports.exodus-privacy.eu.org/en/reports/com.google.android.launcher/latest/",
-    "downloadUrl": "https://androidapks.com/google-now-launcher/com-google-android-launcher/",
+    "downloadUrl": "",
     "verifiedFields": [
       "downloadUrl"
     ],
-    "verifiedAt": "2026-12-13"
+    "verifiedAt": "2026-12-13",
+    "downloadNote": "No current official download confirmed."
   },
   {
     "name": "Holo Launcher",
@@ -225,7 +291,8 @@
     "quickswitch": "not_tested",
     "androidVersion": "4.0+",
     "privacyUrl": "https://reports.exodus-privacy.eu.org/en/reports/com.mobint.hololauncher/latest/",
-    "downloadUrl": ""
+    "downloadUrl": "",
+    "downloadNote": "No current official download confirmed."
   },
   {
     "name": "Lawnchair 2 (Legacy Play Store)",
@@ -247,7 +314,8 @@
     "quickswitch": "yes",
     "androidVersion": "8.0+",
     "privacyUrl": "https://reports.exodus-privacy.eu.org/en/reports/ch.deletescape.lawnchair.plah/latest/",
-    "downloadUrl": "https://play.google.com/store/apps/details?id=ch.deletescape.lawnchair.plah"
+    "downloadUrl": "https://play.google.com/store/apps/details?id=ch.deletescape.lawnchair.plah",
+    "sourceUrl": "https://github.com/LawnchairLauncher/lawnchair/tree/9-dev"
   },
   {
     "name": "Lean Launcher",
@@ -265,11 +333,13 @@
     "landscape": "yes",
     "foldable": "yes",
     "code": "open",
-    "fdroid": "yes",
+    "fdroid": "unknown",
     "quickswitch": "yes",
     "androidVersion": "5.0+",
     "privacyUrl": "https://reports.exodus-privacy.eu.org/en/reports/com.hdeva.launcher/latest/",
-    "downloadUrl": "https://play.google.com/store/apps/details?id=com.hdeva.launcher"
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.hdeva.launcher",
+    "sourceUrl": "https://github.com/hundeva/Lean-Launcher",
+    "linksCheckedAt": "2026-12-16"
   },
   {
     "name": "Lightning Launcher",
@@ -291,7 +361,8 @@
     "quickswitch": "not_tested",
     "androidVersion": "❔",
     "privacyUrl": "",
-    "downloadUrl": ""
+    "downloadUrl": "",
+    "downloadNote": "No current official download confirmed."
   },
   {
     "name": "Linux CLI Launcher",
@@ -309,11 +380,12 @@
     "landscape": "unknown",
     "foldable": "unknown",
     "code": "open",
-    "fdroid": "yes",
+    "fdroid": "unknown",
     "quickswitch": "not_tested",
     "androidVersion": "4.0+",
     "privacyUrl": "https://reports.exodus-privacy.eu.org/en/reports/ohi.andre.consolelauncher/latest/",
-    "downloadUrl": ""
+    "downloadUrl": "",
+    "downloadNote": "No current official download confirmed."
   },
   {
     "name": "Pear Launcher",
@@ -357,7 +429,12 @@
     "quickswitch": "yes",
     "androidVersion": "5.0+",
     "privacyUrl": "https://reports.exodus-privacy.eu.org/en/reports/amirz.rootless.nexuslauncher/latest/",
-    "downloadUrl": ""
+    "downloadUrl": "https://github.com/amirzaidi/Launcher3/releases",
+    "sourceUrl": "https://github.com/amirzaidi/Launcher3",
+    "linksCheckedAt": "2026-12-16",
+    "downloadUrl2": "https://f-droid.org/en/packages/amirz.rootless.nexuslauncher/",
+    "downloadLabel": "GitHub",
+    "downloadLabel2": "F-Droid"
   },
   {
     "name": "Sentien Launcher",
@@ -375,10 +452,39 @@
     "landscape": "yes",
     "foldable": "yes",
     "code": "open",
-    "fdroid": "yes",
+    "fdroid": "unknown",
     "quickswitch": "not_tested",
     "androidVersion": "4.0+",
     "privacyUrl": "",
-    "downloadUrl": ""
+    "downloadUrl": "",
+    "downloadNote": "No current official download confirmed."
+  },
+  {
+    "name": "Stario",
+    "icon": "Stario.png",
+    "archived": true,
+    "price": "free",
+    "ads": "none",
+    "updateFrequency": -1,
+    "updateStatus": null,
+    "customisability": "intermediate",
+    "appDrawerStyle": "vertical",
+    "klwp": "no",
+    "widget": "yes",
+    "materialYou": "yes",
+    "landscape": "unknown",
+    "foldable": "unknown",
+    "code": "open",
+    "fdroid": "unknown",
+    "quickswitch": "not_tested",
+    "androidVersion": "8.0+",
+    "privacyUrl": "",
+    "downloadUrl": "https://github.com/albu-razvan/Stario/releases",
+    "sourceUrl": "https://github.com/albu-razvan/Stario",
+    "linksCheckedAt": "2026-12-16",
+    "category": "Stock & grid",
+    "sources": [
+      "https://apt.izzysoft.de/fdroid/index/apk/com.stario.launcher"
+    ]
   }
 ]

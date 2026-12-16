@@ -1,6 +1,6 @@
 const fs=require('node:fs')
 const path=require('node:path')
-const {fields,slug,esc,icon,links,value,repo}=require('../catalog.js')
+const {facts,fields,slug,esc,icon,links,value,repo}=require('../catalog.js')
 const data=require('../launchers.json')
 const {rankAlternatives,cards,method}=require('./alternatives.js')
 const base='https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/'
@@ -16,12 +16,14 @@ function page(route,title,description,body,{className='',headerSide=''}={}){
  write(route+'index.html',`<!doctype html><html lang="en"><head><meta charset="utf-8"><base href="${prefix}"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)} · LauncherDB</title><meta name="description" content="${esc(description)}"><link rel="canonical" href="${base+route}"><meta property="og:image" content="${base}social.png"><meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:url" content="${base+route}"><meta property="og:description" content="${esc(description)}"><link rel="stylesheet" href="site.css"><link rel="icon" href="icon.svg"><link rel="alternate" type="application/rss+xml" title="LauncherDB updates" href="feed.xml"></head><body><header><nav><a class="brand" href="./"><img src="icon.svg" width="36" alt="">LauncherDB</a><a href="./#catalog">Launchers</a><a class="end" href="${repo}">GitHub ↗</a></nav></header><main class="page${className?' '+className:''}">${headerSide?`<div class="launcher-page-heading"><div><h1>${esc(title)}</h1><p>${esc(description)}</p></div>${headerSide}</div>`:`<h1>${esc(title)}</h1><p>${esc(description)}</p>`}${body}<p><a href="./#catalog">All launchers</a> · <a href="${repo}/issues/new">Suggest a correction</a> · <a href="./#about">Data and credits</a></p></main></body></html>`)
 }
 function sourceDetails(launcher){
- const sources=(launcher.sources||[]).filter(url=>url!==launcher.downloadUrl && url!==launcher.privacyPolicyUrl)
+ const sources=(launcher.sources||[]).filter(url=>![launcher.downloadUrl,launcher.downloadUrl2,launcher.privacyPolicyUrl,launcher.sourceUrl,launcher.docsUrl].includes(url))
  const links=sources.map(url=>{
   const source=new URL(url)
   if(source.protocol!=='https:')throw Error('Expected an HTTPS source for '+launcher.name)
   let title=source.hostname+source.pathname.replace(/\/$/,'')
-  if(source.hostname==='play.google.com'&&source.pathname.endsWith('/datasafety'))title='Google Play Data safety'
+  if(source.hostname==='play.google.com'&&source.pathname.endsWith('/details'))title='Google Play'
+  else if(source.hostname==='play.google.com'&&source.pathname.endsWith('/datasafety'))title='Google Play Data safety'
+  else if(source.hostname==='apt.izzysoft.de')title='IzzyOnDroid'
   else if(source.hostname==='github.com'&&source.pathname.endsWith('/releases'))title='GitHub releases'
   else if(source.hostname==='github.com'&&source.pathname.split('/').length===3)title='GitHub source code'
   else if(source.pathname.endsWith('/docs/user-guide/'))title='Official user guide'
@@ -48,10 +50,11 @@ for(const l of data){
    matches.length>3?`<details><summary>Show more alternatives</summary><div class="alternative-list">${cards(l,matches.slice(3))}</div></details>`:''}
   <details><summary>How we rank alternatives</summary><p>${method}</p></details>
  </section>`:''
- page('launchers/'+id+'/',l.name,[l.archived?'Archived':'Active',value(l,'price'),value(l,'ads'),value(l,'customisability')+' customization'].join(' · '),
+ page('launchers/'+id+'/',l.name,[l.archived?'Archived':'Active',facts(l)].join(' · '),
  `<div class="launcher-profile-grid">
  <section class="launcher-features" aria-labelledby="features-heading">
  <h2 id="features-heading">Features</h2>
+${l.store?'<p class="listing-info">'+esc(l.publisher)+' · '+esc(l.store)+'<br><code>'+esc(l.packageId)+'</code></p><p>Listing checked '+esc(l.linksCheckedAt)+'. Based on published information. Device behavior and update frequency remain untested.</p>':''}
 ${l.downloadNote?'<p>'+esc(l.downloadNote)+'</p>':''}
  <dl>${Object.keys(fields).map(k=>'<dt>'+fields[k]+'</dt><dd>'+esc(value(l,k))+'</dd>').join('')}</dl>
 ${l.catalogNote?'<p>'+esc(l.catalogNote)+'</p>':''}${l.privacyNote?'<h2>Privacy disclosures</h2><p>'+esc(l.privacyNote)+'</p>':''}${sourceDetails(l)}${require('./evidence.js')(l)}<details><summary>Developer resources</summary><p>Maintainers can submit a correction with a public release link, the affected version and evidence of the feature. Listing a badge is optional and does not imply verification.</p><a href="${repo}/issues/new?template=feature-evidence.yml&amp;title=${encodeURIComponent('[Evidence] '+l.name)}">Submit evidence on GitHub</a><p>README badge</p><img src="badges/${slug(l)}.svg" alt="View features on LauncherDB"><pre>[![LauncherDB](${base}badges/${slug(l)}.svg)](${base}launchers/${slug(l)}/)</pre></details>

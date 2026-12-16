@@ -30,6 +30,7 @@ const BOOL_MAP_README = {
 
 const ADS_MAP_README = {
   none:      '🧹',
+  present:   '📣',
   mild:      '📢',
   excessive: '🚨',
   unknown:   '❔',
@@ -184,12 +185,10 @@ function privacyCellReadme(launcher) {
 }
 
 function downloadCellReadme(launcher) {
-  // Special case: Lawnchair 15 has two download links
-  if (launcher.downloadUrl2) {
-    return '[' + (launcher.downloadLabel || 'Link') + '](' + launcher.downloadUrl + ') / [' + (launcher.downloadLabel2 || 'Link') + '](' + launcher.downloadUrl2 + ')';
-  }
-  if (!launcher.downloadUrl) return '—';
-  return '[Link](' + launcher.downloadUrl + ')';
+  return [[launcher.downloadLabel || 'Link', launcher.downloadUrl],
+    [launcher.downloadLabel2 || 'Link', launcher.downloadUrl2],
+    ['Source', launcher.sourceUrl], ['Docs', launcher.docsUrl]]
+    .filter(([,url]) => url).map(([label,url]) => '[' + label + '](' + url + ')').join(' / ') || '—';
 }
 
 function makeReadmeRow(l, priceMap, customMap, drawerMap) {
@@ -198,8 +197,8 @@ function makeReadmeRow(l, priceMap, customMap, drawerMap) {
     priceMap[l.price] || l.price,
     ADS_MAP_README[l.ads] || '❔',
     starsReadme(l.updateFrequency, l.updateStatus),
-    customMap[l.customisability] || l.customisability,
-    drawerMap[l.appDrawerStyle] || l.appDrawerStyle,
+    customMap[l.customisability] || '❔',
+    drawerMap[l.appDrawerStyle] || '❔',
     BOOL_MAP_README[l.klwp] || '❔',
     BOOL_MAP_README[l.widget] || '❔',
     BOOL_MAP_README[l.materialYou] || '❔',
@@ -208,7 +207,7 @@ function makeReadmeRow(l, priceMap, customMap, drawerMap) {
     CODE_MAP_README[l.code] || '❔',
     BOOL_MAP_README[l.fdroid] || '❔',
     BOOL_MAP_README[l.quickswitch] || '❔',
-    l.androidVersion,
+    l.androidVersion === 'unknown' ? '❔' : l.androidVersion,
     privacyCellReadme(l),
     downloadCellReadme(l),
   ];

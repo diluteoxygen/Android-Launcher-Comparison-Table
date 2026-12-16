@@ -1,10 +1,10 @@
-const {fields,slug,esc,icon,links,value,repo}=require('../catalog.js')
+const {facts,fields,slug,esc,icon,links,value,repo}=require('../catalog.js')
 const {rankAlternatives,cards,method}=require('./alternatives.js')
 module.exports=function discover({data,page,write,base}){
  const live=data.filter(l=>!l.archived)
  const byId=id=>live.find(l=>slug(l)===id)
  const profile=l=>`<a class="identity" href="launchers/${slug(l)}/">${icon(l)}${esc(l.name)}</a>`
- const card=(l,extra='')=>`<article>${profile(l)}<p>${esc([value(l,'price'),value(l,'ads'),value(l,'customisability')+' customization'].join(' · '))}</p>${extra}</article>`
+ const card=(l,extra='')=>`<article>${profile(l)}<p>${esc(facts(l))}</p>${extra}</article>`
  const sets=[
  ['open-source','Open-source launchers','code','open','Only fully open entries qualify. Source availability alone does not establish privacy.'],
  ['ad-free','Launchers without ads','ads','none','Free and paid options are included. Check the price separately if you want to avoid upgrades.'],
@@ -46,7 +46,7 @@ module.exports=function discover({data,page,write,base}){
     <details><summary>How we rank alternatives</summary><p>${method}</p></details>`,
    {className:'alternatives-page',headerSide:`<div class="launcher-heading-side alternatives-heading-side">
     <div><span>Replacing</span>${profile(l)}</div>
-    <p>${esc([value(l,'price'),value(l,'ads'),value(l,'customisability')+' customization'].join(' · '))}</p>
+    <p>${esc(facts(l))}</p>
    </div>`})
 
  }
@@ -54,9 +54,9 @@ module.exports=function discover({data,page,write,base}){
  require('./snapshot.js')({data,stats,write})
  const json=(file,obj)=>write('api/v1/'+file+'.json',JSON.stringify(obj,null,2)+'\n')
  json('launchers',data);json('archived',data.filter(l=>l.archived));json('open-source',live.filter(l=>l.code==='open'));json('statistics',stats)
- const columns=[...Object.keys(data[0]),'privacyPolicyUrl','privacyNote']
+ const columns=[...new Set(data.flatMap(l=>Object.keys(l)))]
  const quote=s=>'"'+String(s??'').replace(/^[=+@-]/,"'$&").replaceAll('"','""')+'"'
- write('api/v1/launchers.csv',[columns,...data.map(l=>columns.map(k=>l[k]))].map(row=>row.map(quote).join(',')).join('\n')+'\n')
+ write('api/v1/launchers.csv',[columns,...data.map(l=>columns.map(k=>Array.isArray(l[k])?l[k].join(' '):l[k]))].map(row=>row.map(quote).join(',')).join('\n')+'\n')
  const dataset={'@context':'https://schema.org','@type':'Dataset',name:'LauncherDB Android launcher comparison',description:'Community reports of Android launcher features, pricing and availability.',url:base+'data/',license:repo+'/blob/main/LICENSE',creator:{'@type':'Person',name:'diluteoxygen'},distribution:['json','csv'].map(ext=>({'@type':'DataDownload',encodingFormat:ext==='json'?'application/json':'text/csv',contentUrl:base+'api/v1/launchers.'+ext}))}
  page('data/','State of Android launchers',data.length+' entries, including '+live.length+' active and '+stats.archived+' archived. Counts describe this catalog, not the whole Android market.',
  `<script type="application/ld+json">${JSON.stringify(dataset)}</script><h2>Among active launchers</h2><dl>${sets.map(([path,title])=>'<dt><a href="best/'+path+'/">'+title+'</a></dt><dd>'+stats[path]+' of '+live.length+' ('+Math.round(100*stats[path]/live.length)+'%)</dd>').join('')}</dl><p>Only confirmed matches count toward each total. Partial, unknown and untested entries remain in the denominator. Categories overlap.</p>${require('./history.js')({write,base})}<h2>Download the data</h2><p>Maintained by diluteoxygen, based on the original comparison by Grabstertv. <a href="LICENSE">GPL-3.0</a> · <a href="${repo}/commits/main/launchers.json">Revision history</a></p>${['launchers.csv','launchers.json','open-source.json','archived.json','statistics.json','changelog.json'].map(file=>'<a class="file" href="api/v1/'+file+'">api/v1/'+file+'</a>').join('')}<p>Open-source results cover active entries only. The full catalog includes archived launchers.</p>`)

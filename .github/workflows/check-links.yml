@@ -26,8 +26,10 @@ jobs:
 
           # Extract launcher names + URLs as tab-separated triples:
           #   name \t field \t url
-          jq -r '.[] | select(.privacyUrl  != null and .privacyUrl  != "") | [.name, "privacyUrl",  .privacyUrl]  | @tsv' launchers.json >> /tmp/urls.tsv
-          jq -r '.[] | select(.downloadUrl != null and .downloadUrl != "") | [.name, "downloadUrl", .downloadUrl] | @tsv' launchers.json >> /tmp/urls.tsv
+          jq -r '.[] | .name as $name | to_entries[] |
+            select(.key | test("^(downloadUrl2?|sourceUrl|docsUrl|privacyUrl|privacyPolicyUrl|sources)$")) |
+            .key as $field | (.value | if type=="array" then .[] else . end) |
+            select(type=="string" and length>0) | [$name,$field,.] | @tsv' launchers.json > /tmp/urls.tsv
 
           while IFS=$'\t' read -r launcher_name field url; do
             # Skip blank lines

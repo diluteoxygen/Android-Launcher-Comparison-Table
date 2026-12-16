@@ -29,6 +29,12 @@ Snapshot dates through December 2026 use the last catalog commit on each recorde
 
 Launcher profiles include an optional README badge and a link to submit supporting evidence.
 
+## Checking listings
+
+Match the package ID and publisher on the store page. Use `sourceUrl` for the publisher’s repository and `docsUrl` for a guide or FAQ. Record the link check in `linksCheckedAt` (YYYY-MM-DD). Store-based entries include `store`, `publisher` and `packageId`. The optional `category` groups similar use cases for alternatives.
+
+Use `unknown` for unsupported ratings. An absent ad label does not establish that a launcher is ad-free. Use `present` for a store ad disclosure with no frequency measurement. Pricing describes the listed build. An “active” listing is outside the archive and does not guarantee regular updates.
+
 ## Required Fields
 
 Every launcher object in `launchers.json` must include **all** of the following fields:
@@ -39,10 +45,10 @@ Every launcher object in `launchers.json` must include **all** of the following 
 | `icon` | string | Filename in `App Icons/` (e.g. `"launcher.png"`) |
 | `archived` | boolean | `true` / `false` |
 | `price` | enum | `free`, `freemium`, `paid`, `trialware` |
-| `ads` | enum | `none`, `mild`, `excessive`, `unknown` |
+| `ads` | enum | `none`, `present` (frequency unknown), `mild`, `excessive`, `unknown` |
 | `updateFrequency` | integer | `1`–`4` stars, `0` if unknown, or `-1` for archived launchers |
-| `customisability` | enum | `god_mode`, `advanced`, `intermediate`, `basic`, `less_than_basic` |
-| `appDrawerStyle` | enum | `vertical`, `horizontal`, `multi_layout`, `other` |
+| `customisability` | enum | `god_mode`, `advanced`, `intermediate`, `basic`, `less_than_basic`, `unknown` |
+| `appDrawerStyle` | enum | `vertical`, `horizontal`, `multi_layout`, `other`, `unknown` |
 | `klwp` | enum | `yes`, `no`, `partial`, `unknown`, `not_tested` |
 | `widget` | enum | `yes`, `no`, `partial`, `unknown`, `not_tested` |
 | `materialYou` | enum | `yes`, `no`, `partial`, `unknown`, `not_tested` |

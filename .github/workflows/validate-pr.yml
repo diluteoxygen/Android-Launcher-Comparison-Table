@@ -75,9 +75,9 @@ jobs:
           }
 
           validate_enum "price"           free freemium paid trialware
-          validate_enum "ads"             none mild excessive unknown
-          validate_enum "customisability" god_mode advanced intermediate basic less_than_basic
-          validate_enum "appDrawerStyle"  vertical horizontal multi_layout other
+          validate_enum "ads"             none present mild excessive unknown
+          validate_enum "customisability" god_mode advanced intermediate basic less_than_basic unknown
+          validate_enum "appDrawerStyle"  vertical horizontal multi_layout other unknown
           validate_enum "code"            open closed partial unknown
 
           BOOL_FIELDS=(klwp widget materialYou landscape foldable fdroid quickswitch)

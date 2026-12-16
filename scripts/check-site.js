@@ -37,3 +37,36 @@ for(const entry of api('changelog')){
  assert.equal(live.filter(l=>l.ads==='none').length,entry.stats['ad-free'])
  assert.ok(read('feed.xml').includes(entry.snapshot))
 }
+
+const {slug,esc}=require('../catalog.js')
+const {rankAlternatives}=require('./alternatives.js')
+const reports=data.map(l=>l.privacyUrl).filter(Boolean)
+assert.equal(new Set(reports).size,reports.length,'Duplicate privacy reports')
+const packages=new Set()
+const readmes=['README.md','README.hi.md','README.es.md','README.ko.md'].map(read)
+for(const launcher of data){
+ const profile=read('launchers/'+slug(launcher)+'/index.html')
+ if(launcher.packageId){
+  assert(!packages.has(launcher.packageId),launcher.packageId)
+  packages.add(launcher.packageId)
+  const store=new URL(launcher.downloadUrl)
+  assert.equal(store.searchParams.get('id')||store.pathname.split('/').filter(Boolean).pop(),launcher.packageId)
+ }
+ for(const key of ['downloadUrl','downloadUrl2','sourceUrl','docsUrl']){
+  const url=launcher[key]
+  if(!url)continue
+  assert.equal(new URL(url).protocol,'https:')
+  assert(profile.includes('href="'+esc(url)+'"'),launcher.name+' '+key)
+  for(const table of readmes)assert(table.includes(']('+url+')'),url)
+ }
+ assert(profile.includes('id="alternatives"'),launcher.name)
+ const matches=rankAlternatives(launcher,data).slice(0,3)
+ assert.equal(matches.length,3)
+ for(const {candidate} of matches){
+  assert(!candidate.archived && candidate.downloadUrl && candidate!==launcher)
+  assert(profile.includes('href="launchers/'+slug(candidate)+'/"'),candidate.name)
+ }
+}
+const sample={name:'Original',ads:'present'}
+const choices=['present','none','unknown'].map(ads=>({name:ads,ads,downloadUrl:'https://example.org/'}))
+assert.equal(rankAlternatives(sample,choices)[0].candidate.ads,'none')
