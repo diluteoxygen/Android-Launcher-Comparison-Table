@@ -95,6 +95,7 @@
 | Minimal Launcher | मुफ़्त | 🧹 | ⭐⭐ | बुनियादी से कम | ⬆️⬇️ | ✖️ | ✖️ | ✖️ | ✖️ | ✖️ | 📖 | ✅ | 🧪 | 4.0+ | N/A | — |
 | minimalist phone® | फ़्रीमियम | 🧹 | ⭐⭐⭐ | बुनियादी | ⬆️⬇️ | ✖️ | ✖️ | ❔ | ❔ | ❔ | 🔒 | ✖️ | 🧪 | ❔ | N/A | [Link](https://play.google.com/store/apps/details?id=com.qqlabs.minimalistlauncher) |
 | Mint Launcher | मुफ़्त | 📢 | ⭐⭐ | मध्यवर्ती | ⬆️⬇️ | 🌓 | ✅ | ✖️ | ✖️ | ✖️ | 🔒 | ✖️ | 🧪 | 5.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/com.mi.android.go.globallauncher/latest/) | [Link](https://play.google.com/store/apps/details?id=com.mi.android.go.globallauncher) |
+| mouv launcher | फ़्रीमियम | 🧹 | ❔ | उन्नत | ⬆️⬇️ | 🧪 | ✅ | ✖️ | ✅ | ✅ | 🔒 | ✖️ | 🧪 | 10.0+ | [Privacy policy](https://mouv.in/apps/launcher/privacy) | [Link](https://play.google.com/store/apps/details?id=com.mouv.launcher) |
 | Neo Launcher | मुफ़्त | 🧹 | ⭐ | उन्नत | ⬆️⬇️ | ✅ | ✅ | ✅ | ✅ | ✅ | 📖 | ✅ | ✖️ | 8.0+ | N/A | [Link](https://github.com/NeoApplications/Neo-Launcher/releases) |
 | Neo Launcher (Sci-Fi) | फ़्रीमियम | 🚨 | ⭐⭐⭐⭐ | मध्यवर्ती | अन्य | ✖️ | ✅ | ✖️ | ❔ | ❔ | 🔒 | ✖️ | 🧪 | ❔ | N/A | [Link](https://play.google.com/store/apps/details?id=appmania.launcher.scifi) |
 | Niagara Launcher | फ़्रीमियम | 🧹 | ⭐⭐⭐⭐ | मध्यवर्ती | ⬆️⬇️ | 🌓 | ✅ | ✅ | 🌓 | 🌓 | 🔒 | ✖️ | ✖️ | 5.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/bitpit.launcher/latest/) | [Link](https://play.google.com/store/apps/details?id=bitpit.launcher) |

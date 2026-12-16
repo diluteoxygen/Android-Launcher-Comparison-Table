@@ -1,5 +1,26 @@
 [
   {
+    "recorded": "2026-12-16",
+    "sha256": "ef39e9700b510a0a384e3ba26976ed5ecc32a207ca2b91ead869ba9ed879edd1",
+    "snapshot": "snapshots/ef39e9700b510a0a.json",
+    "stats": {
+      "total": 70,
+      "active": 53,
+      "archived": 17,
+      "open-source": 21,
+      "ad-free": 40,
+      "foldables": 21,
+      "quickswitch": 2,
+      "fdroid": 18,
+      "material-you": 18
+    },
+    "added": [
+      "mouv launcher"
+    ],
+    "removed": [],
+    "changed": []
+  },
+  {
     "recorded": "2026-12-15",
     "sha256": "2b5f314e978db76c996cee1d4ed25678b9dfc4d1fabc962f17158b7149c2e80e",
     "snapshot": "snapshots/2b5f314e978db76c.json",

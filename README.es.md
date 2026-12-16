@@ -95,6 +95,7 @@ Evaluamos los launchers según los siguientes aspectos:
 | Minimal Launcher | Gratis | 🧹 | ⭐⭐ | Menos que básica | ⬆️⬇️ | ✖️ | ✖️ | ✖️ | ✖️ | ✖️ | 📖 | ✅ | 🧪 | 4.0+ | N/A | — |
 | minimalist phone® | Freemium | 🧹 | ⭐⭐⭐ | Básica | ⬆️⬇️ | ✖️ | ✖️ | ❔ | ❔ | ❔ | 🔒 | ✖️ | 🧪 | ❔ | N/A | [Link](https://play.google.com/store/apps/details?id=com.qqlabs.minimalistlauncher) |
 | Mint Launcher | Gratis | 📢 | ⭐⭐ | Intermedia | ⬆️⬇️ | 🌓 | ✅ | ✖️ | ✖️ | ✖️ | 🔒 | ✖️ | 🧪 | 5.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/com.mi.android.go.globallauncher/latest/) | [Link](https://play.google.com/store/apps/details?id=com.mi.android.go.globallauncher) |
+| mouv launcher | Freemium | 🧹 | ❔ | Avanzada | ⬆️⬇️ | 🧪 | ✅ | ✖️ | ✅ | ✅ | 🔒 | ✖️ | 🧪 | 10.0+ | [Privacy policy](https://mouv.in/apps/launcher/privacy) | [Link](https://play.google.com/store/apps/details?id=com.mouv.launcher) |
 | Neo Launcher | Gratis | 🧹 | ⭐ | Avanzada | ⬆️⬇️ | ✅ | ✅ | ✅ | ✅ | ✅ | 📖 | ✅ | ✖️ | 8.0+ | N/A | [Link](https://github.com/NeoApplications/Neo-Launcher/releases) |
 | Neo Launcher (Sci-Fi) | Freemium | 🚨 | ⭐⭐⭐⭐ | Intermedia | Otro | ✖️ | ✅ | ✖️ | ❔ | ❔ | 🔒 | ✖️ | 🧪 | ❔ | N/A | [Link](https://play.google.com/store/apps/details?id=appmania.launcher.scifi) |
 | Niagara Launcher | Freemium | 🧹 | ⭐⭐⭐⭐ | Intermedia | ⬆️⬇️ | 🌓 | ✅ | ✅ | 🌓 | 🌓 | 🔒 | ✖️ | ✖️ | 5.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/bitpit.launcher/latest/) | [Link](https://play.google.com/store/apps/details?id=bitpit.launcher) |

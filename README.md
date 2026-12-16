@@ -35,7 +35,7 @@ We mark launchers on the following properties:
 
 *▪️ Material You refers to launcher colors that adapt to your wallpaper. Compatibility with individual icon packs varies.*
 
-*▪️ Privacy reports are provided via Exodus Privacy. Accuracy and freshness vary; treat them as a starting point, not a definitive verdict.*
+*▪️ Privacy links identify either an Exodus Privacy report or the publisher’s privacy policy. Reports and policy disclosures cover different things.*
 
 *▪️ The **Landscape Support** column refers to usability in landscape orientation on a phone. The **Foldable/Tablet Support** column refers to dedicated large-screen or foldable layout support, which is a meaningfully different capability.*
 
@@ -44,6 +44,7 @@ We mark launchers on the following properties:
 
 | Launcher | What Changed |
 |---|---|
+| **[mouv launcher](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/launchers/mouv-launcher/)** | Added this freemium launcher for Android 10+ with widgets and foldable layouts. The profile summarizes the publisher’s privacy disclosures. |
 | **[Supernova Launcher](https://github.com/tanujnotes/Supernova)** | Added this open-source launcher with widget support for Android 9 or later. |
 | **[Expressive Launcher](https://github.com/kotlalipopus/expressive-launcher)** | Added this open-source launcher with widgets and wallpaper-based colors for Android 8.1 or later. Portrait only. |
 | **ADW Launcher 2 / Google Now** | Updated download links for these archived launchers. |
@@ -99,6 +100,7 @@ We mark launchers on the following properties:
 | Minimal Launcher | Free | 🧹 | ⭐⭐ | Less than basic | ⬆️⬇️ | ✖️ | ✖️ | ✖️ | ✖️ | ✖️ | 📖 | ✅ | 🧪 | 4.0+ | N/A | — |
 | minimalist phone® | Freemium | 🧹 | ⭐⭐⭐ | Basic | ⬆️⬇️ | ✖️ | ✖️ | ❔ | ❔ | ❔ | 🔒 | ✖️ | 🧪 | ❔ | N/A | [Link](https://play.google.com/store/apps/details?id=com.qqlabs.minimalistlauncher) |
 | Mint Launcher | Free | 📢 | ⭐⭐ | Intermediate | ⬆️⬇️ | 🌓 | ✅ | ✖️ | ✖️ | ✖️ | 🔒 | ✖️ | 🧪 | 5.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/com.mi.android.go.globallauncher/latest/) | [Link](https://play.google.com/store/apps/details?id=com.mi.android.go.globallauncher) |
+| mouv launcher | Freemium | 🧹 | ❔ | Advanced | ⬆️⬇️ | 🧪 | ✅ | ✖️ | ✅ | ✅ | 🔒 | ✖️ | 🧪 | 10.0+ | [Privacy policy](https://mouv.in/apps/launcher/privacy) | [Link](https://play.google.com/store/apps/details?id=com.mouv.launcher) |
 | Neo Launcher | Free | 🧹 | ⭐ | Advanced | ⬆️⬇️ | ✅ | ✅ | ✅ | ✅ | ✅ | 📖 | ✅ | ✖️ | 8.0+ | N/A | [Link](https://github.com/NeoApplications/Neo-Launcher/releases) |
 | Neo Launcher (Sci-Fi) | Freemium | 🚨 | ⭐⭐⭐⭐ | Intermediate | Other | ✖️ | ✅ | ✖️ | ❔ | ❔ | 🔒 | ✖️ | 🧪 | ❔ | N/A | [Link](https://play.google.com/store/apps/details?id=appmania.launcher.scifi) |
 | Niagara Launcher | Freemium | 🧹 | ⭐⭐⭐⭐ | Intermediate | ⬆️⬇️ | 🌓 | ✅ | ✅ | 🌓 | 🌓 | 🔒 | ✖️ | ✖️ | 5.0+ | [via Exodus Privacy](https://reports.exodus-privacy.eu.org/en/reports/bitpit.launcher/latest/) | [Link](https://play.google.com/store/apps/details?id=bitpit.launcher) |

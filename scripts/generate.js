@@ -170,14 +170,17 @@ const DRAWER_MAP_HI = {
 
 function starsReadme(freq, status) {
   if (freq === -1) return '☠️';
+  if (freq === 0) return '❔';
   const stars = '⭐'.repeat(freq);
   if (status === 'maintenance') return stars + ' 🪦';
   return stars;
 }
 
-function privacyCellReadme(url) {
-  if (!url) return 'N/A';
-  return '[via Exodus Privacy](' + url + ')';
+function privacyCellReadme(launcher) {
+  const links = [];
+  if (launcher.privacyUrl) links.push('[via Exodus Privacy](' + launcher.privacyUrl + ')');
+  if (launcher.privacyPolicyUrl) links.push('[Privacy policy](' + launcher.privacyPolicyUrl + ')');
+  return links.join(' / ') || 'N/A';
 }
 
 function downloadCellReadme(launcher) {
@@ -206,7 +209,7 @@ function makeReadmeRow(l, priceMap, customMap, drawerMap) {
     BOOL_MAP_README[l.fdroid] || '❔',
     BOOL_MAP_README[l.quickswitch] || '❔',
     l.androidVersion,
-    privacyCellReadme(l.privacyUrl),
+    privacyCellReadme(l),
     downloadCellReadme(l),
   ];
   return '| ' + cols.join(' | ') + ' |';

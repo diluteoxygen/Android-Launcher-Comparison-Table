@@ -54,7 +54,7 @@ module.exports=function discover({data,page,write,base}){
  require('./snapshot.js')({data,stats,write})
  const json=(file,obj)=>write('api/v1/'+file+'.json',JSON.stringify(obj,null,2)+'\n')
  json('launchers',data);json('archived',data.filter(l=>l.archived));json('open-source',live.filter(l=>l.code==='open'));json('statistics',stats)
- const columns=Object.keys(data[0])
+ const columns=[...Object.keys(data[0]),'privacyPolicyUrl','privacyNote']
  const quote=s=>'"'+String(s??'').replace(/^[=+@-]/,"'$&").replaceAll('"','""')+'"'
  write('api/v1/launchers.csv',[columns,...data.map(l=>columns.map(k=>l[k]))].map(row=>row.map(quote).join(',')).join('\n')+'\n')
  const dataset={'@context':'https://schema.org','@type':'Dataset',name:'LauncherDB Android launcher comparison',description:'Community reports of Android launcher features, pricing and availability.',url:base+'data/',license:repo+'/blob/main/LICENSE',creator:{'@type':'Person',name:'diluteoxygen'},distribution:['json','csv'].map(ext=>({'@type':'DataDownload',encodingFormat:ext==='json'?'application/json':'text/csv',contentUrl:base+'api/v1/launchers.'+ext}))}

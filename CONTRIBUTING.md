@@ -17,7 +17,7 @@ Thank you for helping keep this comparison table accurate and comprehensive! Thi
 5. **Open a Pull Request** against the `main` branch.
 
 > [!TIP]
-> You can also use the **Submit a Launcher** issue template if you'd rather not edit JSON directly.
+> You can also use the [Add an Android launcher form](https://github.com/diluteoxygen/Android-Launcher-Comparison-Table/issues/new?template=submit-launcher.yml) to submit a listing with sources.
 
 ---
 
@@ -40,7 +40,7 @@ Every launcher object in `launchers.json` must include **all** of the following 
 | `archived` | boolean | `true` / `false` |
 | `price` | enum | `free`, `freemium`, `paid`, `trialware` |
 | `ads` | enum | `none`, `mild`, `excessive`, `unknown` |
-| `updateFrequency` | string | Star rating: `"⭐"` through `"⭐⭐⭐⭐"` |
+| `updateFrequency` | integer | `1`–`4` stars, `0` if unknown, or `-1` for archived launchers |
 | `customisability` | enum | `god_mode`, `advanced`, `intermediate`, `basic`, `less_than_basic` |
 | `appDrawerStyle` | enum | `vertical`, `horizontal`, `multi_layout`, `other` |
 | `klwp` | enum | `yes`, `no`, `partial`, `unknown`, `not_tested` |
@@ -64,7 +64,7 @@ Every launcher object in `launchers.json` must include **all** of the following 
   "archived": false,
   "price": "free",
   "ads": "none",
-  "updateFrequency": "⭐⭐⭐",
+  "updateFrequency": 3,
   "customisability": "advanced",
   "appDrawerStyle": "vertical",
   "klwp": "yes",
@@ -85,14 +85,15 @@ Every launcher object in `launchers.json` must include **all** of the following 
 
 ## How to Find Correct Values
 
+Use `privacyPolicyUrl` for the publisher’s policy and `privacyUrl` for the matching Exodus Privacy report. Leave the report URL empty if no report is available. Record material differences between the policy and any store disclosure in `privacyNote`, with links in `sources`.
+
 Record source URLs in optional `sources` and the review date (`YYYY-MM-DD`) in
 `verifiedAt`. List only fields actually checked in `verifiedFields`. A source review can verify a
 documented feature or minimum SDK, but cannot establish device compatibility,
 APK safety, or the absence of tracking. Keep unknown and untested values until
 there is evidence. The README edit date does not mean every row was retested.
 
-`updateFrequency` is a numeric rating (1–4, or -1 for archived launchers),
-not a string of stars. `updateStatus` may be `null` or `maintenance`.
+Use dated release history to rate update frequency. A single update date is insufficient to verify a cadence. `updateStatus` may be `null` or `maintenance`.
 
 | Field | Where to Look |
 |-------|---------------|
@@ -110,8 +111,8 @@ not a string of stars. `updateStatus` may be `null` or `maintenance`.
 
 Use the provided **issue templates**:
 
-- **Submit a Launcher** — suggest a new launcher to add.
-- **Bug Report** — report incorrect data or site issues.
+- [Add an Android launcher](https://github.com/diluteoxygen/Android-Launcher-Comparison-Table/issues/new?template=submit-launcher.yml) for new listings.
+- [Review a launcher feature](https://github.com/diluteoxygen/Android-Launcher-Comparison-Table/issues/new?template=feature-evidence.yml) for catalog corrections.
 
 You can also open a blank issue for anything else.
 

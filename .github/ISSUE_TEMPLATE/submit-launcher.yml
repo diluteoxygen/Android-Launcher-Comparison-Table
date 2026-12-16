@@ -1,137 +1,68 @@
-name: Submit a Launcher
-description: Suggest a new launcher to add to the comparison table
+name: Add an Android launcher
+description: Suggest a launcher for the LauncherDB catalog and include sources we can check.
 title: "[Launcher] "
-labels: ["new-launcher"]
+labels: [new-launcher, needs-verification]
+type: Feature
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for submitting a launcher! Please fill in as many fields as you can.
-        If you're unsure about a value, leave it blank or pick the closest option.
-
+        Check the [LauncherDB catalog](https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/#catalog) and [open issues](https://github.com/diluteoxygen/Android-Launcher-Comparison-Table/issues) for an existing entry. Use the feature evidence form to correct an existing listing.
   - type: input
     id: launcher-name
     attributes:
-      label: Launcher Name
-      description: The display name of the launcher.
-      placeholder: "e.g. Nova Launcher"
+      label: Launcher name
+      description: Use the name shown on the official listing.
     validations:
       required: true
-
   - type: input
-    id: download-link
+    id: package-id
     attributes:
-      label: Download Link
-      description: URL to download the launcher (Play Store, F-Droid, GitHub, etc.).
-      placeholder: "https://play.google.com/store/apps/details?id=..."
+      label: Android package ID
+      placeholder: com.example.launcher
     validations:
       required: true
-
-  - type: dropdown
-    id: price
-    attributes:
-      label: Price
-      options:
-        - Free
-        - Freemium
-        - Paid
-        - Trialware
-    validations:
-      required: true
-
-  - type: dropdown
-    id: ads
-    attributes:
-      label: Ads / Bloatware
-      options:
-        - None
-        - Mild
-        - Excessive
-        - Unknown
-    validations:
-      required: true
-
-  - type: dropdown
-    id: update-frequency
-    attributes:
-      label: Update Frequency
-      description: How actively is the launcher maintained?
-      options:
-        - "⭐ (1 star)"
-        - "⭐⭐ (2 stars)"
-        - "⭐⭐⭐ (3 stars)"
-        - "⭐⭐⭐⭐ (4 stars)"
-    validations:
-      required: true
-
-  - type: dropdown
-    id: customisability
-    attributes:
-      label: Customisability
-      options:
-        - God mode
-        - Advanced
-        - Intermediate
-        - Basic
-        - Less than basic
-    validations:
-      required: true
-
-  - type: dropdown
-    id: app-drawer-style
-    attributes:
-      label: App Drawer Style
-      options:
-        - Vertical
-        - Horizontal
-        - Multi-Layout
-        - Other
-    validations:
-      required: true
-
-  - type: dropdown
-    id: source-code
-    attributes:
-      label: Source Code
-      options:
-        - Open
-        - Closed
-        - Partial
-    validations:
-      required: true
-
-  - type: dropdown
-    id: fdroid
-    attributes:
-      label: F-Droid Available
-      options:
-        - "Yes"
-        - "No"
-    validations:
-      required: true
-
-  - type: checkboxes
-    id: has-icon
-    attributes:
-      label: App Icon
-      options:
-        - label: I have an app icon to provide
-          required: false
-
   - type: input
-    id: privacy-url
+    id: download-url
     attributes:
-      label: Privacy Report URL
-      description: Link to an Exodus Privacy report, if available.
-      placeholder: "https://reports.exodus-privacy.eu.org/en/reports/..."
+      label: Official download URL
+      description: Link to Google Play, F-Droid, or a publisher-maintained release page.
     validations:
-      required: false
-
+      required: true
+  - type: dropdown
+    id: relationship
+    attributes:
+      label: Relationship to the launcher
+      options:
+        - User or independent contributor
+        - Developer or maintainer
+    validations:
+      required: true
   - type: textarea
-    id: notes
+    id: features
     attributes:
-      label: Additional Notes
-      description: Any extra info — KLWP support, Material You, foldable support, etc.
-      placeholder: "e.g. Supports Material You theming, landscape mode works well..."
+      label: Features and supporting evidence
+      description: Cite the specific release, documentation, source code, or screenshots that support each claim. Say which claims you personally tested and on which device. Use Unknown or Not tested where appropriate.
+      placeholder: |
+        Android requirements, tested version and device
+        Pricing, paid features, ads, and dated release history
+        Customization, drawer layout, and Android widgets
+        Material You (wallpaper-based colors), landscape, and foldable/tablet layouts
+        Source code and licence, F-Droid, KLWP, and QuickSwitch
     validations:
-      required: false
+      required: true
+  - type: input
+    id: privacy-policy
+    attributes:
+      label: Privacy policy URL
+      description: Link to the policy for this exact app.
+  - type: input
+    id: exodus-report
+    attributes:
+      label: Exodus Privacy report URL
+      description: If available, link to the report for this exact package.
+  - type: textarea
+    id: additional-sources
+    attributes:
+      label: Other official links and icon
+      description: Share any publisher site, source repository, changelog, or an icon you have permission to submit.

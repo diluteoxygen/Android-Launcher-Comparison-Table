@@ -9,5 +9,5 @@ function value(l,k){
 const icon=l=>!l.icon?'<span class="fallback" aria-hidden="true">'+esc(l.name[0])+'</span>':'<img loading="lazy" alt="" width="40" height="40" src="App%20Icons/'+encodeURIComponent(l.icon)+'">'
 const repo='https://github.com/diluteoxygen/Android-Launcher-Comparison-Table'
 const safe=url=>/^https?:\/\//i.test(url)?esc(url):''
-const links=l=>[ ['Download',l.downloadUrl],['Privacy report',l.privacyUrl] ].map(([t,u])=>safe(u)?'<a href="'+safe(u)+'">'+t+' ↗</a>':'').join(' ')
+const links=l=>[ ['Download',l.downloadUrl],['Privacy report',l.privacyUrl],['Privacy policy',l.privacyPolicyUrl] ].map(([t,u])=>safe(u)?'<a href="'+safe(u)+'">'+t+' ↗</a>':'').join(' ')
 if(typeof module!=='undefined')module.exports={fields,esc,slug,label,value,icon,repo,links}
