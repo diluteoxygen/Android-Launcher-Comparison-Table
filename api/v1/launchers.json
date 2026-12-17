@@ -3436,7 +3436,11 @@
     "fieldSources": {
       "androidVersion": "https://play.google.com/store/apps/details?id=com.saranomy.nolauncher",
       "fdroid": "https://f-droid.org/en/docs/All_our_APIs/"
-    }
+    },
+    "catalogNote": "Saranomy describes the public repository as an early, redacted version. The source status of the current Play release is unknown.",
+    "sources": [
+      "https://github.com/Saranomy/NoLauncher"
+    ]
   },
   {
     "name": "Nothing Launcher",
@@ -4813,13 +4817,13 @@
     "updateFrequency": 0,
     "updateStatus": null,
     "customisability": "unknown",
-    "appDrawerStyle": "unknown",
+    "appDrawerStyle": "vertical",
     "klwp": "unknown",
     "widget": "yes",
     "materialYou": "unknown",
     "landscape": "unknown",
     "foldable": "yes",
-    "code": "unknown",
+    "code": "open",
     "fdroid": "no",
     "quickswitch": "not_tested",
     "androidVersion": "12.0+",
@@ -4835,8 +4839,12 @@
     "privacyPolicyUrl": "https://twofoldlauncher.app/privacy",
     "reviewedAt": "2026-12-17",
     "fieldSources": {
-      "fdroid": "https://f-droid.org/en/docs/All_our_APIs/"
-    }
+      "fdroid": "https://f-droid.org/en/docs/All_our_APIs/",
+      "appDrawerStyle": "https://github.com/westonkd/duo-fold/blob/42d7ccf656e117c74cf8526ce588d956e3db68e8/app/src/main/java/com/mccal/folio/AppLibrary.kt#L167",
+      "code": "https://github.com/westonkd/duo-fold/blob/42d7ccf656e117c74cf8526ce588d956e3db68e8/LICENSE"
+    },
+    "sourceUrl": "https://github.com/westonkd/duo-fold",
+    "docsUrl": "https://twofoldlauncher.app/permissions"
   },
   {
     "name": "TXT Launcher: minimalist home",

@@ -1,6 +1,28 @@
 [
   {
     "recorded": "2026-12-17",
+    "sha256": "f7526470608bde00aaddf9f0ad6a3b90bb670bfff29072c80416c92364228b8f",
+    "snapshot": "snapshots/f7526470608bde00.json",
+    "stats": {
+      "total": 194,
+      "active": 174,
+      "archived": 20,
+      "open-source": 82,
+      "ad-free": 99,
+      "foldables": 37,
+      "quickswitch": 2,
+      "fdroid": 60,
+      "material-you": 38
+    },
+    "added": [],
+    "removed": [],
+    "changed": [
+      "NoLauncher (Only 0.8MB)",
+      "Twofold: Foldable Launcher"
+    ]
+  },
+  {
+    "recorded": "2026-12-17",
     "sha256": "c73cf0e3a2c77477ff0b458edd079ad38c243bc348b5af9f16f4fb653d1ac8ae",
     "snapshot": "snapshots/c73cf0e3a2c77477.json",
     "stats": {
