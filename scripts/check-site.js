@@ -44,7 +44,8 @@ for(const entry of api('changelog')){
  assert.ok(read('feed.xml').includes(entry.snapshot))
 }
 
-const {slug,esc}=require('../catalog.js')
+assert(!read('api/v1/launchers.csv').includes('[object Object]'))
+const {slug,esc,fields}=require('../catalog.js')
 const {rankAlternatives}=require('./alternatives.js')
 const reports=data.map(l=>l.privacyUrl).filter(Boolean)
 assert.equal(new Set(reports).size,reports.length,'Duplicate privacy reports')
@@ -58,7 +59,18 @@ for(const launcher of data){
   const store=new URL(launcher.downloadUrl)
   assert.equal(store.searchParams.get('id')||store.pathname.split('/').filter(Boolean).pop(),launcher.packageId)
  }
- for(const key of ['downloadUrl','downloadUrl2','sourceUrl','docsUrl']){
+ for(const [key,url] of Object.entries(launcher.fieldSources||{})){
+  assert(fields[key] && launcher[key] && !['unknown','not_tested'].includes(launcher[key]),key)
+  assert.equal(new URL(url).protocol,'https:')
+  assert(profile.includes('href="'+esc(url)+'"'),launcher.name+' '+key)
+ }
+ if(launcher.dataSafetyUrl){
+  const url=new URL(launcher.dataSafetyUrl)
+  assert.equal(url.origin+url.pathname,'https://play.google.com/store/apps/datasafety')
+  assert.equal(url.searchParams.get('id'),launcher.packageId)
+  assert(launcher.playDisclosure && profile.includes(esc(launcher.playDisclosure)))
+ }
+ for(const key of ['dataSafetyUrl','privacyPolicyUrl','privacyUrl','downloadUrl' ,'downloadUrl2','sourceUrl','docsUrl']){
   const url=launcher[key]
   if(!url)continue
   assert.equal(new URL(url).protocol,'https:')

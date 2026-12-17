@@ -179,6 +179,7 @@ function starsReadme(freq, status) {
 
 function privacyCellReadme(launcher) {
   const links = [];
+  if (launcher.dataSafetyUrl) links.push('[Play Data safety](' + launcher.dataSafetyUrl + ')');
   if (launcher.privacyUrl) links.push('[via Exodus Privacy](' + launcher.privacyUrl + ')');
   if (launcher.privacyPolicyUrl) links.push('[Privacy policy](' + launcher.privacyPolicyUrl + ')');
   return links.join(' / ') || 'N/A';

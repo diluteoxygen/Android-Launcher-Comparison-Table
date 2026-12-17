@@ -15,6 +15,25 @@ function page(route,title,description,body,{className='',headerSide=''}={}){
  const prefix='../'.repeat(route.split('/').filter(Boolean).length)
  write(route+'index.html',`<!doctype html><html lang="en"><head><meta charset="utf-8"><base href="${prefix}"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)} · LauncherDB</title><meta name="description" content="${esc(description)}"><link rel="canonical" href="${base+route}"><meta property="og:image" content="${base}social.png"><meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:url" content="${base+route}"><meta property="og:description" content="${esc(description)}"><link rel="stylesheet" href="site.css"><link rel="icon" href="icon.svg"><link rel="alternate" type="application/rss+xml" title="LauncherDB updates" href="feed.xml"></head><body><header><nav><a class="brand" href="./"><img src="icon.svg" width="36" alt="">LauncherDB</a><a href="./#catalog">Launchers</a><a class="end" href="${repo}">GitHub ↗</a></nav></header><main class="page${className?' '+className:''}">${headerSide?`<div class="launcher-page-heading"><div><h1>${esc(title)}</h1><p>${esc(description)}</p></div>${headerSide}</div>`:`<h1>${esc(title)}</h1><p>${esc(description)}</p>`}${body}<p><a href="./#catalog">All launchers</a> · <a href="${repo}/issues/new">Suggest a correction</a> · <a href="./#about">Data and credits</a></p></main></body></html>`)
 }
+function reviewDetails(l){
+ const groups=new Map()
+ for(const [key,url] of Object.entries(l.fieldSources||{})){
+  if(!groups.has(url))groups.set(url,[])
+  groups.get(url).push(fields[key])
+ }
+ const items=Array.from(groups,([url,names])=>{
+  const host=new URL(url).hostname
+  return '<li><a href="'+esc(url)+'">'+esc(names.join(', '))+'</a> · '+esc(host)+'</li>'
+ })
+ const note=l.fieldSources?.fdroid && l.fdroid==='no'
+  ?'<p>The main F-Droid index had no entry for this package ID on '+esc(l.reviewedAt)+'. Other IDs and third-party repositories are outside this check.</p>':''
+ return items.length?'<h2>Feature sources</h2><ul>'+items.join('')+'</ul>'+note:''
+}
+function privacyDetails(l){
+ const play=l.dataSafetyUrl?'<p><a href="'+esc(l.dataSafetyUrl)+'">Google Play Data safety</a> · '+esc(l.playDisclosure)+'</p>':''
+ const note=l.privacyNote?'<p>'+esc(l.privacyNote)+'</p>':''
+ return play||note?'<h2>Privacy disclosures</h2>'+play+note:''
+}
 function sourceDetails(launcher){
  const sources=(launcher.sources||[]).filter(url=>![launcher.downloadUrl,launcher.downloadUrl2,launcher.privacyPolicyUrl,launcher.sourceUrl,launcher.docsUrl].includes(url))
  const links=sources.map(url=>{
@@ -54,10 +73,10 @@ for(const l of data){
  `<div class="launcher-profile-grid">
  <section class="launcher-features" aria-labelledby="features-heading">
  <h2 id="features-heading">Features</h2>
-${l.store?'<p class="listing-info">'+esc(l.publisher)+' · '+esc(l.store)+'<br><code>'+esc(l.packageId)+'</code></p><p>Listing checked '+esc(l.linksCheckedAt)+'. Based on published information. Device behavior and update frequency remain untested.</p>':''}
+${l.store?'<p class="listing-info">'+esc(l.publisher)+' · '+esc(l.store)+'<br><code>'+esc(l.packageId)+'</code></p><p>Sources reviewed '+esc(l.reviewedAt||l.linksCheckedAt)+'. No device testing.</p>':''}
 ${l.downloadNote?'<p>'+esc(l.downloadNote)+'</p>':''}
  <dl>${Object.keys(fields).map(k=>'<dt>'+fields[k]+'</dt><dd>'+esc(value(l,k))+'</dd>').join('')}</dl>
-${l.catalogNote?'<p>'+esc(l.catalogNote)+'</p>':''}${l.privacyNote?'<h2>Privacy disclosures</h2><p>'+esc(l.privacyNote)+'</p>':''}${sourceDetails(l)}${require('./evidence.js')(l)}<details><summary>Developer resources</summary><p>Maintainers can submit a correction with a public release link, the affected version and evidence of the feature. Listing a badge is optional and does not imply verification.</p><a href="${repo}/issues/new?template=feature-evidence.yml&amp;title=${encodeURIComponent('[Evidence] '+l.name)}">Submit evidence on GitHub</a><p>README badge</p><img src="badges/${slug(l)}.svg" alt="View features on LauncherDB"><pre>[![LauncherDB](${base}badges/${slug(l)}.svg)](${base}launchers/${slug(l)}/)</pre></details>
+${l.catalogNote?'<p>'+esc(l.catalogNote)+'</p>':''}${privacyDetails(l)}${reviewDetails(l)}${sourceDetails(l)}${require('./evidence.js')(l)}<details><summary>Developer resources</summary><p>Maintainers can submit a correction with a public release link, the affected version and evidence of the feature. Listing a badge is optional and does not imply verification.</p><a href="${repo}/issues/new?template=feature-evidence.yml&amp;title=${encodeURIComponent('[Evidence] '+l.name)}">Submit evidence on GitHub</a><p>README badge</p><img src="badges/${slug(l)}.svg" alt="View features on LauncherDB"><pre>[![LauncherDB](${base}badges/${slug(l)}.svg)](${base}launchers/${slug(l)}/)</pre></details>
  </section>${summary}</div>`,
  {className:'launcher-profile',headerSide:`<div class="launcher-heading-side">${icon(l)}<div class="launcher-heading-actions">
  ${links(l)} <a class="primary" href="./?compare=${id}#catalog">Add to comparison</a>

@@ -158,13 +158,13 @@
     "klwp": "unknown",
     "widget": "unknown",
     "materialYou": "unknown",
-    "landscape": "unknown",
+    "landscape": "no",
     "foldable": "unknown",
     "code": "open",
-    "fdroid": "unknown",
+    "fdroid": "no",
     "quickswitch": "not_tested",
     "androidVersion": "7.0+",
-    "privacyUrl": "",
+    "privacyUrl": "https://reports.exodus-privacy.eu.org/en/reports/app.easy.launcher/latest/",
     "downloadUrl": "https://apt.izzysoft.de/fdroid/index/apk/app.easy.launcher",
     "packageId": "app.easy.launcher",
     "publisher": "CodeWorks Creative Hub",
@@ -172,7 +172,12 @@
     "store": "IzzyOnDroid",
     "linksCheckedAt": "2026-12-16",
     "sourceUrl": "https://github.com/CodeWorksCreativeHub/EasyLauncher",
-    "catalogNote": "IzzyOnDroid flags: SourceArchived."
+    "catalogNote": "IzzyOnDroid flags: SourceArchived. The phone home screen requests portrait orientation except on Android 8.0. Larger devices can behave differently.",
+    "reviewedAt": "2026-12-17",
+    "fieldSources": {
+      "landscape": "https://github.com/CodeWorksCreativeHub/EasyLauncher/blob/462ed1b3aed492a8d055615185ff5fa4525351c7/app/src/main/java/com/github/droidworksstudio/launcher/ui/activities/MainActivity.kt#L254",
+      "fdroid": "https://f-droid.org/en/docs/All_our_APIs/"
+    }
   },
   {
     "name": "Emerald Launcher",

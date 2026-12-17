@@ -139,3 +139,9 @@ This project is licensed under the **GPL-3.0** license. By contributing, you agr
 Use the [evidence form](https://github.com/diluteoxygen/Android-Launcher-Comparison-Table/issues/new?template=feature-evidence.yml) for corrections. A maintainer must independently confirm the submitter controls the project using its official repository or publisher page and verify the proposed field against a specific release. Record the review in the pull request. A badge or a self-declared role cannot establish identity.
 
 For each confirmed field add one object to `evidence.json`. Include the launcher slug in `launcher`, the catalog key in `field`, the exact typed catalog `value`, release `version`, public `publisher`, HTTPS URLs for publisher `identity` and feature `evidence`, the maintainer’s public `reviewer` handle and ISO review `date`. Recheck or remove the entry if its value changes. Unconfirmed user corrections can be accepted without a developer label. Run `node scripts/site.js` then `node scripts/check-site.js` before committing.
+
+### Documenting a source review
+
+Use `reviewedAt` for the review date and `fieldSources` to map feature keys to HTTPS evidence. Prefer a release or permanent source link. A review does not imply a device test. For F-Droid, check the exact package ID in the main repository index. Record a different build separately if its package ID differs.
+
+Use `privacyPolicyUrl` for the publisher’s policy, `dataSafetyUrl` and `playDisclosure` for developer declarations on Google Play, and `privacyUrl` for the Exodus report on the same package. Flag conflicting statements in `privacyNote`. An SDK reference alone does not establish data collection or visible ads.
