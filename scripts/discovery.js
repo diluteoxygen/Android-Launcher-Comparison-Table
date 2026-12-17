@@ -13,7 +13,10 @@ module.exports=function discover({data,page,write,base}){
  ['fdroid','Launchers on F-Droid','fdroid','yes','Use this list to find launchers distributed through F-Droid. Other download links may point to the publisher.'],
  ['material-you','Material You launchers','materialYou','yes','These launchers support Android’s wallpaper-based colors. Actual color options vary by version.']]
  const stats={total:data.length,active:live.length,archived:data.length-live.length}
- let directory=''
+ require('./guide.js')({data,page,profile})
+ page('launchers/','All Android launchers','Browse '+live.length+' current listings and '+(data.length-live.length)+' archived launchers.',
+  [false,true].map(archived=>'<h2>'+(archived?'Archived':'Current listings')+'</h2><ul class="launcher-index">'+data.filter(l=>l.archived===archived).map(l=>'<li><a href="launchers/'+slug(l)+'/">'+esc(l.name)+'</a></li>').join('')+'</ul>').join(''))
+ let directory='<a href="best/open-source-widgets/">Open-source launchers with widgets and no ads</a><a href="launchers/">All launcher profiles</a>'
  for(const [path,title,k,v,note] of sets){
   const list=live.filter(l=>l[k]===v)
   stats[path]=list.length

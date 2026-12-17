@@ -151,3 +151,7 @@ dialog.narrow[open]{animation-duration:240ms}
  .launcher-page-heading { padding:8px 0 20px; margin-bottom:20px; }
  .standalone-alternatives { grid-template-columns:minmax(0,1fr); }
 }
+
+.launcher-index { columns: 16rem 3; list-style:none; padding:0; }
+.launcher-index li { break-inside:avoid; }
+.launcher-index a { display:block; min-height:44px; padding:10px 0; overflow-wrap:anywhere; }

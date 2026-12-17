@@ -65,4 +65,11 @@ ${l.catalogNote?'<p>'+esc(l.catalogNote)+'</p>':''}${l.privacyNote?'<h2>Privacy 
  </div></div>`})
 }
 write('index.html',fs.readFileSync(path.join(__dirname,'../home.html'),'utf8'))
-write('sitemap.xml','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+['',...urls].map(r=>'<url><loc>'+base+r+'</loc></url>').join('')+'</urlset>')
+const locations=['',...urls].map(route=>base+route)
+write('sitemap.txt',locations.join('\n')+'\n')
+write('sitemap.xml',[
+ '<?xml version="1.0" encoding="UTF-8"?>',
+ '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+ ...locations.map(url=>'  <url><loc>'+esc(url)+'</loc></url>'),
+ '</urlset>',''
+].join('\n'))
