@@ -145,3 +145,9 @@ For each confirmed field add one object to `evidence.json`. Include the launcher
 Use `reviewedAt` for the review date and `fieldSources` to map feature keys to HTTPS evidence. Prefer a release or permanent source link. A review does not imply a device test. For F-Droid, check the exact package ID in the main repository index. Record a different build separately if its package ID differs.
 
 Use `privacyPolicyUrl` for the publisher’s policy, `dataSafetyUrl` and `playDisclosure` for developer declarations on Google Play, and `privacyUrl` for the Exodus report on the same package. Flag conflicting statements in `privacyNote`. An SDK reference alone does not establish data collection or visible ads.
+
+### Release frequency
+
+For the 19 December 2026 review, use at least three distinct stable publication dates from one distribution channel. Each profile lists the dates used. Store publication dates can lag upstream releases. Exclude marked previews and count multiple releases on one day once.
+
+Take the larger of the median gap between consecutive dates and days since the latest release at review time. Up to 30 days earns four stars, up to 90 earns three, up to 180 earns two, and longer earns one. A single “updated on” date leaves the rating unknown. Earlier community ratings may use different criteria.

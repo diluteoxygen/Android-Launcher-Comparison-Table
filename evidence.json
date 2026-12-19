@@ -1,1 +1,79 @@
-[]
+[
+  {
+    "launcher": "orbit-dash",
+    "field": "price",
+    "value": "free",
+    "version": "0.8",
+    "publisher": "fahaad1",
+    "identity": "https://github.com/fahaad1/Accord-Earth-Launcher",
+    "evidence": "https://github.com/fahaad1/Accord-Earth-Launcher/releases/tag/v0.8",
+    "reviewer": "diluteoxygen",
+    "date": "2026-12-19"
+  },
+  {
+    "launcher": "orbit-dash",
+    "field": "ads",
+    "value": "none",
+    "version": "0.8",
+    "publisher": "fahaad1",
+    "identity": "https://github.com/fahaad1/Accord-Earth-Launcher",
+    "evidence": "https://github.com/fahaad1/Accord-Earth-Launcher/blob/98cf0b3165fb5a5860a7359291cb80ad416dc709/app/build.gradle",
+    "reviewer": "diluteoxygen",
+    "date": "2026-12-19"
+  },
+  {
+    "launcher": "orbit-dash",
+    "field": "widget",
+    "value": "no",
+    "version": "0.8",
+    "publisher": "fahaad1",
+    "identity": "https://github.com/fahaad1/Accord-Earth-Launcher",
+    "evidence": "https://github.com/fahaad1/Accord-Earth-Launcher/blob/98cf0b3165fb5a5860a7359291cb80ad416dc709/app/src/main/java/com/accord/earth/MainActivity.java",
+    "reviewer": "diluteoxygen",
+    "date": "2026-12-19"
+  },
+  {
+    "launcher": "orbit-dash",
+    "field": "materialYou",
+    "value": "no",
+    "version": "0.8",
+    "publisher": "fahaad1",
+    "identity": "https://github.com/fahaad1/Accord-Earth-Launcher",
+    "evidence": "https://github.com/fahaad1/Accord-Earth-Launcher/blob/98cf0b3165fb5a5860a7359291cb80ad416dc709/app/src/main/AndroidManifest.xml",
+    "reviewer": "diluteoxygen",
+    "date": "2026-12-19"
+  },
+  {
+    "launcher": "orbit-dash",
+    "field": "androidVersion",
+    "value": "6.0+",
+    "version": "0.8",
+    "publisher": "fahaad1",
+    "identity": "https://github.com/fahaad1/Accord-Earth-Launcher",
+    "evidence": "https://github.com/fahaad1/Accord-Earth-Launcher/blob/98cf0b3165fb5a5860a7359291cb80ad416dc709/app/build.gradle",
+    "reviewer": "diluteoxygen",
+    "date": "2026-12-19"
+  },
+  {
+    "launcher": "orbit-dash",
+    "field": "landscape",
+    "value": "yes",
+    "version": "0.8",
+    "publisher": "fahaad1",
+    "identity": "https://github.com/fahaad1/Accord-Earth-Launcher",
+    "evidence": "https://github.com/fahaad1/Accord-Earth-Launcher/blob/98cf0b3165fb5a5860a7359291cb80ad416dc709/app/src/main/AndroidManifest.xml",
+    "reviewer": "diluteoxygen",
+    "date": "2026-12-19"
+  },
+  {
+    "launcher": "orbit-dash",
+    "field": "appDrawerStyle",
+    "value": "vertical",
+    "version": "0.8",
+    "publisher": "fahaad1",
+    "identity": "https://github.com/fahaad1/Accord-Earth-Launcher",
+    "evidence": "https://github.com/fahaad1/Accord-Earth-Launcher/blob/98cf0b3165fb5a5860a7359291cb80ad416dc709/app/src/main/java/com/accord/earth/Panels.java",
+    "reviewer": "diluteoxygen",
+    "date": "2026-12-19"
+  }
+]

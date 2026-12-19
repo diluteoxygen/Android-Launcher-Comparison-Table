@@ -138,6 +138,7 @@ https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/launchers/nova-
 https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/launchers/octopi-launcher/
 https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/launchers/olauncher/
 https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/launchers/oneui-home/
+https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/launchers/orbit-dash/
 https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/launchers/oryx-launcher/
 https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/launchers/ox-shell/
 https://diluteoxygen.github.io/Android-Launcher-Comparison-Table/launchers/parallel-launcher/

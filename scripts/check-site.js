@@ -57,7 +57,18 @@ for(const launcher of data){
   assert(!packages.has(launcher.packageId),launcher.packageId)
   packages.add(launcher.packageId)
   const store=new URL(launcher.downloadUrl)
-  assert.equal(store.searchParams.get('id')||store.pathname.split('/').filter(Boolean).pop(),launcher.packageId)
+  if(launcher.store==='GitHub'){
+   const source=new URL(launcher.sourceUrl)
+   assert.equal(store.origin,'https://github.com')
+   assert.equal(source.origin,store.origin)
+   assert(store.pathname.startsWith(source.pathname.replace(/\/$/,'')+'/releases/'))
+   assert(launcher.fieldSources?.androidVersion,launcher.name+' package and minimum SDK evidence')
+   const build=new URL(launcher.fieldSources.androidVersion)
+   assert.equal(build.origin,source.origin)
+   assert(build.pathname.startsWith(source.pathname.replace(/\/$/,'')+'/blob/'))
+  }else{
+   assert.equal(store.searchParams.get('id')||store.pathname.split('/').filter(Boolean).pop(),launcher.packageId)
+  }
  }
  for(const [key,url] of Object.entries(launcher.fieldSources||{})){
   assert(fields[key] && launcher[key] && !['unknown','not_tested'].includes(launcher[key]),key)

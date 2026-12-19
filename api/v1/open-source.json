@@ -5,7 +5,7 @@
     "archived": false,
     "price": "free",
     "ads": "unknown",
-    "updateFrequency": 0,
+    "updateFrequency": 1,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "vertical",
@@ -30,8 +30,21 @@
     "fieldSources": {
       "landscape": "https://github.com/jetspiking/AndME/blob/438b22acd6dc6bda98859e496ce048b2531d3cab/README.md#L2",
       "appDrawerStyle": "https://github.com/jetspiking/AndME/blob/438b22acd6dc6bda98859e496ce048b2531d3cab/AndME/app/src/main/java/com/dustinhendriks/andme/views/LauncherApplistFragment.java#L110",
-      "fdroid": "https://f-droid.org/en/docs/All_our_APIs/"
-    }
+      "fdroid": "https://f-droid.org/en/docs/All_our_APIs/",
+      "updateFrequency": "https://github.com/jetspiking/AndME/releases"
+    },
+    "releaseChannel": "GitHub APK releases",
+    "releaseDates": [
+      "2024-05-17",
+      "2024-05-15",
+      "2024-05-14",
+      "2024-05-11",
+      "2023-02-01",
+      "2023-01-29",
+      "2022-09-18",
+      "2022-09-05"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "ARK-Launcher",
@@ -39,7 +52,7 @@
     "archived": false,
     "price": "free",
     "ads": "none",
-    "updateFrequency": 0,
+    "updateFrequency": 4,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "vertical",
@@ -66,8 +79,16 @@
     "fieldSources": {
       "landscape": "https://github.com/jrs8205/ARK-launcher/blob/edfe778b5dcd87812bbae5b16fabdac626d52a92/app/src/main/AndroidManifest.xml#L101",
       "appDrawerStyle": "https://github.com/jrs8205/ARK-launcher/blob/edfe778b5dcd87812bbae5b16fabdac626d52a92/feature/appdrawer/src/main/kotlin/org/arkikeskus/launcher/feature/appdrawer/AppDrawerScreen.kt#L787",
-      "ads": "https://github.com/jrs8205/ARK-launcher/wiki/FAQ"
-    }
+      "ads": "https://github.com/jrs8205/ARK-launcher/wiki/FAQ",
+      "updateFrequency": "https://f-droid.org/en/packages/org.arkikeskus.launcher/"
+    },
+    "releaseChannel": "F-Droid",
+    "releaseDates": [
+      "2026-12-16",
+      "2026-12-02",
+      "2026-11-30"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "Be nice",
@@ -75,7 +96,7 @@
     "archived": false,
     "price": "free",
     "ads": "none",
-    "updateFrequency": 0,
+    "updateFrequency": 4,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "unknown",
@@ -98,8 +119,16 @@
     "sourceUrl": "https://codeberg.org/tkuenneth/benice",
     "reviewedAt": "2026-12-17",
     "fieldSources": {
-      "ads": "https://f-droid.org/en/packages/de.thomaskuenneth.benice/"
-    }
+      "ads": "https://f-droid.org/en/packages/de.thomaskuenneth.benice/",
+      "updateFrequency": "https://f-droid.org/en/packages/de.thomaskuenneth.benice/"
+    },
+    "releaseChannel": "F-Droid",
+    "releaseDates": [
+      "2026-12-04",
+      "2026-11-11",
+      "2026-11-09"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "BetterLauncher",
@@ -107,7 +136,7 @@
     "archived": false,
     "price": "free",
     "ads": "none",
-    "updateFrequency": 0,
+    "updateFrequency": 4,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "vertical",
@@ -132,8 +161,16 @@
     "fieldSources": {
       "landscape": "https://github.com/pierspad/BetterLauncher/blob/7dc243351201b377a5b0c80ae5c6b843e4028729/app/src/main/java/app/olauncher/ui/HomeFragment.kt#L397",
       "appDrawerStyle": "https://github.com/pierspad/BetterLauncher/blob/7dc243351201b377a5b0c80ae5c6b843e4028729/app/src/main/res/layout-land/fragment_app_drawer.xml#L109",
-      "ads": "https://f-droid.org/en/packages/com.pierspad.betterlauncher/"
-    }
+      "ads": "https://f-droid.org/en/packages/com.pierspad.betterlauncher/",
+      "updateFrequency": "https://f-droid.org/en/packages/com.pierspad.betterlauncher/"
+    },
+    "releaseChannel": "F-Droid",
+    "releaseDates": [
+      "2026-12-10",
+      "2026-12-04",
+      "2026-12-02"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "Blauncher: Minimal Launcher",
@@ -228,7 +265,7 @@
     "archived": false,
     "price": "free",
     "ads": "none",
-    "updateFrequency": 0,
+    "updateFrequency": 3,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "vertical",
@@ -254,8 +291,16 @@
       "widget": "https://github.com/mlm-games/cclauncher/blob/e223e1dc753bf53da3eabcddbea90d0abb897a3f/app/src/main/java/app/cclauncher/MainViewModel.kt#L681",
       "materialYou": "https://github.com/mlm-games/cclauncher/blob/e223e1dc753bf53da3eabcddbea90d0abb897a3f/app/src/main/java/app/cclauncher/Theme.kt#L229",
       "landscape": "https://github.com/mlm-games/cclauncher/blob/e223e1dc753bf53da3eabcddbea90d0abb897a3f/app/src/main/java/app/cclauncher/MainActivity.kt#L183",
-      "appDrawerStyle": "https://github.com/mlm-games/cclauncher/blob/e223e1dc753bf53da3eabcddbea90d0abb897a3f/app/src/main/java/app/cclauncher/ui/screens/AppDrawerScreen.kt#L373"
-    }
+      "appDrawerStyle": "https://github.com/mlm-games/cclauncher/blob/e223e1dc753bf53da3eabcddbea90d0abb897a3f/app/src/main/java/app/cclauncher/ui/screens/AppDrawerScreen.kt#L373",
+      "updateFrequency": "https://f-droid.org/en/packages/app.cclauncher/"
+    },
+    "releaseChannel": "F-Droid",
+    "releaseDates": [
+      "2026-11-06",
+      "2026-10-29",
+      "2026-10-27"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "Chroma Launcher",
@@ -263,7 +308,7 @@
     "archived": false,
     "price": "free",
     "ads": "unknown",
-    "updateFrequency": 0,
+    "updateFrequency": 3,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "unknown",
@@ -284,7 +329,17 @@
     "store": "F-Droid",
     "linksCheckedAt": "2026-12-16",
     "sourceUrl": "https://gitlab.com/rcmz/chromalauncherreborn",
-    "reviewedAt": "2026-12-17"
+    "reviewedAt": "2026-12-17",
+    "fieldSources": {
+      "updateFrequency": "https://f-droid.org/en/packages/com.rcmz.chromalauncher/"
+    },
+    "releaseChannel": "F-Droid",
+    "releaseDates": [
+      "2026-11-13",
+      "2026-10-25",
+      "2026-10-03"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "Clauncher",
@@ -292,7 +347,7 @@
     "archived": false,
     "price": "free",
     "ads": "none",
-    "updateFrequency": 0,
+    "updateFrequency": 1,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "vertical",
@@ -316,8 +371,16 @@
     "reviewedAt": "2026-12-17",
     "fieldSources": {
       "widget": "https://github.com/mlm-games/CLauncher/blob/6b11e2c4820cb3f1036c5fe96e06ea97db437c7d/app/src/main/java/app/clauncher/MainActivity.kt#L80",
-      "appDrawerStyle": "https://github.com/mlm-games/CLauncher/blob/6b11e2c4820cb3f1036c5fe96e06ea97db437c7d/app/src/main/java/app/clauncher/ui/AppDrawerFragment.kt#L206"
-    }
+      "appDrawerStyle": "https://github.com/mlm-games/CLauncher/blob/6b11e2c4820cb3f1036c5fe96e06ea97db437c7d/app/src/main/java/app/clauncher/ui/AppDrawerFragment.kt#L206",
+      "updateFrequency": "https://f-droid.org/en/packages/app.clauncher/"
+    },
+    "releaseChannel": "F-Droid",
+    "releaseDates": [
+      "2026-09-16",
+      "2025-05-11",
+      "2025-05-06"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "Cyclauncher",
@@ -325,7 +388,7 @@
     "archived": false,
     "price": "free",
     "ads": "unknown",
-    "updateFrequency": 0,
+    "updateFrequency": 4,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "unknown",
@@ -349,8 +412,16 @@
     "privacyPolicyUrl": "https://github.com/msbluesnow/Cyclauncher/blob/3654fb4d492569b07b9d74249acc8948eaeb4c47/docs/privacy-policy.html",
     "reviewedAt": "2026-12-17",
     "fieldSources": {
-      "materialYou": "https://github.com/msbluesnow/Cyclauncher/blob/3654fb4d492569b07b9d74249acc8948eaeb4c47/app/src/main/java/dev/msbs/cyclauncher/ui/theme/AccentColor.kt#L315"
-    }
+      "materialYou": "https://github.com/msbluesnow/Cyclauncher/blob/3654fb4d492569b07b9d74249acc8948eaeb4c47/app/src/main/java/dev/msbs/cyclauncher/ui/theme/AccentColor.kt#L315",
+      "updateFrequency": "https://f-droid.org/en/packages/dev.msbs.cyclauncher/"
+    },
+    "releaseChannel": "F-Droid",
+    "releaseDates": [
+      "2026-12-13",
+      "2026-11-23",
+      "2026-11-09"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "Defang",
@@ -358,7 +429,7 @@
     "archived": false,
     "price": "free",
     "ads": "unknown",
-    "updateFrequency": 0,
+    "updateFrequency": 4,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "vertical",
@@ -383,8 +454,16 @@
     "reviewedAt": "2026-12-17",
     "fieldSources": {
       "widget": "https://github.com/Scandiking/Defang/blob/376c116af3062ac63efd962c42447b1946900845/app/src/main/kotlin/com/defang/launcher/data/local/datastore/PreferencesDataStore.kt#L140",
-      "appDrawerStyle": "https://github.com/Scandiking/Defang/blob/376c116af3062ac63efd962c42447b1946900845/app/src/main/kotlin/com/defang/launcher/ui/launcher/LauncherScreen.kt#L298"
-    }
+      "appDrawerStyle": "https://github.com/Scandiking/Defang/blob/376c116af3062ac63efd962c42447b1946900845/app/src/main/kotlin/com/defang/launcher/ui/launcher/LauncherScreen.kt#L298",
+      "updateFrequency": "https://f-droid.org/en/packages/com.defang.launcher/"
+    },
+    "releaseChannel": "F-Droid",
+    "releaseDates": [
+      "2026-11-28",
+      "2026-11-11",
+      "2026-10-31"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "DistroHopper",
@@ -392,7 +471,7 @@
     "archived": false,
     "price": "free",
     "ads": "none",
-    "updateFrequency": 0,
+    "updateFrequency": 3,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "unknown",
@@ -419,8 +498,27 @@
     "fieldSources": {
       "widget": "https://github.com/RobinJ1995/DistroHopper/blob/24c85538608c2b5edf52ae48624911bc39f4d75a/app/src/main/java/be/robinj/distrohopper/widgets/WidgetHost.kt#L237",
       "fdroid": "https://f-droid.org/en/docs/All_our_APIs/",
-      "ads": "https://github.com/RobinJ1995/DistroHopper/blob/24c85538608c2b5edf52ae48624911bc39f4d75a/PRIVACY.md"
-    }
+      "ads": "https://github.com/RobinJ1995/DistroHopper/blob/24c85538608c2b5edf52ae48624911bc39f4d75a/PRIVACY.md",
+      "updateFrequency": "https://github.com/RobinJ1995/DistroHopper/releases"
+    },
+    "releaseChannel": "GitHub APK releases",
+    "releaseDates": [
+      "2026-10-14",
+      "2026-09-17",
+      "2026-09-07",
+      "2026-09-01",
+      "2026-08-09",
+      "2025-10-18",
+      "2025-10-14",
+      "2020-06-19",
+      "2020-06-12",
+      "2020-06-05",
+      "2019-06-02",
+      "2019-06-01",
+      "2019-03-31",
+      "2015-10-12"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "Dragon Launcher",
@@ -428,7 +526,7 @@
     "archived": false,
     "price": "free",
     "ads": "unknown",
-    "updateFrequency": 0,
+    "updateFrequency": 4,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "unknown",
@@ -454,8 +552,16 @@
     "fieldSources": {
       "widget": "https://github.com/Elnix90/Dragon-Launcher/blob/633755c059c5921c4ecc051638ce995dafeeabf7/app/src/main/kotlin/org/elnix/dragonlauncher/activities/MainActivity.kt#L81",
       "materialYou": "https://github.com/Elnix90/Dragon-Launcher/blob/633755c059c5921c4ecc051638ce995dafeeabf7/ui/theme/src/main/kotlin/org/elnix/dragonlauncher/theme/SystemColorScheme.kt#L24",
-      "landscape": "https://github.com/Elnix90/Dragon-Launcher/blob/633755c059c5921c4ecc051638ce995dafeeabf7/app/src/main/kotlin/org/elnix/dragonlauncher/activities/MainActivity.kt#L357"
-    }
+      "landscape": "https://github.com/Elnix90/Dragon-Launcher/blob/633755c059c5921c4ecc051638ce995dafeeabf7/app/src/main/kotlin/org/elnix/dragonlauncher/activities/MainActivity.kt#L357",
+      "updateFrequency": "https://f-droid.org/en/packages/org.elnix.dragonlauncher/"
+    },
+    "releaseChannel": "F-Droid",
+    "releaseDates": [
+      "2026-12-13",
+      "2026-12-10",
+      "2026-12-02"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "Elder Launcher",
@@ -463,7 +569,7 @@
     "archived": false,
     "price": "free",
     "ads": "unknown",
-    "updateFrequency": 0,
+    "updateFrequency": 1,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "vertical",
@@ -490,8 +596,61 @@
     "reviewedAt": "2026-12-17",
     "fieldSources": {
       "appDrawerStyle": "https://github.com/itsarjunsinh/elder_launcher/blob/b7fad939cf488e06f846279fbdfa0be209626393/lib/ui/pages/app_drawer/app_drawer.dart#L52",
-      "fdroid": "https://f-droid.org/en/docs/All_our_APIs/"
-    }
+      "fdroid": "https://f-droid.org/en/docs/All_our_APIs/",
+      "updateFrequency": "https://github.com/itsarjunsinh/elder_launcher/releases"
+    },
+    "releaseChannel": "GitHub APK releases",
+    "releaseDates": [
+      "2022-02-08",
+      "2021-09-26",
+      "2021-04-21",
+      "2021-04-17",
+      "2021-04-08",
+      "2020-12-21",
+      "2020-12-05",
+      "2020-07-28",
+      "2020-07-27",
+      "2020-04-22"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
+  },
+  {
+    "name": "Elementary Launcher",
+    "icon": "com.delet_dis.elementarylauncher.webp",
+    "archived": false,
+    "price": "free",
+    "ads": "unknown",
+    "updateFrequency": 0,
+    "updateStatus": null,
+    "customisability": "unknown",
+    "appDrawerStyle": "unknown",
+    "klwp": "unknown",
+    "widget": "yes",
+    "materialYou": "unknown",
+    "landscape": "unknown",
+    "foldable": "unknown",
+    "code": "open",
+    "fdroid": "no",
+    "quickswitch": "not_tested",
+    "androidVersion": "6.0+",
+    "privacyUrl": "",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.delet_dis.elementarylauncher",
+    "packageId": "com.delet_dis.elementarylauncher",
+    "publisher": "delet-dis",
+    "category": "Accessibility",
+    "store": "Google Play",
+    "linksCheckedAt": "2026-12-16",
+    "dataSafetyUrl": "https://play.google.com/store/apps/datasafety?id=com.delet_dis.elementarylauncher",
+    "playDisclosure": "No data collection or sharing declared.",
+    "privacyPolicyUrl": "https://elementary-launcher.efimov.dev/",
+    "reviewedAt": "2026-12-17",
+    "fieldSources": {
+      "androidVersion": "https://play.google.com/store/apps/details?id=com.delet_dis.elementarylauncher",
+      "fdroid": "https://f-droid.org/en/docs/All_our_APIs/",
+      "code": "https://github.com/delet-dis/ElementaryLauncher/blob/4b6a0fc3fed0906734e71d24700b06aba298a103/LICENSE"
+    },
+    "sourceUrl": "https://github.com/delet-dis/ElementaryLauncher",
+    "sourceReviewedAt": "2026-12-19"
   },
   {
     "name": "Entropy's Defiance",
@@ -499,7 +658,7 @@
     "archived": false,
     "price": "free",
     "ads": "none",
-    "updateFrequency": 0,
+    "updateFrequency": 3,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "vertical",
@@ -525,8 +684,16 @@
     "fieldSources": {
       "landscape": "https://gitlab.com/hwanderer/entropysdefiance/-/blob/b096af1e83e1b4171a23caee59d03f5c709d5757/app/src/main/AndroidManifest.xml",
       "appDrawerStyle": "https://gitlab.com/hwanderer/entropysdefiance/-/blob/b096af1e83e1b4171a23caee59d03f5c709d5757/app/src/main/java/com/hwanderer/entropysdefiance/ui/components/AppDrawer.kt",
-      "ads": "https://f-droid.org/en/packages/com.hwanderer.entropysdefiance/"
-    }
+      "ads": "https://f-droid.org/en/packages/com.hwanderer.entropysdefiance/",
+      "updateFrequency": "https://f-droid.org/en/packages/com.hwanderer.entropysdefiance/"
+    },
+    "releaseChannel": "F-Droid",
+    "releaseDates": [
+      "2026-12-07",
+      "2026-11-25",
+      "2026-09-03"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "Escape Launcher",
@@ -534,7 +701,7 @@
     "archived": false,
     "price": "free",
     "ads": "unknown",
-    "updateFrequency": 0,
+    "updateFrequency": 1,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "vertical",
@@ -559,8 +726,26 @@
     "reviewedAt": "2026-12-17",
     "fieldSources": {
       "materialYou": "https://github.com/GeorgeClensy/Escape-Launcher/blob/09552ec615f050cbd605244d243c221c2f575d08/app/src/main/java/com/geecee/escapelauncher/ui/theme/Theme.kt#L622",
-      "appDrawerStyle": "https://github.com/GeorgeClensy/Escape-Launcher/blob/09552ec615f050cbd605244d243c221c2f575d08/app/src/main/java/com/geecee/escapelauncher/ui/views/AppsList.kt#L164"
-    }
+      "appDrawerStyle": "https://github.com/GeorgeClensy/Escape-Launcher/blob/09552ec615f050cbd605244d243c221c2f575d08/app/src/main/java/com/geecee/escapelauncher/ui/views/AppsList.kt#L164",
+      "updateFrequency": "https://github.com/GeorgeClensy/Escape-Launcher/releases"
+    },
+    "releaseChannel": "GitHub APK releases",
+    "releaseDates": [
+      "2026-01-02",
+      "2026-01-01",
+      "2025-11-14",
+      "2025-04-15",
+      "2025-02-23",
+      "2025-02-19",
+      "2025-01-05",
+      "2024-09-14",
+      "2024-09-07",
+      "2024-09-02",
+      "2024-08-31",
+      "2024-08-29",
+      "2024-08-28"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "Expressive Launcher",
@@ -605,7 +790,7 @@
     "archived": false,
     "price": "free",
     "ads": "unknown",
-    "updateFrequency": 0,
+    "updateFrequency": 1,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "unknown",
@@ -629,8 +814,16 @@
     "privacyPolicyUrl": "https://github.com/peterfajdiga/FastDraw/blob/77ee6a838b0e615c55986fb68a60b6c5f6b68e62/PRIVACY",
     "reviewedAt": "2026-12-17",
     "fieldSources": {
-      "landscape": "https://github.com/peterfajdiga/FastDraw/blob/77ee6a838b0e615c55986fb68a60b6c5f6b68e62/app/src/main/java/peterfajdiga/fastdraw/activities/MainActivity.java#L136"
-    }
+      "landscape": "https://github.com/peterfajdiga/FastDraw/blob/77ee6a838b0e615c55986fb68a60b6c5f6b68e62/app/src/main/java/peterfajdiga/fastdraw/activities/MainActivity.java#L136",
+      "updateFrequency": "https://f-droid.org/en/packages/peterfajdiga.fastdraw/"
+    },
+    "releaseChannel": "F-Droid",
+    "releaseDates": [
+      "2025-08-10",
+      "2024-07-23",
+      "2024-02-24"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "Focus Launcher (mslalith)",
@@ -638,7 +831,7 @@
     "archived": false,
     "price": "free",
     "ads": "unknown",
-    "updateFrequency": 0,
+    "updateFrequency": 1,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "vertical",
@@ -665,8 +858,16 @@
     "fieldSources": {
       "landscape": "https://github.com/mslalith/focus_launcher/blob/c8a286f4802099a838a62d552783943f1ed31886/app/src/main/AndroidManifest.xml#L41",
       "appDrawerStyle": "https://github.com/mslalith/focus_launcher/blob/c8a286f4802099a838a62d552783943f1ed31886/feature/appdrawerpage/src/main/kotlin/dev/mslalith/focuslauncher/feature/appdrawerpage/apps/list/AppsList.kt#L51",
-      "fdroid": "https://f-droid.org/en/docs/All_our_APIs/"
-    }
+      "fdroid": "https://f-droid.org/en/docs/All_our_APIs/",
+      "updateFrequency": "https://apt.izzysoft.de/fdroid/index/apk/dev.mslalith.focuslauncher"
+    },
+    "releaseChannel": "IzzyOnDroid",
+    "releaseDates": [
+      "2024-03-02",
+      "2024-02-25",
+      "2024-02-11"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "Focus Launcher (patelchaitany)",
@@ -674,7 +875,7 @@
     "archived": false,
     "price": "free",
     "ads": "none",
-    "updateFrequency": 0,
+    "updateFrequency": 4,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "vertical",
@@ -698,8 +899,16 @@
     "reviewedAt": "2026-12-17",
     "fieldSources": {
       "landscape": "https://github.com/MasterPushers/focus-launcher/blob/ebcea9803ab5eebd90b631072dfaea6bb281313b/app/src/main/AndroidManifest.xml#L42",
-      "appDrawerStyle": "https://github.com/MasterPushers/focus-launcher/blob/ebcea9803ab5eebd90b631072dfaea6bb281313b/app/src/main/java/com/focus/launcher/ui/drawer/DrawerScreen.kt#L257"
-    }
+      "appDrawerStyle": "https://github.com/MasterPushers/focus-launcher/blob/ebcea9803ab5eebd90b631072dfaea6bb281313b/app/src/main/java/com/focus/launcher/ui/drawer/DrawerScreen.kt#L257",
+      "updateFrequency": "https://f-droid.org/en/packages/com.focus.launcher/"
+    },
+    "releaseChannel": "F-Droid",
+    "releaseDates": [
+      "2026-11-20",
+      "2026-10-27",
+      "2026-09-25"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "Fokus Launcher",
@@ -707,7 +916,7 @@
     "archived": false,
     "price": "free",
     "ads": "unknown",
-    "updateFrequency": 0,
+    "updateFrequency": 4,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "vertical",
@@ -732,8 +941,16 @@
     "fieldSources": {
       "widget": "https://github.com/luantak/FokusLauncher/blob/d3357b2031e736e14c7b34396022333acfbe6391/app/src/main/java/com/lu4p/fokuslauncher/ui/widgets/WidgetPageViewModel.kt#L116",
       "landscape": "https://github.com/luantak/FokusLauncher/blob/d3357b2031e736e14c7b34396022333acfbe6391/app/src/main/java/com/lu4p/fokuslauncher/MainActivity.kt#L192",
-      "appDrawerStyle": "https://github.com/luantak/FokusLauncher/blob/d3357b2031e736e14c7b34396022333acfbe6391/app/src/main/java/com/lu4p/fokuslauncher/ui/drawer/AppDrawerScreen.kt#L459"
-    }
+      "appDrawerStyle": "https://github.com/luantak/FokusLauncher/blob/d3357b2031e736e14c7b34396022333acfbe6391/app/src/main/java/com/lu4p/fokuslauncher/ui/drawer/AppDrawerScreen.kt#L459",
+      "updateFrequency": "https://f-droid.org/en/packages/io.github.luantak.fokuslauncher/"
+    },
+    "releaseChannel": "F-Droid",
+    "releaseDates": [
+      "2026-11-20",
+      "2026-11-11",
+      "2026-10-22"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "folder launcher",
@@ -741,7 +958,7 @@
     "archived": false,
     "price": "free",
     "ads": "unknown",
-    "updateFrequency": 0,
+    "updateFrequency": 1,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "unknown",
@@ -764,8 +981,16 @@
     "sourceUrl": "https://github.com/Robby-Blue/SimpleFolderLauncher",
     "reviewedAt": "2026-12-17",
     "fieldSources": {
-      "landscape": "https://github.com/Robby-Blue/SimpleFolderLauncher/blob/99db9ec04d76f68d45ae7bdc8b00785db8b1e724/app/src/main/java/me/robbyblue/mylauncher/LauncherApp.java#L80"
-    }
+      "landscape": "https://github.com/Robby-Blue/SimpleFolderLauncher/blob/99db9ec04d76f68d45ae7bdc8b00785db8b1e724/app/src/main/java/me/robbyblue/mylauncher/LauncherApp.java#L80",
+      "updateFrequency": "https://f-droid.org/en/packages/me.robbyblue.mylauncher/"
+    },
+    "releaseChannel": "F-Droid",
+    "releaseDates": [
+      "2026-01-03",
+      "2026-01-01",
+      "2025-11-01"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "Fossify Launcher",
@@ -804,7 +1029,7 @@
     "archived": false,
     "price": "free",
     "ads": "none",
-    "updateFrequency": 0,
+    "updateFrequency": 4,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "vertical",
@@ -829,8 +1054,16 @@
     "fieldSources": {
       "widget": "https://github.com/Galaxy-rio/GraceLauncher/blob/36b4bf19539ef36cd0bb97239d7a9008bb7d50db/app/src/main/java/com/galaxyrio/gracelauncher/WidgetSetupActivity.kt#L140",
       "landscape": "https://github.com/Galaxy-rio/GraceLauncher/blob/36b4bf19539ef36cd0bb97239d7a9008bb7d50db/app/src/main/java/com/galaxyrio/gracelauncher/MainActivity.kt#L49",
-      "appDrawerStyle": "https://github.com/Galaxy-rio/GraceLauncher/blob/36b4bf19539ef36cd0bb97239d7a9008bb7d50db/app/src/main/java/com/galaxyrio/gracelauncher/ui/drawer/AppDrawerScreen.kt#L129"
-    }
+      "appDrawerStyle": "https://github.com/Galaxy-rio/GraceLauncher/blob/36b4bf19539ef36cd0bb97239d7a9008bb7d50db/app/src/main/java/com/galaxyrio/gracelauncher/ui/drawer/AppDrawerScreen.kt#L129",
+      "updateFrequency": "https://f-droid.org/en/packages/com.galaxyrio.gracelauncher/"
+    },
+    "releaseChannel": "F-Droid",
+    "releaseDates": [
+      "2026-12-10",
+      "2026-11-17",
+      "2026-11-11"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "Hex Launcher",
@@ -838,7 +1071,7 @@
     "archived": false,
     "price": "free",
     "ads": "none",
-    "updateFrequency": 0,
+    "updateFrequency": 1,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "vertical",
@@ -862,8 +1095,16 @@
     "reviewedAt": "2026-12-17",
     "fieldSources": {
       "landscape": "https://github.com/MrMannWood/launcher/blob/07a35ef2fe6a78abf6f915b4ffd197f3f34d72bc/app/src/main/java/com/mrmannwood/hexlauncher/settings/SettingsFragment.kt#L71",
-      "appDrawerStyle": "https://github.com/MrMannWood/launcher/blob/07a35ef2fe6a78abf6f915b4ffd197f3f34d72bc/app/src/main/java/com/mrmannwood/hexlauncher/allapps/AllAppsListFragment.kt#L57"
-    }
+      "appDrawerStyle": "https://github.com/MrMannWood/launcher/blob/07a35ef2fe6a78abf6f915b4ffd197f3f34d72bc/app/src/main/java/com/mrmannwood/hexlauncher/allapps/AllAppsListFragment.kt#L57",
+      "updateFrequency": "https://f-droid.org/en/packages/com.mrmannwood.hexlauncher/"
+    },
+    "releaseChannel": "F-Droid",
+    "releaseDates": [
+      "2026-09-22",
+      "2026-09-11",
+      "2023-04-23"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "HomeTiles",
@@ -871,7 +1112,7 @@
     "archived": false,
     "price": "free",
     "ads": "none",
-    "updateFrequency": 0,
+    "updateFrequency": 4,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "vertical",
@@ -897,8 +1138,16 @@
       "widget": "https://github.com/timkicker/hometiles/blob/9c1a3bccbd874b8f099c45eb444a7ff73cd235aa/core/system/src/main/kotlin/dev/kicker/hometiles/widgets/WidgetHostController.kt#L61",
       "landscape": "https://github.com/timkicker/hometiles/blob/9c1a3bccbd874b8f099c45eb444a7ff73cd235aa/core/ui/src/main/kotlin/dev/kicker/hometiles/ui/Orientation.kt#L11",
       "appDrawerStyle": "https://github.com/timkicker/hometiles/blob/9c1a3bccbd874b8f099c45eb444a7ff73cd235aa/app/src/main/java/dev/kicker/hometiles/apps/AppDrawerActivity.kt#L274",
-      "ads": "https://f-droid.org/en/packages/dev.kicker.hometiles/"
-    }
+      "ads": "https://f-droid.org/en/packages/dev.kicker.hometiles/",
+      "updateFrequency": "https://f-droid.org/en/packages/dev.kicker.hometiles/"
+    },
+    "releaseChannel": "F-Droid",
+    "releaseDates": [
+      "2026-12-16",
+      "2026-12-07",
+      "2026-12-02"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "iappyxOS Launcher",
@@ -932,7 +1181,7 @@
     "archived": false,
     "price": "free",
     "ads": "none",
-    "updateFrequency": 0,
+    "updateFrequency": 1,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "vertical",
@@ -964,8 +1213,16 @@
       "landscape": "https://github.com/gezimos/inkOS/blob/e22f06a48755449a7a53ceb499b66fc4a64ff52b/app/src/main/java/com/github/gezimos/inkos/MainActivity.kt#L772",
       "appDrawerStyle": "https://github.com/gezimos/inkOS/blob/e22f06a48755449a7a53ceb499b66fc4a64ff52b/app/src/main/java/com/github/gezimos/inkos/ui/compose/AppsUI.kt#L232",
       "ads": "https://github.com/gezimos/inkOS/blob/e22f06a48755449a7a53ceb499b66fc4a64ff52b/README.md#L166",
-      "fdroid": "https://f-droid.org/en/docs/All_our_APIs/"
-    }
+      "fdroid": "https://f-droid.org/en/docs/All_our_APIs/",
+      "updateFrequency": "https://apt.izzysoft.de/fdroid/index/apk/app.inkos"
+    },
+    "releaseChannel": "IzzyOnDroid",
+    "releaseDates": [
+      "2026-06-09",
+      "2026-06-08",
+      "2025-12-24"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "Ion Launcher",
@@ -973,7 +1230,7 @@
     "archived": false,
     "price": "free",
     "ads": "unknown",
-    "updateFrequency": 0,
+    "updateFrequency": 1,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "vertical",
@@ -1000,8 +1257,16 @@
     "fieldSources": {
       "widget": "https://codeberg.org/zagura/ion-launcher/src/commit/33fda6bfcd651c860acee3bb711bc02edc79257a/app/src/main/kotlin/one/zagura/IonLauncher/ui/view/WidgetHost.kt",
       "appDrawerStyle": "https://codeberg.org/zagura/ion-launcher/src/commit/33fda6bfcd651c860acee3bb711bc02edc79257a/app/src/main/kotlin/one/zagura/IonLauncher/ui/drawer/DrawerArea.kt",
-      "materialYou": "https://codeberg.org/zagura/ion-launcher/src/commit/33fda6bfcd651c860acee3bb711bc02edc79257a/app/src/main/kotlin/one/zagura/IonLauncher/ui/view/settings/ColorPicker.kt"
-    }
+      "materialYou": "https://codeberg.org/zagura/ion-launcher/src/commit/33fda6bfcd651c860acee3bb711bc02edc79257a/app/src/main/kotlin/one/zagura/IonLauncher/ui/view/settings/ColorPicker.kt",
+      "updateFrequency": "https://f-droid.org/en/packages/one.zagura.IonLauncher/"
+    },
+    "releaseChannel": "F-Droid",
+    "releaseDates": [
+      "2025-06-15",
+      "2025-04-25",
+      "2025-01-20"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "KISS Launcher",
@@ -1082,7 +1347,7 @@
     "archived": false,
     "price": "free",
     "ads": "none",
-    "updateFrequency": 0,
+    "updateFrequency": 3,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "vertical",
@@ -1107,8 +1372,16 @@
     "catalogNote": "Press 0 to browse all installed apps in a vertical list with T9 search.",
     "reviewedAt": "2026-12-17",
     "fieldSources": {
-      "appDrawerStyle": "https://git.sr.ht/~timofurrer/nine/tree/ab73f977058caa7dfa5be48027f7efe71fd2296a/item/l9/app/src/main/java/life/furrer/l9/AppPickerActivity.kt"
-    }
+      "appDrawerStyle": "https://git.sr.ht/~timofurrer/nine/tree/ab73f977058caa7dfa5be48027f7efe71fd2296a/item/l9/app/src/main/java/life/furrer/l9/AppPickerActivity.kt",
+      "updateFrequency": "https://f-droid.org/en/packages/life.furrer.l9/"
+    },
+    "releaseChannel": "F-Droid",
+    "releaseDates": [
+      "2026-10-12",
+      "2026-10-06",
+      "2026-10-05"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "Last Launcher",
@@ -1116,7 +1389,7 @@
     "archived": false,
     "price": "free",
     "ads": "none",
-    "updateFrequency": 0,
+    "updateFrequency": 3,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "vertical",
@@ -1144,8 +1417,16 @@
     "privacyPolicyUrl": "https://codeberg.org/BW20/last-launcher/src/commit/bd4f8c945b7882297ada69b346abc5d17c291c0f/PRIVACY_POLICY.md",
     "reviewedAt": "2026-12-17",
     "fieldSources": {
-      "appDrawerStyle": "https://codeberg.org/BW20/last-launcher/src/commit/bd4f8c945b7882297ada69b346abc5d17c291c0f/lib/features/app_drawer/widgets/app_drawer_sheet.dart"
-    }
+      "appDrawerStyle": "https://codeberg.org/BW20/last-launcher/src/commit/bd4f8c945b7882297ada69b346abc5d17c291c0f/lib/features/app_drawer/widgets/app_drawer_sheet.dart",
+      "updateFrequency": "https://f-droid.org/en/packages/nl.bw20.last_launcher/"
+    },
+    "releaseChannel": "F-Droid",
+    "releaseDates": [
+      "2026-11-09",
+      "2026-10-29",
+      "2026-10-15"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "Launch - Minimalist Launcher",
@@ -1153,7 +1434,7 @@
     "archived": false,
     "price": "free",
     "ads": "none",
-    "updateFrequency": 0,
+    "updateFrequency": 1,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "vertical",
@@ -1180,8 +1461,16 @@
       "widget": "https://github.com/guruswarupa/launch/blob/bb46d060240aba16cff066abbbf7d0d85efdae2a/app/src/main/java/com/guruswarupa/launch/WidgetManager.kt#L112",
       "materialYou": "https://github.com/guruswarupa/launch/blob/bb46d060240aba16cff066abbbf7d0d85efdae2a/app/src/main/java/com/guruswarupa/launch/ui/theme/Theme.kt#L46",
       "appDrawerStyle": "https://github.com/guruswarupa/launch/blob/bb46d060240aba16cff066abbbf7d0d85efdae2a/app/src/main/java/com/guruswarupa/launch/AppListLoader.kt#L154",
-      "ads": "https://github.com/guruswarupa/launch/blob/bb46d060240aba16cff066abbbf7d0d85efdae2a/fastlane/metadata/android/en-US/full_description.txt"
-    }
+      "ads": "https://github.com/guruswarupa/launch/blob/bb46d060240aba16cff066abbbf7d0d85efdae2a/fastlane/metadata/android/en-US/full_description.txt",
+      "updateFrequency": "https://f-droid.org/en/packages/com.guruswarupa.launchh/"
+    },
+    "releaseChannel": "F-Droid",
+    "releaseDates": [
+      "2026-02-19",
+      "2026-02-16",
+      "2026-02-11"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "Launch-R",
@@ -1189,7 +1478,7 @@
     "archived": false,
     "price": "free",
     "ads": "none",
-    "updateFrequency": 0,
+    "updateFrequency": 4,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "horizontal",
@@ -1216,8 +1505,16 @@
       "materialYou": "https://github.com/resurrectdev1/launch-r/blob/d60a7a0517825427cea5394373c965d506b9a78b/README.md#L35",
       "landscape": "https://github.com/resurrectdev1/launch-r/blob/d60a7a0517825427cea5394373c965d506b9a78b/android/app/src/main/AndroidManifest.xml#L19",
       "ads": "https://github.com/resurrectdev1/launch-r/blob/d60a7a0517825427cea5394373c965d506b9a78b/README.md#L79",
-      "appDrawerStyle": "https://github.com/resurrectdev1/launch-r/blob/d60a7a0517825427cea5394373c965d506b9a78b/lib/widgets/drawer_view.dart#L433"
-    }
+      "appDrawerStyle": "https://github.com/resurrectdev1/launch-r/blob/d60a7a0517825427cea5394373c965d506b9a78b/lib/widgets/drawer_view.dart#L433",
+      "updateFrequency": "https://f-droid.org/en/packages/com.resurrect.launch_r/"
+    },
+    "releaseChannel": "F-Droid",
+    "releaseDates": [
+      "2026-12-07",
+      "2026-11-23",
+      "2026-11-06"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "Launcher314",
@@ -1285,7 +1582,7 @@
     "archived": false,
     "price": "free",
     "ads": "unknown",
-    "updateFrequency": 0,
+    "updateFrequency": 1,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "unknown",
@@ -1306,7 +1603,17 @@
     "store": "F-Droid",
     "linksCheckedAt": "2026-12-16",
     "sourceUrl": "https://github.com/quaap/LaunchTime",
-    "reviewedAt": "2026-12-17"
+    "reviewedAt": "2026-12-17",
+    "fieldSources": {
+      "updateFrequency": "https://f-droid.org/en/packages/com.quaap.launchtime/"
+    },
+    "releaseChannel": "F-Droid",
+    "releaseDates": [
+      "2025-03-12",
+      "2019-08-31",
+      "2018-09-14"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "Lawnchair 15 (Beta)",
@@ -1371,7 +1678,7 @@
     "archived": false,
     "price": "free",
     "ads": "unknown",
-    "updateFrequency": 0,
+    "updateFrequency": 1,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "unknown",
@@ -1392,7 +1699,17 @@
     "store": "F-Droid",
     "linksCheckedAt": "2026-12-16",
     "sourceUrl": "https://gitlab.com/LukeSoftware/lukelauncher",
-    "reviewedAt": "2026-12-17"
+    "reviewedAt": "2026-12-17",
+    "fieldSources": {
+      "updateFrequency": "https://f-droid.org/en/packages/luke.launcher/"
+    },
+    "releaseChannel": "F-Droid",
+    "releaseDates": [
+      "2022-02-20",
+      "2021-12-28",
+      "2021-08-14"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "Lunar Launcher",
@@ -1430,7 +1747,7 @@
     "archived": false,
     "price": "free",
     "ads": "unknown",
-    "updateFrequency": 0,
+    "updateFrequency": 3,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "vertical",
@@ -1453,8 +1770,16 @@
     "sourceUrl": "https://github.com/rama-io/mako",
     "reviewedAt": "2026-12-17",
     "fieldSources": {
-      "appDrawerStyle": "https://github.com/rama-io/mako/blob/4a214b88312cd95131a4914c87f3b1afc9be0e92/app/src/main/java/com/rama/mako/managers/AppListManager.kt#L855"
-    }
+      "appDrawerStyle": "https://github.com/rama-io/mako/blob/4a214b88312cd95131a4914c87f3b1afc9be0e92/app/src/main/java/com/rama/mako/managers/AppListManager.kt#L855",
+      "updateFrequency": "https://f-droid.org/en/packages/com.rama.mako/"
+    },
+    "releaseChannel": "F-Droid",
+    "releaseDates": [
+      "2026-10-22",
+      "2026-10-15",
+      "2026-09-12"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "Milki Launcher",
@@ -1462,7 +1787,7 @@
     "archived": false,
     "price": "free",
     "ads": "none",
-    "updateFrequency": 0,
+    "updateFrequency": 3,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "vertical",
@@ -1489,8 +1814,16 @@
       "materialYou": "https://github.com/milkiLabs/launcher/blob/ae854c5b6966187097bfcda399e96813ac76a8a7/app/src/main/java/com/milki/launcher/ui/theme/Theme.kt#L60",
       "landscape": "https://github.com/milkiLabs/launcher/blob/ae854c5b6966187097bfcda399e96813ac76a8a7/app/src/main/AndroidManifest.xml#L69",
       "appDrawerStyle": "https://github.com/milkiLabs/launcher/blob/ae854c5b6966187097bfcda399e96813ac76a8a7/app/src/main/java/com/milki/launcher/ui/components/launcher/AppDrawerOverlay.kt#L304",
-      "ads": "https://github.com/milkiLabs/launcher/blob/ae854c5b6966187097bfcda399e96813ac76a8a7/README.md#L21"
-    }
+      "ads": "https://github.com/milkiLabs/launcher/blob/ae854c5b6966187097bfcda399e96813ac76a8a7/README.md#L21",
+      "updateFrequency": "https://f-droid.org/en/packages/com.milki.launcher/"
+    },
+    "releaseChannel": "F-Droid",
+    "releaseDates": [
+      "2026-11-28",
+      "2026-11-17",
+      "2026-08-27"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "Minimal Launcher",
@@ -1521,7 +1854,7 @@
     "archived": false,
     "price": "free",
     "ads": "none",
-    "updateFrequency": 0,
+    "updateFrequency": 4,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "vertical",
@@ -1544,8 +1877,16 @@
     "sourceUrl": "https://github.com/DHIRAJ-J-S/MinimalSF_Launcher",
     "reviewedAt": "2026-12-17",
     "fieldSources": {
-      "appDrawerStyle": "https://github.com/DHIRAJ-J-S/MinimalSF_Launcher/blob/44327a6a8e16d8a3469e53b90f9506bd47722ead/app/src/main/java/com/minimal/launcher/LauncherActivity.kt#L251"
-    }
+      "appDrawerStyle": "https://github.com/DHIRAJ-J-S/MinimalSF_Launcher/blob/44327a6a8e16d8a3469e53b90f9506bd47722ead/app/src/main/java/com/minimal/launcher/LauncherActivity.kt#L251",
+      "updateFrequency": "https://f-droid.org/en/packages/io.github.dhiraj_j_s.minimalsf/"
+    },
+    "releaseChannel": "F-Droid",
+    "releaseDates": [
+      "2026-11-25",
+      "2026-11-20",
+      "2026-11-11"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "Minimo Launcher",
@@ -1553,7 +1894,7 @@
     "archived": false,
     "price": "free",
     "ads": "none",
-    "updateFrequency": 0,
+    "updateFrequency": 4,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "vertical",
@@ -1583,8 +1924,16 @@
       "landscape": "https://github.com/VaibhavLakhera/minimo-launcher/blob/78055089af5df7a48e30a7621fe9f83ac7906ba9/app/src/main/java/com/minimo/launcher/utils/Constants.kt#L74",
       "appDrawerStyle": "https://github.com/VaibhavLakhera/minimo-launcher/blob/78055089af5df7a48e30a7621fe9f83ac7906ba9/app/src/main/java/com/minimo/launcher/ui/home/AppDrawerScreen.kt#L278",
       "ads": "https://github.com/VaibhavLakhera/minimo-launcher/blob/78055089af5df7a48e30a7621fe9f83ac7906ba9/README.md#L41",
-      "fdroid": "https://f-droid.org/en/docs/All_our_APIs/"
-    }
+      "fdroid": "https://f-droid.org/en/docs/All_our_APIs/",
+      "updateFrequency": "https://apt.izzysoft.de/fdroid/index/apk/com.minimo.launcher"
+    },
+    "releaseChannel": "IzzyOnDroid",
+    "releaseDates": [
+      "2026-12-09",
+      "2026-11-18",
+      "2026-10-15"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "MinkLauncher OpenSource",
@@ -1592,7 +1941,7 @@
     "archived": false,
     "price": "free",
     "ads": "unknown",
-    "updateFrequency": 0,
+    "updateFrequency": 4,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "unknown",
@@ -1621,8 +1970,16 @@
     "fieldSources": {
       "landscape": "https://github.com/katoaapps/openminilaunch/blob/27cf990cfe02f2848a96b57fe40a668445eb5584/app/src/main/java/com/katoaapps/openminilaunch/ui/components/LargeDisplayOrientation.kt#L25",
       "foldable": "https://github.com/katoaapps/openminilaunch/blob/27cf990cfe02f2848a96b57fe40a668445eb5584/README.md#L50",
-      "materialYou": "https://minklauncher.com/faq"
-    }
+      "materialYou": "https://minklauncher.com/faq",
+      "updateFrequency": "https://f-droid.org/en/packages/com.katoaapps.openminilaunch/"
+    },
+    "releaseChannel": "F-Droid",
+    "releaseDates": [
+      "2026-11-30",
+      "2026-11-17",
+      "2026-11-13"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "MinLauncher",
@@ -1630,7 +1987,7 @@
     "archived": false,
     "price": "free",
     "ads": "none",
-    "updateFrequency": 0,
+    "updateFrequency": 4,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "vertical",
@@ -1657,8 +2014,20 @@
     "fieldSources": {
       "widget": "https://github.com/ouj4k2q5/Minlauncher/blob/ba193734a2e96f754dfeed4426e0aac30ef21a43/app/src/main/java/app/minlauncher/helper/PinItemActivity.kt#L31",
       "landscape": "https://github.com/ouj4k2q5/Minlauncher/blob/ba193734a2e96f754dfeed4426e0aac30ef21a43/app/src/main/java/app/minlauncher/MainActivity.kt#L204",
-      "appDrawerStyle": "https://github.com/ouj4k2q5/Minlauncher/blob/ba193734a2e96f754dfeed4426e0aac30ef21a43/app/src/main/java/app/minlauncher/ui/drawer/DrawerScreen.kt#L272"
-    }
+      "appDrawerStyle": "https://github.com/ouj4k2q5/Minlauncher/blob/ba193734a2e96f754dfeed4426e0aac30ef21a43/app/src/main/java/app/minlauncher/ui/drawer/DrawerScreen.kt#L272",
+      "updateFrequency": "https://github.com/ouj4k2q5/Minlauncher/releases"
+    },
+    "releaseChannel": "GitHub APK releases",
+    "releaseDates": [
+      "2026-12-12",
+      "2026-12-05",
+      "2026-11-28",
+      "2026-09-22",
+      "2026-09-21",
+      "2026-09-15",
+      "2026-09-09"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "Multi Launcher ‧ Home Screen",
@@ -1666,7 +2035,7 @@
     "archived": false,
     "price": "free",
     "ads": "unknown",
-    "updateFrequency": 0,
+    "updateFrequency": 3,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "vertical",
@@ -1690,8 +2059,16 @@
     "reviewedAt": "2026-12-17",
     "fieldSources": {
       "landscape": "https://github.com/CodeWorksCreativeHub/mLauncher/blob/e8dfd00ae4d2e833c2c4f480461f01919eb3bf98/app/src/main/java/com/github/codeworkscreativehub/mlauncher/MainActivity.kt#L153",
-      "appDrawerStyle": "https://github.com/CodeWorksCreativeHub/mLauncher/blob/e8dfd00ae4d2e833c2c4f480461f01919eb3bf98/app/src/main/java/com/github/codeworkscreativehub/mlauncher/ui/AppDrawerFragment.kt#L278"
-    }
+      "appDrawerStyle": "https://github.com/CodeWorksCreativeHub/mLauncher/blob/e8dfd00ae4d2e833c2c4f480461f01919eb3bf98/app/src/main/java/com/github/codeworkscreativehub/mlauncher/ui/AppDrawerFragment.kt#L278",
+      "updateFrequency": "https://f-droid.org/en/packages/app.mlauncher/"
+    },
+    "releaseChannel": "F-Droid",
+    "releaseDates": [
+      "2026-11-17",
+      "2026-10-04",
+      "2026-09-05"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "Murine Launcher",
@@ -1699,7 +2076,7 @@
     "archived": false,
     "price": "free",
     "ads": "none",
-    "updateFrequency": 0,
+    "updateFrequency": 3,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "unknown",
@@ -1725,8 +2102,16 @@
     "fieldSources": {
       "widget": "https://github.com/alesimula/Murine-launcher/blob/8a6087ce4fa58f209109d8588763f17823487412/src/com/android/launcher3/LauncherProvider.java#L118",
       "landscape": "https://github.com/alesimula/Murine-launcher/blob/8a6087ce4fa58f209109d8588763f17823487412/src/com/android/launcher3/states/RotationHelper.java#L111",
-      "ads": "https://github.com/alesimula/Murine-launcher/blob/8a6087ce4fa58f209109d8588763f17823487412/docs/index.md#L102"
-    }
+      "ads": "https://github.com/alesimula/Murine-launcher/blob/8a6087ce4fa58f209109d8588763f17823487412/docs/index.md#L102",
+      "updateFrequency": "https://f-droid.org/en/packages/app.murinelauncher/"
+    },
+    "releaseChannel": "F-Droid",
+    "releaseDates": [
+      "2026-11-06",
+      "2026-09-29",
+      "2026-09-25"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "NeatLauncher",
@@ -1734,7 +2119,7 @@
     "archived": false,
     "price": "free",
     "ads": "unknown",
-    "updateFrequency": 0,
+    "updateFrequency": 1,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "unknown",
@@ -1758,8 +2143,16 @@
     "privacyPolicyUrl": "https://github.com/moehriegitt/NeatLauncher/blob/403f52a82321ef2799025cacc2243e788be36625/PRIVACY.md",
     "reviewedAt": "2026-12-17",
     "fieldSources": {
-      "landscape": "https://github.com/moehriegitt/NeatLauncher/blob/403f52a82321ef2799025cacc2243e788be36625/app/src/main/AndroidManifest.xml#L31"
-    }
+      "landscape": "https://github.com/moehriegitt/NeatLauncher/blob/403f52a82321ef2799025cacc2243e788be36625/app/src/main/AndroidManifest.xml#L31",
+      "updateFrequency": "https://f-droid.org/en/packages/de.theiling.neatlauncher/"
+    },
+    "releaseChannel": "F-Droid",
+    "releaseDates": [
+      "2025-07-11",
+      "2025-07-01",
+      "2024-10-27"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "Neo Launcher",
@@ -1823,7 +2216,7 @@
     "archived": false,
     "price": "free",
     "ads": "unknown",
-    "updateFrequency": 0,
+    "updateFrequency": 1,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "unknown",
@@ -1846,8 +2239,19 @@
     "sourceUrl": "https://github.com/oxters168/OxShell",
     "reviewedAt": "2026-12-17",
     "fieldSources": {
-      "fdroid": "https://f-droid.org/en/docs/All_our_APIs/"
-    }
+      "fdroid": "https://f-droid.org/en/docs/All_our_APIs/",
+      "updateFrequency": "https://github.com/oxters168/OxShell/releases"
+    },
+    "releaseChannel": "GitHub APK releases",
+    "releaseDates": [
+      "2024-01-10",
+      "2023-08-27",
+      "2023-08-12",
+      "2023-04-05",
+      "2023-03-26",
+      "2023-03-19"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "Pie Launcher",
@@ -1886,7 +2290,7 @@
     "archived": false,
     "price": "free",
     "ads": "unknown",
-    "updateFrequency": 0,
+    "updateFrequency": 3,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "other",
@@ -1912,8 +2316,16 @@
     "fieldSources": {
       "widget": "https://github.com/MatthieuGrr/quedalle-launcher/blob/737158085be5a1d2da30ab7d84b3dd84d6e79bf2/README.md#L10",
       "materialYou": "https://github.com/MatthieuGrr/quedalle-launcher/blob/737158085be5a1d2da30ab7d84b3dd84d6e79bf2/app/src/main/java/dev/mlg/quedalle/ui/theme/Theme.kt#L226",
-      "appDrawerStyle": "https://github.com/MatthieuGrr/quedalle-launcher/blob/737158085be5a1d2da30ab7d84b3dd84d6e79bf2/README.md#L10"
-    }
+      "appDrawerStyle": "https://github.com/MatthieuGrr/quedalle-launcher/blob/737158085be5a1d2da30ab7d84b3dd84d6e79bf2/README.md#L10",
+      "updateFrequency": "https://f-droid.org/en/packages/dev.mlg.quedalle/"
+    },
+    "releaseChannel": "F-Droid",
+    "releaseDates": [
+      "2026-11-28",
+      "2026-11-23",
+      "2026-08-03"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "Reader's Launcher",
@@ -1921,7 +2333,7 @@
     "archived": false,
     "price": "free",
     "ads": "none",
-    "updateFrequency": 0,
+    "updateFrequency": 3,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "vertical",
@@ -1951,8 +2363,27 @@
       "appDrawerStyle": "https://github.com/funkypitt/readers-launcher/blob/87ccaafe5cbfeea629809854ff3348d7a7f4fd8c/app/src/main/java/com/freedomfighter/readerslauncher/ui/AppsScreen.kt#L122",
       "ads": "https://github.com/funkypitt/readers-launcher/blob/87ccaafe5cbfeea629809854ff3348d7a7f4fd8c/README.md#L8",
       "androidVersion": "https://play.google.com/store/apps/details?id=com.freedomfighter.readerslauncher",
-      "fdroid": "https://f-droid.org/en/docs/All_our_APIs/"
-    }
+      "fdroid": "https://f-droid.org/en/docs/All_our_APIs/",
+      "updateFrequency": "https://github.com/funkypitt/readers-launcher/releases"
+    },
+    "releaseChannel": "GitHub APK releases",
+    "releaseDates": [
+      "2026-11-09",
+      "2026-10-21",
+      "2026-10-20",
+      "2026-10-18",
+      "2026-10-17",
+      "2026-10-11",
+      "2026-10-04",
+      "2026-10-03",
+      "2026-10-02",
+      "2026-10-01",
+      "2026-09-27",
+      "2026-09-25",
+      "2026-09-20",
+      "2026-09-19"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "Scratchpad Launcher",
@@ -1960,7 +2391,7 @@
     "archived": false,
     "price": "free",
     "ads": "none",
-    "updateFrequency": 0,
+    "updateFrequency": 4,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "vertical",
@@ -1986,8 +2417,16 @@
     "fieldSources": {
       "widget": "https://github.com/mstcgalis/scratchpad-launcher/blob/70aae101565b7e1b3d9a1baca143e30edb5652c8/app/src/main/java/app/olauncher/ui/SettingsFragment.kt#L509",
       "landscape": "https://github.com/mstcgalis/scratchpad-launcher/blob/70aae101565b7e1b3d9a1baca143e30edb5652c8/app/src/main/java/app/olauncher/MainActivity.kt#L255",
-      "appDrawerStyle": "https://github.com/mstcgalis/scratchpad-launcher/blob/70aae101565b7e1b3d9a1baca143e30edb5652c8/app/src/main/java/app/olauncher/ui/AppDrawerFragment.kt#L292"
-    }
+      "appDrawerStyle": "https://github.com/mstcgalis/scratchpad-launcher/blob/70aae101565b7e1b3d9a1baca143e30edb5652c8/app/src/main/java/app/olauncher/ui/AppDrawerFragment.kt#L292",
+      "updateFrequency": "https://f-droid.org/en/packages/app.scratchpad.launcher/"
+    },
+    "releaseChannel": "F-Droid",
+    "releaseDates": [
+      "2026-12-13",
+      "2026-11-20",
+      "2026-10-27"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "SearchLauncher",
@@ -1995,7 +2434,7 @@
     "archived": false,
     "price": "free",
     "ads": "unknown",
-    "updateFrequency": 0,
+    "updateFrequency": 4,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "vertical",
@@ -2022,8 +2461,16 @@
     "reviewedAt": "2026-12-17",
     "fieldSources": {
       "landscape": "https://github.com/ontola/searchlauncher/blob/7407c817a822b558a23c39e1f7db603ba14a6fa3/app/src/main/java/com/searchlauncher/app/ui/PortraitLock.kt#L48",
-      "appDrawerStyle": "https://github.com/ontola/searchlauncher/blob/7407c817a822b558a23c39e1f7db603ba14a6fa3/app/src/main/java/com/searchlauncher/app/ui/AppListScreen.kt#L173"
-    }
+      "appDrawerStyle": "https://github.com/ontola/searchlauncher/blob/7407c817a822b558a23c39e1f7db603ba14a6fa3/app/src/main/java/com/searchlauncher/app/ui/AppListScreen.kt#L173",
+      "updateFrequency": "https://f-droid.org/en/packages/com.searchlauncher.app/"
+    },
+    "releaseChannel": "F-Droid",
+    "releaseDates": [
+      "2026-12-10",
+      "2026-11-23",
+      "2026-11-17"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "Senior Launcher",
@@ -2031,7 +2478,7 @@
     "archived": false,
     "price": "free",
     "ads": "unknown",
-    "updateFrequency": 0,
+    "updateFrequency": 1,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "unknown",
@@ -2054,8 +2501,16 @@
     "sourceUrl": "https://github.com/tobihille/SeniorLauncher",
     "reviewedAt": "2026-12-17",
     "fieldSources": {
-      "landscape": "https://github.com/tobihille/SeniorLauncher/blob/a488440f818ce9f185cc6d51d9ad4e4b0b0630b4/app/src/main/AndroidManifest.xml#L22"
-    }
+      "landscape": "https://github.com/tobihille/SeniorLauncher/blob/a488440f818ce9f185cc6d51d9ad4e4b0b0630b4/app/src/main/AndroidManifest.xml#L22",
+      "updateFrequency": "https://f-droid.org/en/packages/de.nodomain.tobihille.seniorlauncher/"
+    },
+    "releaseChannel": "F-Droid",
+    "releaseDates": [
+      "2019-01-08",
+      "2019-01-04",
+      "2018-12-23"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "Shade Launcher",
@@ -2063,7 +2518,7 @@
     "archived": false,
     "price": "free",
     "ads": "none",
-    "updateFrequency": 0,
+    "updateFrequency": 1,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "vertical",
@@ -2090,8 +2545,33 @@
       "ads": "https://github.com/amirzaidi/Shade/blob/762c541dad69de3afbf0ada77cbc04604d12d740/README.md#L3",
       "landscape": "https://github.com/amirzaidi/Shade/blob/762c541dad69de3afbf0ada77cbc04604d12d740/src/com/android/launcher3/states/RotationHelper.java#L89",
       "appDrawerStyle": "https://github.com/amirzaidi/Shade/blob/762c541dad69de3afbf0ada77cbc04604d12d740/src/com/android/launcher3/allapps/AllAppsGridAdapter.java#L94",
-      "fdroid": "https://f-droid.org/en/docs/All_our_APIs/"
-    }
+      "fdroid": "https://f-droid.org/en/docs/All_our_APIs/",
+      "updateFrequency": "https://github.com/amirzaidi/Shade/releases"
+    },
+    "releaseChannel": "GitHub APK releases",
+    "releaseDates": [
+      "2020-09-14",
+      "2020-06-25",
+      "2020-06-12",
+      "2020-06-06",
+      "2020-05-24",
+      "2020-05-22",
+      "2020-05-19",
+      "2020-04-17",
+      "2020-03-11",
+      "2020-03-01",
+      "2020-02-23",
+      "2020-02-19",
+      "2020-02-18",
+      "2019-08-22",
+      "2019-07-09",
+      "2019-07-02",
+      "2019-06-12",
+      "2019-06-06",
+      "2019-05-20",
+      "2019-05-19"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "Slate (braniik)",
@@ -2099,7 +2579,7 @@
     "archived": false,
     "price": "free",
     "ads": "unknown",
-    "updateFrequency": 0,
+    "updateFrequency": 4,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "unknown",
@@ -2122,8 +2602,16 @@
     "sourceUrl": "https://github.com/braniik/slate",
     "reviewedAt": "2026-12-17",
     "fieldSources": {
-      "landscape": "https://github.com/braniik/slate/blob/164a33bb48cb7c7bc7d15c88a7dc9389034c0a5f/app/src/main/AndroidManifest.xml#L39"
-    }
+      "landscape": "https://github.com/braniik/slate/blob/164a33bb48cb7c7bc7d15c88a7dc9389034c0a5f/app/src/main/AndroidManifest.xml#L39",
+      "updateFrequency": "https://f-droid.org/en/packages/com.braniik.slate/"
+    },
+    "releaseChannel": "F-Droid",
+    "releaseDates": [
+      "2026-12-13",
+      "2026-12-10",
+      "2026-11-30"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "Slate (roufsyed)",
@@ -2131,7 +2619,7 @@
     "archived": false,
     "price": "free",
     "ads": "unknown",
-    "updateFrequency": 0,
+    "updateFrequency": 3,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "other",
@@ -2156,8 +2644,16 @@
     "reviewedAt": "2026-12-17",
     "fieldSources": {
       "landscape": "https://github.com/roufsyed/Slate-Minimal-Launcher/blob/fb3131d1f91259ebf108c3bc602f3774f2c97f96/app/src/main/java/com/slate/launcher/MainActivity.kt#L58",
-      "appDrawerStyle": "https://github.com/roufsyed/Slate-Minimal-Launcher/blob/fb3131d1f91259ebf108c3bc602f3774f2c97f96/README.md#L3"
-    }
+      "appDrawerStyle": "https://github.com/roufsyed/Slate-Minimal-Launcher/blob/fb3131d1f91259ebf108c3bc602f3774f2c97f96/README.md#L3",
+      "updateFrequency": "https://f-droid.org/en/packages/com.slate.launcher/"
+    },
+    "releaseChannel": "F-Droid",
+    "releaseDates": [
+      "2026-10-15",
+      "2026-10-04",
+      "2026-08-19"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "Slauncher",
@@ -2165,7 +2661,7 @@
     "archived": false,
     "price": "free",
     "ads": "none",
-    "updateFrequency": 0,
+    "updateFrequency": 2,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "vertical",
@@ -2191,8 +2687,20 @@
     "fieldSources": {
       "landscape": "https://github.com/s4nj1th/Slauncher/blob/50147f1a6bdcd8b8d7c6bf54b8f4a67db4b25c44/app/src/main/java/app/slauncher/MainActivity.kt#L291",
       "appDrawerStyle": "https://github.com/s4nj1th/Slauncher/blob/50147f1a6bdcd8b8d7c6bf54b8f4a67db4b25c44/app/src/main/java/app/slauncher/ui/AppDrawerFragment.kt#L171",
-      "ads": "https://github.com/s4nj1th/Slauncher/blob/50147f1a6bdcd8b8d7c6bf54b8f4a67db4b25c44/README.md#L7"
-    }
+      "ads": "https://github.com/s4nj1th/Slauncher/blob/50147f1a6bdcd8b8d7c6bf54b8f4a67db4b25c44/README.md#L7",
+      "updateFrequency": "https://github.com/s4nj1th/Slauncher/releases"
+    },
+    "releaseChannel": "GitHub APK releases",
+    "releaseDates": [
+      "2026-08-17",
+      "2026-01-16",
+      "2026-01-15",
+      "2026-01-14",
+      "2026-01-11",
+      "2026-01-08",
+      "2026-01-06"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "Starlight Launcher",
@@ -2265,7 +2773,7 @@
     "archived": false,
     "price": "free",
     "ads": "none",
-    "updateFrequency": 0,
+    "updateFrequency": 4,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "vertical",
@@ -2289,8 +2797,16 @@
     "docsUrl": "https://github.com/AndSni/SysReadout-Launcher/blob/main/docs/MANUAL.md",
     "reviewedAt": "2026-12-17",
     "fieldSources": {
-      "appDrawerStyle": "https://github.com/AndSni/SysReadout-Launcher/blob/4025176e6506d9c1519dc639c54208a915000d4d/app/src/main/java/com/asnidev/sysreadout/ui/Drawer.kt#L202"
-    }
+      "appDrawerStyle": "https://github.com/AndSni/SysReadout-Launcher/blob/4025176e6506d9c1519dc639c54208a915000d4d/app/src/main/java/com/asnidev/sysreadout/ui/Drawer.kt#L202",
+      "updateFrequency": "https://f-droid.org/en/packages/com.sysreadout.app/"
+    },
+    "releaseChannel": "F-Droid",
+    "releaseDates": [
+      "2026-12-04",
+      "2026-12-02",
+      "2026-11-20"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "T4 Launcher",
@@ -2298,7 +2814,7 @@
     "archived": false,
     "price": "free",
     "ads": "unknown",
-    "updateFrequency": 0,
+    "updateFrequency": 1,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "unknown",
@@ -2319,7 +2835,19 @@
     "store": "F-Droid",
     "linksCheckedAt": "2026-12-16",
     "sourceUrl": "https://github.com/rsteube/t4-launcher",
-    "reviewedAt": "2026-12-17"
+    "reviewedAt": "2026-12-17",
+    "fieldSources": {
+      "updateFrequency": "https://github.com/rsteube/t4-launcher/releases"
+    },
+    "releaseChannel": "Developer versioned GitHub releases",
+    "releaseDates": [
+      "2021-07-19",
+      "2021-07-04",
+      "2021-07-03",
+      "2020-05-12",
+      "2019-08-28"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "Text Launcher",
@@ -2327,7 +2855,7 @@
     "archived": false,
     "price": "free",
     "ads": "unknown",
-    "updateFrequency": 0,
+    "updateFrequency": 1,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "unknown",
@@ -2349,7 +2877,17 @@
     "linksCheckedAt": "2026-12-16",
     "sourceUrl": "https://gitlab.com/ademar111190/textlauncher",
     "privacyPolicyUrl": "https://gitlab.com/ademar111190/textlauncher/-/blob/14715fcfdc3be08e41e98a7d8661a2a1e93430c7/privacy_policy.md",
-    "reviewedAt": "2026-12-17"
+    "reviewedAt": "2026-12-17",
+    "fieldSources": {
+      "updateFrequency": "https://f-droid.org/en/packages/ademar.textlauncher/"
+    },
+    "releaseChannel": "F-Droid",
+    "releaseDates": [
+      "2024-07-30",
+      "2023-12-03",
+      "2022-06-27"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "Tiny bit Launcher",
@@ -2385,7 +2923,7 @@
     "archived": false,
     "price": "free",
     "ads": "unknown",
-    "updateFrequency": 0,
+    "updateFrequency": 1,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "vertical",
@@ -2409,8 +2947,16 @@
     "reviewedAt": "2026-12-17",
     "fieldSources": {
       "materialYou": "https://github.com/tinnamchoi/tmtLauncher/blob/ccbb63245e6eb6d6406a26581d75e2f81f27448d/app/src/main/java/com/tinnamchoi/tmtlauncher/ui/theme/Theme.kt#L46",
-      "appDrawerStyle": "https://github.com/tinnamchoi/tmtLauncher/blob/ccbb63245e6eb6d6406a26581d75e2f81f27448d/app/src/main/java/com/tinnamchoi/tmtlauncher/MainActivity.kt#L118"
-    }
+      "appDrawerStyle": "https://github.com/tinnamchoi/tmtLauncher/blob/ccbb63245e6eb6d6406a26581d75e2f81f27448d/app/src/main/java/com/tinnamchoi/tmtlauncher/MainActivity.kt#L118",
+      "updateFrequency": "https://f-droid.org/en/packages/com.tinnamchoi.tmtlauncher/"
+    },
+    "releaseChannel": "F-Droid",
+    "releaseDates": [
+      "2026-01-25",
+      "2026-01-10",
+      "2025-12-29"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "Twofold: Foldable Launcher",
@@ -2456,7 +3002,7 @@
     "archived": false,
     "price": "free",
     "ads": "unknown",
-    "updateFrequency": 0,
+    "updateFrequency": 1,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "unknown",
@@ -2480,8 +3026,24 @@
     "privacyPolicyUrl": "https://github.com/jkuester/unlauncher/blob/86a1d137e1f66cb5a52d4acb7cc769f0b0938412/docs/privacy.txt",
     "reviewedAt": "2026-12-17",
     "fieldSources": {
-      "landscape": "https://github.com/jkuester/unlauncher/blob/86a1d137e1f66cb5a52d4acb7cc769f0b0938412/app/src/main/AndroidManifest.xml#L26"
-    }
+      "landscape": "https://github.com/jkuester/unlauncher/blob/86a1d137e1f66cb5a52d4acb7cc769f0b0938412/app/src/main/AndroidManifest.xml#L26",
+      "updateFrequency": "https://f-droid.org/en/packages/com.jkuester.unlauncher/"
+    },
+    "releaseChannel": "F-Droid main and archive",
+    "releaseDates": [
+      "2024-01-22",
+      "2023-10-15",
+      "2021-11-05",
+      "2021-10-03",
+      "2021-09-29",
+      "2021-05-29",
+      "2021-04-07",
+      "2021-03-26",
+      "2020-10-17",
+      "2020-10-10",
+      "2020-08-10"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "UnlicenseLauncher",
@@ -2489,7 +3051,7 @@
     "archived": false,
     "price": "free",
     "ads": "unknown",
-    "updateFrequency": 0,
+    "updateFrequency": 3,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "unknown",
@@ -2510,7 +3072,17 @@
     "store": "F-Droid",
     "linksCheckedAt": "2026-12-16",
     "sourceUrl": "https://github.com/sirdeepsleep/UnlicenseLauncher",
-    "reviewedAt": "2026-12-17"
+    "reviewedAt": "2026-12-17",
+    "fieldSources": {
+      "updateFrequency": "https://f-droid.org/en/packages/unlicense.launcher/"
+    },
+    "releaseChannel": "F-Droid",
+    "releaseDates": [
+      "2026-10-02",
+      "2026-09-18",
+      "2026-09-12"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "Victoria Launcher",
@@ -2518,7 +3090,7 @@
     "archived": false,
     "price": "free",
     "ads": "none",
-    "updateFrequency": 0,
+    "updateFrequency": 4,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "vertical",
@@ -2543,8 +3115,16 @@
     "fieldSources": {
       "materialYou": "https://github.com/adelmonte/victoria-launcher/blob/cca273597e9a2e08299cd29b2828b999eea7918d/app/src/main/java/dev/victorialauncher/ui/theme/Theme.kt#L107",
       "landscape": "https://github.com/adelmonte/victoria-launcher/blob/cca273597e9a2e08299cd29b2828b999eea7918d/app/src/main/java/dev/victorialauncher/MainActivity.kt#L129",
-      "appDrawerStyle": "https://github.com/adelmonte/victoria-launcher/blob/cca273597e9a2e08299cd29b2828b999eea7918d/app/src/main/java/dev/victorialauncher/ui/applist/AppListScreen.kt#L1251"
-    }
+      "appDrawerStyle": "https://github.com/adelmonte/victoria-launcher/blob/cca273597e9a2e08299cd29b2828b999eea7918d/app/src/main/java/dev/victorialauncher/ui/applist/AppListScreen.kt#L1251",
+      "updateFrequency": "https://f-droid.org/en/packages/dev.victorialauncher/"
+    },
+    "releaseChannel": "F-Droid",
+    "releaseDates": [
+      "2026-12-16",
+      "2026-12-13",
+      "2026-12-10"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "Vulcan",
@@ -2552,7 +3132,7 @@
     "archived": false,
     "price": "free",
     "ads": "none",
-    "updateFrequency": 0,
+    "updateFrequency": 4,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "multi_layout",
@@ -2578,8 +3158,16 @@
     "reviewedAt": "2026-12-17",
     "fieldSources": {
       "landscape": "https://github.com/krishnanunnir/vulcan-launcher/blob/1ce3c720e6430f43fc5e56763fade5e0be4ad212/app/src/main/java/dev/vulcanlauncher/VulcanActivity.kt#L132",
-      "appDrawerStyle": "https://github.com/krishnanunnir/vulcan-launcher/blob/1ce3c720e6430f43fc5e56763fade5e0be4ad212/README.md#L34"
-    }
+      "appDrawerStyle": "https://github.com/krishnanunnir/vulcan-launcher/blob/1ce3c720e6430f43fc5e56763fade5e0be4ad212/README.md#L34",
+      "updateFrequency": "https://f-droid.org/en/packages/dev.vulcanlauncher/"
+    },
+    "releaseChannel": "F-Droid",
+    "releaseDates": [
+      "2026-12-16",
+      "2026-12-13",
+      "2026-12-10"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "W Launcher",
@@ -2587,7 +3175,7 @@
     "archived": false,
     "price": "free",
     "ads": "unknown",
-    "updateFrequency": 0,
+    "updateFrequency": 1,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "vertical",
@@ -2612,8 +3200,16 @@
     "fieldSources": {
       "widget": "https://github.com/achunt2143/W-Launcher/blob/61b5d7b8f91cd13c59f7e4697d87fbb245e7b3de/app/src/main/java/com/achunt/weboslauncher/HomeScreenK.kt#L386",
       "appDrawerStyle": "https://github.com/achunt2143/W-Launcher/blob/61b5d7b8f91cd13c59f7e4697d87fbb245e7b3de/app/src/main/java/com/achunt/weboslauncher/FragmentTab.java#L23",
-      "fdroid": "https://f-droid.org/en/docs/All_our_APIs/"
-    }
+      "fdroid": "https://f-droid.org/en/docs/All_our_APIs/",
+      "updateFrequency": "https://apt.izzysoft.de/fdroid/index/apk/com.achunt.weboslauncher"
+    },
+    "releaseChannel": "IzzyOnDroid",
+    "releaseDates": [
+      "2026-09-22",
+      "2026-07-05",
+      "2025-06-13"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "Yagni Launcher",
@@ -2657,7 +3253,7 @@
     "archived": false,
     "price": "free",
     "ads": "unknown",
-    "updateFrequency": 0,
+    "updateFrequency": 2,
     "updateStatus": null,
     "customisability": "unknown",
     "appDrawerStyle": "unknown",
@@ -2680,7 +3276,17 @@
     "sourceUrl": "https://codeberg.org/thomasboom/YAM-Launcher",
     "privacyPolicyUrl": "https://codeberg.org/thomasboom/YAM-Launcher/src/commit/0087bd4c9f1b43067960118f7f83fd683cdf0358/PRIVACY_POLICY.md",
     "privacyNote": "The policy says enabling weather sends coordinates to Open-Meteo. Manual location searches also send the search text.",
-    "reviewedAt": "2026-12-17"
+    "reviewedAt": "2026-12-17",
+    "fieldSources": {
+      "updateFrequency": "https://f-droid.org/en/packages/eu.ottop.yamlauncher/"
+    },
+    "releaseChannel": "F-Droid",
+    "releaseDates": [
+      "2026-10-25",
+      "2026-03-18",
+      "2026-02-26"
+    ],
+    "frequencyReviewedAt": "2026-12-19"
   },
   {
     "name": "µLauncher",

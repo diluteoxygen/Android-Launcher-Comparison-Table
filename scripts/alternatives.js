@@ -13,7 +13,8 @@ const criteria=[
  }))
 ]
 const deviceRestrictions={
- 'oneui-home':{text:'For Samsung Galaxy devices',source:'https://galaxystore.samsung.com/detail/com.sec.android.app.launcher'}
+ 'oneui-home':{text:'For Samsung Galaxy devices',source:'https://galaxystore.samsung.com/detail/com.sec.android.app.launcher'},
+ 'orbit-dash':{text:'Designed for landscape Android car head units',source:'https://github.com/fahaad1/Accord-Earth-Launcher'}
 }
 const missing=new Set([undefined,null,'','unknown','not_tested'])
 
