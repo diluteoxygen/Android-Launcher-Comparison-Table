@@ -373,11 +373,15 @@
     "code": "closed",
     "fdroid": "no",
     "quickswitch": "not_tested",
-    "androidVersion": "❔",
+    "androidVersion": "7.0+",
     "privacyUrl": "",
     "downloadUrl": "https://play.google.com/store/apps/details?id=com.beforesoft.launcher",
     "docsUrl": "https://beforelabs.com/faqs",
-    "category": "Focus"
+    "category": "Focus",
+    "fieldSources": {
+      "androidVersion": "https://play.google.com/store/apps/details?id=com.beforesoft.launcher"
+    },
+    "reviewedAt": "2026-12-20"
   },
   {
     "name": "BetterLauncher",
@@ -543,14 +547,19 @@
     "landscape": "unknown",
     "foldable": "yes",
     "code": "open",
-    "fdroid": "unknown",
+    "fdroid": "no",
     "quickswitch": "not_tested",
     "androidVersion": "9.0+",
     "privacyUrl": "https://reports.exodus-privacy.eu.org/en/reports/foundation.e.blisslauncher/latest/",
     "downloadUrl": "",
     "sourceUrl": "https://gitlab.e.foundation/e/os/BlissLauncher",
     "downloadNote": "No current official download confirmed.",
-    "linksCheckedAt": "2026-12-16"
+    "linksCheckedAt": "2026-12-16",
+    "fieldSources": {
+      "fdroid": "https://f-droid.org/en/docs/All_our_APIs/"
+    },
+    "catalogNote": "F-Droid package check (foundation.e.blisslauncher).",
+    "reviewedAt": "2026-12-20"
   },
   {
     "name": "Bridge Launcher",
@@ -570,12 +579,17 @@
     "code": "open",
     "fdroid": "no",
     "quickswitch": "no",
-    "androidVersion": "8.0+",
+    "androidVersion": "7.0+",
     "privacyUrl": "",
     "downloadUrl": "https://github.com/bridgelauncher/launcher/releases",
     "downloadNote": "Alpha builds. Check the release notes before installing.",
     "sourceUrl": "https://github.com/bridgelauncher/launcher",
-    "linksCheckedAt": "2026-12-16"
+    "linksCheckedAt": "2026-12-16",
+    "fieldSources": {
+      "androidVersion": "https://github.com/bridgelauncher/launcher/blob/v0.1.0-alpha/app/build.gradle#L14"
+    },
+    "catalogNote": "The 0.1.0 alpha build requires Android 7.0 or later.",
+    "reviewedAt": "2026-12-20"
   },
   {
     "name": "Cacele Fold Launcher",
@@ -2518,12 +2532,17 @@
     "landscape": "yes",
     "foldable": "yes",
     "code": "open",
-    "fdroid": "unknown",
+    "fdroid": "no",
     "quickswitch": "yes",
     "androidVersion": "4.0+",
     "privacyUrl": "https://reports.exodus-privacy.eu.org/en/reports/com.jasonkung.launcher3/latest/",
     "downloadUrl": "",
-    "downloadNote": "No current official download confirmed."
+    "downloadNote": "No current official download confirmed.",
+    "fieldSources": {
+      "fdroid": "https://f-droid.org/en/docs/All_our_APIs/"
+    },
+    "catalogNote": "F-Droid package check (com.jasonkung.launcher3).",
+    "reviewedAt": "2026-12-20"
   },
   {
     "name": "LaunchTime Homescreen",
@@ -2580,7 +2599,7 @@
     "landscape": "yes",
     "foldable": "yes",
     "code": "open",
-    "fdroid": "unknown",
+    "fdroid": "no",
     "quickswitch": "yes",
     "androidVersion": "8.0+",
     "privacyUrl": "",
@@ -2594,7 +2613,12 @@
     "category": "Stock & grid",
     "sources": [
       "https://apt.izzysoft.de/fdroid/index/apk/app.lawnchair"
-    ]
+    ],
+    "fieldSources": {
+      "fdroid": "https://f-droid.org/en/docs/All_our_APIs/"
+    },
+    "catalogNote": "F-Droid package check (app.lawnchair, app.lawnchair.play).",
+    "reviewedAt": "2026-12-20"
   },
   {
     "name": "Lens Launcher",
@@ -2612,14 +2636,20 @@
     "landscape": "unknown",
     "foldable": "unknown",
     "code": "open",
-    "fdroid": "unknown",
+    "fdroid": "no",
     "quickswitch": "not_tested",
-    "androidVersion": "❔",
+    "androidVersion": "8.0+",
     "privacyUrl": "https://reports.exodus-privacy.eu.org/en/reports/nickrout.lenslauncher/latest/",
     "downloadUrl": "https://play.google.com/store/apps/details?id=nickrout.lenslauncher&hl=en&gl=US",
     "sourceUrl": "https://github.com/ricknout/lens-launcher",
     "linksCheckedAt": "2026-12-16",
-    "category": "Visual"
+    "category": "Visual",
+    "fieldSources": {
+      "androidVersion": "https://play.google.com/store/apps/details?id=nickrout.lenslauncher&hl=en&gl=US",
+      "fdroid": "https://f-droid.org/en/docs/All_our_APIs/"
+    },
+    "reviewedAt": "2026-12-20",
+    "catalogNote": "F-Droid package check (nickrout.lenslauncher)."
   },
   {
     "name": "LukeLauncher",
@@ -3302,12 +3332,16 @@
     "code": "closed",
     "fdroid": "no",
     "quickswitch": "not_tested",
-    "androidVersion": "❔",
+    "androidVersion": "6.0+",
     "privacyUrl": "",
     "downloadUrl": "https://play.google.com/store/apps/details?id=com.qqlabs.minimalistlauncher",
     "docsUrl": "https://faq.minimalistphone.com/en/",
     "linksCheckedAt": "2026-12-16",
-    "category": "Focus"
+    "category": "Focus",
+    "fieldSources": {
+      "androidVersion": "https://play.google.com/store/apps/details?id=com.qqlabs.minimalistlauncher"
+    },
+    "reviewedAt": "2026-12-20"
   },
   {
     "name": "MinimalSF",
@@ -3730,7 +3764,7 @@
     "landscape": "yes",
     "foldable": "yes",
     "code": "open",
-    "fdroid": "unknown",
+    "fdroid": "no",
     "quickswitch": "no",
     "androidVersion": "8.0+",
     "privacyUrl": "",
@@ -3740,7 +3774,12 @@
     "category": "Stock & grid",
     "sources": [
       "https://apt.izzysoft.de/fdroid/index/apk/com.saggitt.omega"
-    ]
+    ],
+    "fieldSources": {
+      "fdroid": "https://f-droid.org/en/docs/All_our_APIs/"
+    },
+    "catalogNote": "F-Droid package check (com.saggitt.omega).",
+    "reviewedAt": "2026-12-20"
   },
   {
     "name": "Neo Launcher (Sci-Fi)",
@@ -3760,10 +3799,14 @@
     "code": "closed",
     "fdroid": "no",
     "quickswitch": "not_tested",
-    "androidVersion": "❔",
+    "androidVersion": "8.0+",
     "privacyUrl": "",
     "downloadUrl": "https://play.google.com/store/apps/details?id=appmania.launcher.scifi",
-    "category": "Visual"
+    "category": "Visual",
+    "fieldSources": {
+      "androidVersion": "https://play.google.com/store/apps/details?id=appmania.launcher.scifi"
+    },
+    "reviewedAt": "2026-12-20"
   },
   {
     "name": "Niagara Launcher",
@@ -3924,7 +3967,7 @@
     "klwp": "unknown",
     "widget": "yes",
     "materialYou": "yes",
-    "landscape": "unknown",
+    "landscape": "yes",
     "foldable": "yes",
     "code": "closed",
     "fdroid": "no",
@@ -3932,7 +3975,11 @@
     "androidVersion": "8.0+",
     "privacyUrl": "https://reports.exodus-privacy.eu.org/en/reports/com.otp.octopilauncher/latest/",
     "downloadUrl": "https://play.google.com/store/apps/details?id=com.otp.octopilauncher",
-    "category": "One hand"
+    "category": "One hand",
+    "fieldSources": {
+      "landscape": "https://play.google.com/store/apps/details?id=com.otp.octopilauncher"
+    },
+    "reviewedAt": "2026-12-20"
   },
   {
     "name": "OLauncher",
@@ -4163,7 +4210,7 @@
     "klwp": "no",
     "widget": "no",
     "materialYou": "no",
-    "landscape": "unknown",
+    "landscape": "yes",
     "foldable": "unknown",
     "code": "open",
     "fdroid": "yes",
@@ -4179,7 +4226,11 @@
       "https://play.google.com/store/apps/details?id=de.markusfisch.android.pielauncher"
     ],
     "linksCheckedAt": "2026-12-16",
-    "category": "Gestures"
+    "category": "Gestures",
+    "fieldSources": {
+      "landscape": "https://github.com/markusfisch/PieLauncher/blob/1.29.0/app/src/main/java/de/markusfisch/android/pielauncher/activity/PreferencesActivity.java#L494"
+    },
+    "reviewedAt": "2026-12-20"
   },
   {
     "name": "POCO Launcher 2.0 - Customize",
@@ -5069,16 +5120,22 @@
     "landscape": "unknown",
     "foldable": "unknown",
     "code": "open",
-    "fdroid": "unknown",
+    "fdroid": "no",
     "quickswitch": "not_tested",
-    "androidVersion": "❔",
+    "androidVersion": "6.0+",
     "privacyUrl": "",
     "downloadUrl": "https://play.google.com/store/apps/details?id=kenneth.app.starlightlauncher",
     "sourceUrl": "https://github.com/kennethnym/StarlightLauncher",
     "linksCheckedAt": "2026-12-16",
     "sources": [
       "https://apt.izzysoft.de/fdroid/index/apk/kenneth.app.starlightlauncher"
-    ]
+    ],
+    "fieldSources": {
+      "androidVersion": "https://github.com/kennethnym/StarlightLauncher/blob/1.0.0-beta.7/app/build.gradle#L12",
+      "fdroid": "https://f-droid.org/en/docs/All_our_APIs/"
+    },
+    "catalogNote": "The Android requirement applies to the published GitHub beta 1.0.0-beta.7. The Play build requirement is unconfirmed. F-Droid package check (kenneth.app.starlightlauncher).",
+    "reviewedAt": "2026-12-20"
   },
   {
     "name": "Supernova Launcher",
@@ -5357,12 +5414,12 @@
     "klwp": "partial",
     "widget": "no",
     "materialYou": "no",
-    "landscape": "unknown",
+    "landscape": "yes",
     "foldable": "unknown",
     "code": "open",
     "fdroid": "yes",
     "quickswitch": "not_tested",
-    "androidVersion": "❔",
+    "androidVersion": "4.4+",
     "privacyUrl": "https://reports.exodus-privacy.eu.org/en/reports/rocks.tbog.tblauncher/latest/",
     "downloadUrl": "https://github.com/TBog/TBLauncher/releases",
     "sourceUrl": "https://github.com/TBog/TBLauncher",
@@ -5370,7 +5427,13 @@
     "downloadLabel": "GitHub",
     "downloadLabel2": "F-Droid",
     "linksCheckedAt": "2026-12-16",
-    "category": "Search"
+    "category": "Search",
+    "fieldSources": {
+      "androidVersion": "https://f-droid.org/en/packages/rocks.tbog.tblauncher/",
+      "landscape": "https://github.com/TBog/TBLauncher/blob/v7.5/app/src/main/java/rocks/tbog/tblauncher/Behaviour.java#L1638"
+    },
+    "reviewedAt": "2026-12-20",
+    "catalogNote": "Turn off the portrait lock to allow landscape in version 7.5."
   },
   {
     "name": "tmtLauncher",
@@ -6526,13 +6589,18 @@
     "landscape": "yes",
     "foldable": "yes",
     "code": "open",
-    "fdroid": "unknown",
+    "fdroid": "no",
     "quickswitch": "not_tested",
     "androidVersion": "2.0+",
     "privacyUrl": "",
     "downloadUrl": "https://github.com/HenriDellal/emerald/releases",
     "sourceUrl": "https://github.com/HenriDellal/emerald",
-    "linksCheckedAt": "2026-12-16"
+    "linksCheckedAt": "2026-12-16",
+    "fieldSources": {
+      "fdroid": "https://f-droid.org/en/docs/All_our_APIs/"
+    },
+    "catalogNote": "F-Droid package check (ru.henridellal.emerald).",
+    "reviewedAt": "2026-12-20"
   },
   {
     "name": "Evie Launcher",
@@ -6669,13 +6737,18 @@
     "landscape": "yes",
     "foldable": "yes",
     "code": "open",
-    "fdroid": "unknown",
+    "fdroid": "no",
     "quickswitch": "yes",
     "androidVersion": "5.0+",
     "privacyUrl": "https://reports.exodus-privacy.eu.org/en/reports/com.hdeva.launcher/latest/",
     "downloadUrl": "https://play.google.com/store/apps/details?id=com.hdeva.launcher",
     "sourceUrl": "https://github.com/hundeva/Lean-Launcher",
-    "linksCheckedAt": "2026-12-16"
+    "linksCheckedAt": "2026-12-16",
+    "fieldSources": {
+      "fdroid": "https://f-droid.org/en/docs/All_our_APIs/"
+    },
+    "catalogNote": "F-Droid package check (com.hdeva.launcher).",
+    "reviewedAt": "2026-12-20"
   },
   {
     "name": "Lightning Launcher",
@@ -6716,12 +6789,17 @@
     "landscape": "unknown",
     "foldable": "unknown",
     "code": "open",
-    "fdroid": "unknown",
+    "fdroid": "no",
     "quickswitch": "not_tested",
     "androidVersion": "4.0+",
     "privacyUrl": "https://reports.exodus-privacy.eu.org/en/reports/ohi.andre.consolelauncher/latest/",
     "downloadUrl": "",
-    "downloadNote": "No current official download confirmed."
+    "downloadNote": "No current official download confirmed.",
+    "fieldSources": {
+      "fdroid": "https://f-droid.org/en/docs/All_our_APIs/"
+    },
+    "catalogNote": "F-Droid package check (ohi.andre.consolelauncher).",
+    "reviewedAt": "2026-12-20"
   },
   {
     "name": "Pear Launcher",
@@ -6808,12 +6886,12 @@
     "klwp": "no",
     "widget": "yes",
     "materialYou": "yes",
-    "landscape": "unknown",
+    "landscape": "yes",
     "foldable": "unknown",
     "code": "open",
-    "fdroid": "unknown",
+    "fdroid": "no",
     "quickswitch": "not_tested",
-    "androidVersion": "8.0+",
+    "androidVersion": "10+",
     "privacyUrl": "",
     "downloadUrl": "https://github.com/albu-razvan/Stario/releases",
     "sourceUrl": "https://github.com/albu-razvan/Stario",
@@ -6821,6 +6899,13 @@
     "category": "Stock & grid",
     "sources": [
       "https://apt.izzysoft.de/fdroid/index/apk/com.stario.launcher"
-    ]
+    ],
+    "fieldSources": {
+      "landscape": "https://github.com/albu-razvan/Stario/blob/v2.16/app/src/main/java/com/stario/launcher/activities/launcher/Launcher.java#L136",
+      "androidVersion": "https://github.com/albu-razvan/Stario/blob/v2.16/app/build.gradle#L18",
+      "fdroid": "https://f-droid.org/en/docs/All_our_APIs/"
+    },
+    "reviewedAt": "2026-12-20",
+    "catalogNote": "Stario 2.16 requires Android 10 or later. F-Droid package check (com.stario.launcher)."
   }
 ]

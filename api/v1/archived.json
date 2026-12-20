@@ -195,13 +195,18 @@
     "landscape": "yes",
     "foldable": "yes",
     "code": "open",
-    "fdroid": "unknown",
+    "fdroid": "no",
     "quickswitch": "not_tested",
     "androidVersion": "2.0+",
     "privacyUrl": "",
     "downloadUrl": "https://github.com/HenriDellal/emerald/releases",
     "sourceUrl": "https://github.com/HenriDellal/emerald",
-    "linksCheckedAt": "2026-12-16"
+    "linksCheckedAt": "2026-12-16",
+    "fieldSources": {
+      "fdroid": "https://f-droid.org/en/docs/All_our_APIs/"
+    },
+    "catalogNote": "F-Droid package check (ru.henridellal.emerald).",
+    "reviewedAt": "2026-12-20"
   },
   {
     "name": "Evie Launcher",
@@ -338,13 +343,18 @@
     "landscape": "yes",
     "foldable": "yes",
     "code": "open",
-    "fdroid": "unknown",
+    "fdroid": "no",
     "quickswitch": "yes",
     "androidVersion": "5.0+",
     "privacyUrl": "https://reports.exodus-privacy.eu.org/en/reports/com.hdeva.launcher/latest/",
     "downloadUrl": "https://play.google.com/store/apps/details?id=com.hdeva.launcher",
     "sourceUrl": "https://github.com/hundeva/Lean-Launcher",
-    "linksCheckedAt": "2026-12-16"
+    "linksCheckedAt": "2026-12-16",
+    "fieldSources": {
+      "fdroid": "https://f-droid.org/en/docs/All_our_APIs/"
+    },
+    "catalogNote": "F-Droid package check (com.hdeva.launcher).",
+    "reviewedAt": "2026-12-20"
   },
   {
     "name": "Lightning Launcher",
@@ -385,12 +395,17 @@
     "landscape": "unknown",
     "foldable": "unknown",
     "code": "open",
-    "fdroid": "unknown",
+    "fdroid": "no",
     "quickswitch": "not_tested",
     "androidVersion": "4.0+",
     "privacyUrl": "https://reports.exodus-privacy.eu.org/en/reports/ohi.andre.consolelauncher/latest/",
     "downloadUrl": "",
-    "downloadNote": "No current official download confirmed."
+    "downloadNote": "No current official download confirmed.",
+    "fieldSources": {
+      "fdroid": "https://f-droid.org/en/docs/All_our_APIs/"
+    },
+    "catalogNote": "F-Droid package check (ohi.andre.consolelauncher).",
+    "reviewedAt": "2026-12-20"
   },
   {
     "name": "Pear Launcher",
@@ -477,12 +492,12 @@
     "klwp": "no",
     "widget": "yes",
     "materialYou": "yes",
-    "landscape": "unknown",
+    "landscape": "yes",
     "foldable": "unknown",
     "code": "open",
-    "fdroid": "unknown",
+    "fdroid": "no",
     "quickswitch": "not_tested",
-    "androidVersion": "8.0+",
+    "androidVersion": "10+",
     "privacyUrl": "",
     "downloadUrl": "https://github.com/albu-razvan/Stario/releases",
     "sourceUrl": "https://github.com/albu-razvan/Stario",
@@ -490,6 +505,13 @@
     "category": "Stock & grid",
     "sources": [
       "https://apt.izzysoft.de/fdroid/index/apk/com.stario.launcher"
-    ]
+    ],
+    "fieldSources": {
+      "landscape": "https://github.com/albu-razvan/Stario/blob/v2.16/app/src/main/java/com/stario/launcher/activities/launcher/Launcher.java#L136",
+      "androidVersion": "https://github.com/albu-razvan/Stario/blob/v2.16/app/build.gradle#L18",
+      "fdroid": "https://f-droid.org/en/docs/All_our_APIs/"
+    },
+    "reviewedAt": "2026-12-20",
+    "catalogNote": "Stario 2.16 requires Android 10 or later. F-Droid package check (com.stario.launcher)."
   }
 ]

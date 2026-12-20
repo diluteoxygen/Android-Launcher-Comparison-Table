@@ -1,5 +1,42 @@
 [
   {
+    "recorded": "2026-12-20",
+    "sha256": "327215c6154dc55f9602d4baaf7a77747e9fbc360e7d5987e9855d4047f34874",
+    "snapshot": "snapshots/327215c6154dc55f.json",
+    "stats": {
+      "total": 195,
+      "active": 175,
+      "archived": 20,
+      "open-source": 83,
+      "ad-free": 100,
+      "foldables": 37,
+      "quickswitch": 2,
+      "fdroid": 60,
+      "material-you": 38
+    },
+    "added": [],
+    "removed": [],
+    "changed": [
+      "Before Launcher",
+      "Bliss Launcher",
+      "Bridge Launcher",
+      "Launcher<3",
+      "Lawnchair 15 (Beta)",
+      "Lens Launcher",
+      "minimalist phone®",
+      "Neo Launcher",
+      "Neo Launcher (Sci-Fi)",
+      "Octopi Launcher",
+      "Pie Launcher",
+      "Starlight Launcher",
+      "Tiny bit Launcher",
+      "Emerald Launcher",
+      "Lean Launcher",
+      "Linux CLI Launcher",
+      "Stario"
+    ]
+  },
+  {
     "recorded": "2026-12-19",
     "sha256": "3e0e860533662fe547b9eb043431f5c3f6c50be25b023e7390e950e755d9a753",
     "snapshot": "snapshots/3e0e860533662fe5.json",
